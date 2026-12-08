@@ -1,0 +1,431 @@
+[
+ {
+  "id": "a_first",
+  "name": "First Wrench",
+  "desc": "Complete your first job.",
+  "stat": "jobs",
+  "value": 1,
+  "op": ">=",
+  "reward": {
+   "money": 100
+  }
+ },
+ {
+  "id": "a_jobs25",
+  "name": "Shop Regular",
+  "desc": "Complete 25 jobs.",
+  "stat": "jobs",
+  "value": 25,
+  "op": ">=",
+  "reward": {
+   "money": 500
+  }
+ },
+ {
+  "id": "a_jobs250",
+  "name": "Workshop Veteran",
+  "desc": "Complete 250 jobs.",
+  "stat": "jobs",
+  "value": 250,
+  "op": ">=",
+  "reward": {
+   "money": 8000
+  }
+ },
+ {
+  "id": "a_jobs2000",
+  "name": "Never Sleeps",
+  "desc": "Complete 2,000 jobs.",
+  "stat": "jobs",
+  "value": 2000,
+  "op": ">=",
+  "reward": {
+   "money": 150000
+  }
+ },
+ {
+  "id": "a_clicks500",
+  "name": "Busy Hands",
+  "desc": "Do 500 work clicks.",
+  "stat": "clicks",
+  "value": 500,
+  "op": ">=",
+  "reward": {
+   "money": 400
+  }
+ },
+ {
+  "id": "a_clicks10k",
+  "name": "Carpal Tunnel",
+  "desc": "Do 10,000 work clicks.",
+  "stat": "clicks",
+  "value": 10000,
+  "op": ">=",
+  "reward": {
+   "money": 30000
+  }
+ },
+ {
+  "id": "a_crit50",
+  "name": "Lucky Strike",
+  "desc": "Land 50 critical hits.",
+  "stat": "crits",
+  "value": 50,
+  "op": ">=",
+  "reward": {
+   "money": 1500
+  }
+ },
+ {
+  "id": "a_sell1",
+  "name": "Flipper",
+  "desc": "Sell your first vehicle.",
+  "stat": "carsSold",
+  "value": 1,
+  "op": ">=",
+  "reward": {
+   "money": 250
+  }
+ },
+ {
+  "id": "a_sell20",
+  "name": "Used-Car Salesman",
+  "desc": "Sell 20 vehicles.",
+  "stat": "carsSold",
+  "value": 20,
+  "op": ">=",
+  "reward": {
+   "money": 12000
+  }
+ },
+ {
+  "id": "a_sell100",
+  "name": "Dealership Mogul",
+  "desc": "Sell 100 vehicles.",
+  "stat": "carsSold",
+  "value": 100,
+  "op": ">=",
+  "reward": {
+   "money": 400000
+  }
+ },
+ {
+  "id": "a_buy10",
+  "name": "Collector's Eye",
+  "desc": "Buy 10 vehicles.",
+  "stat": "carsBought",
+  "value": 10,
+  "op": ">=",
+  "reward": {
+   "money": 6000
+  }
+ },
+ {
+  "id": "a_parts10",
+  "name": "Bolt-On Beginner",
+  "desc": "Install 10 parts.",
+  "stat": "partsInstalled",
+  "value": 10,
+  "op": ">=",
+  "reward": {
+   "money": 500
+  }
+ },
+ {
+  "id": "a_parts100",
+  "name": "Parts Obsessed",
+  "desc": "Install 100 parts.",
+  "stat": "partsInstalled",
+  "value": 100,
+  "op": ">=",
+  "reward": {
+   "money": 20000
+  }
+ },
+ {
+  "id": "a_parts500",
+  "name": "Master Builder",
+  "desc": "Install 500 parts.",
+  "stat": "partsInstalled",
+  "value": 500,
+  "op": ">=",
+  "reward": {
+   "money": 400000
+  }
+ },
+ {
+  "id": "a_lvl5",
+  "name": "Getting Serious",
+  "desc": "Reach level 5.",
+  "stat": "level",
+  "value": 5,
+  "op": ">=",
+  "reward": {
+   "money": 1000
+  }
+ },
+ {
+  "id": "a_lvl10",
+  "name": "Double Digits",
+  "desc": "Reach level 10.",
+  "stat": "level",
+  "value": 10,
+  "op": ">=",
+  "reward": {
+   "money": 12000
+  }
+ },
+ {
+  "id": "a_lvl20",
+  "name": "Master Mechanic",
+  "desc": "Reach level 20.",
+  "stat": "level",
+  "value": 20,
+  "op": ">=",
+  "reward": {
+   "money": 400000
+  }
+ },
+ {
+  "id": "a_lvl40",
+  "name": "Legendary Shop",
+  "desc": "Reach level 40.",
+  "stat": "level",
+  "value": 40,
+  "op": ">=",
+  "reward": {
+   "money": 50000000
+  }
+ },
+ {
+  "id": "a_earn10k",
+  "name": "First Ten Grand",
+  "desc": "Earn $10,000 in total.",
+  "stat": "earned",
+  "value": 10000,
+  "op": ">=",
+  "reward": {
+   "money": 500
+  }
+ },
+ {
+  "id": "a_earn1m",
+  "name": "Millionaire",
+  "desc": "Earn $1,000,000 in total.",
+  "stat": "earned",
+  "value": 1000000,
+  "op": ">=",
+  "reward": {
+   "money": 60000
+  }
+ },
+ {
+  "id": "a_earn100m",
+  "name": "Tycoon",
+  "desc": "Earn $100,000,000 in total.",
+  "stat": "earned",
+  "value": 100000000,
+  "op": ">=",
+  "reward": {
+   "money": 5000000
+  }
+ },
+ {
+  "id": "a_own3",
+  "name": "Small Collection",
+  "desc": "Own 3 different models.",
+  "stat": "owned",
+  "value": 3,
+  "op": ">=",
+  "reward": {
+   "money": 2000
+  }
+ },
+ {
+  "id": "a_own8",
+  "name": "Serious Collection",
+  "desc": "Own 8 different models.",
+  "stat": "owned",
+  "value": 8,
+  "op": ">=",
+  "reward": {
+   "money": 40000
+  }
+ },
+ {
+  "id": "a_own16",
+  "name": "Gotta Have Them All",
+  "desc": "Own every model.",
+  "stat": "owned",
+  "value": 16,
+  "op": ">=",
+  "reward": {
+   "money": 2500000
+  }
+ },
+ {
+  "id": "a_hp300",
+  "name": "Triple Hundred",
+  "desc": "Build a car making 300+ hp.",
+  "stat": "bestHp",
+  "value": 300,
+  "op": ">=",
+  "reward": {
+   "money": 3000
+  }
+ },
+ {
+  "id": "a_hp600",
+  "name": "Horsepower Hero",
+  "desc": "Build a car making 600+ hp.",
+  "stat": "bestHp",
+  "value": 600,
+  "op": ">=",
+  "reward": {
+   "money": 40000
+  }
+ },
+ {
+  "id": "a_hp1000",
+  "name": "Four-Digit Club",
+  "desc": "Build a car making 1,000+ hp.",
+  "stat": "bestHp",
+  "value": 1000,
+  "op": ">=",
+  "reward": {
+   "money": 600000
+  }
+ },
+ {
+  "id": "a_60_5",
+  "name": "Quick Off the Line",
+  "desc": "Build a car that does 0-60 in under 5.0 s.",
+  "stat": "best060",
+  "value": 5,
+  "op": "<=",
+  "reward": {
+   "money": 5000
+  }
+ },
+ {
+  "id": "a_60_3",
+  "name": "Launch Control",
+  "desc": "Build a car that does 0-60 in under 3.0 s.",
+  "stat": "best060",
+  "value": 3,
+  "op": "<=",
+  "reward": {
+   "money": 150000
+  }
+ },
+ {
+  "id": "a_order5",
+  "name": "Customer First",
+  "desc": "Complete 5 customer orders.",
+  "stat": "orders",
+  "value": 5,
+  "op": ">=",
+  "reward": {
+   "money": 6000
+  }
+ },
+ {
+  "id": "a_order40",
+  "name": "Custom Shop",
+  "desc": "Complete 40 customer orders.",
+  "stat": "orders",
+  "value": 40,
+  "op": ">=",
+  "reward": {
+   "money": 700000
+  }
+ },
+ {
+  "id": "a_race1",
+  "name": "Hit the Strip",
+  "desc": "Win a drag race.",
+  "stat": "racesWon",
+  "value": 1,
+  "op": ">=",
+  "reward": {
+   "money": 800
+  }
+ },
+ {
+  "id": "a_race25",
+  "name": "Strip Legend",
+  "desc": "Win 25 drag races.",
+  "stat": "racesWon",
+  "value": 25,
+  "op": ">=",
+  "reward": {
+   "money": 300000
+  }
+ },
+ {
+  "id": "a_dyno",
+  "name": "Dyno Day",
+  "desc": "Do a dyno run.",
+  "stat": "dynoRuns",
+  "value": 1,
+  "op": ">=",
+  "reward": {
+   "money": 800
+  }
+ },
+ {
+  "id": "a_res5",
+  "name": "Researcher",
+  "desc": "Complete 5 research projects.",
+  "stat": "researchDone",
+  "value": 5,
+  "op": ">=",
+  "reward": {
+   "money": 8000
+  }
+ },
+ {
+  "id": "a_res20",
+  "name": "Think Tank",
+  "desc": "Complete 20 research projects.",
+  "stat": "researchDone",
+  "value": 20,
+  "op": ">=",
+  "reward": {
+   "money": 600000
+  }
+ },
+ {
+  "id": "a_biz5",
+  "name": "Small Business",
+  "desc": "Own 5 business upgrade levels.",
+  "stat": "bizLevels",
+  "value": 5,
+  "op": ">=",
+  "reward": {
+   "money": 2500
+  }
+ },
+ {
+  "id": "a_biz100",
+  "name": "Empire Builder",
+  "desc": "Own 100 business upgrade levels.",
+  "stat": "bizLevels",
+  "value": 100,
+  "op": ">=",
+  "reward": {
+   "money": 3000000
+  }
+ },
+ {
+  "id": "a_play1h",
+  "name": "An Hour Well Spent",
+  "desc": "Play for 1 hour.",
+  "stat": "playSeconds",
+  "value": 3600,
+  "op": ">=",
+  "reward": {
+   "money": 4000
+  }
+ }
+]

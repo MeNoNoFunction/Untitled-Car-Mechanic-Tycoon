@@ -1,0 +1,152 @@
+[
+ {
+  "id": "basic_tools",
+  "name": "Basic Hand Tools",
+  "icon": "wrench",
+  "desc": "A dented toolbox and a lot of determination.",
+  "cost": 0,
+  "maxLevel": 1,
+  "level": 1,
+  "effect": {},
+  "unlock": [],
+  "owned": true
+ },
+ {
+  "id": "power_tools",
+  "name": "Power Tools",
+  "icon": "drill",
+  "desc": "Impact wrenches, torque guns and air tools. Each level makes every click count more.",
+  "cost": 320,
+  "growth": 1.6,
+  "maxLevel": 12,
+  "level": 1,
+  "effect": {
+   "clickPower": 0.7
+  },
+  "unlock": []
+ },
+ {
+  "id": "hoist",
+  "name": "Engine Hoist",
+  "icon": "hoist",
+  "desc": "Required to swap engines and install forced induction.",
+  "cost": 850,
+  "maxLevel": 1,
+  "level": 2,
+  "effect": {},
+  "unlock": [
+   "hoist"
+  ]
+ },
+ {
+  "id": "paint_booth",
+  "name": "Spray Booth",
+  "icon": "spray",
+  "desc": "Unlocks paint, wraps and window tint.",
+  "cost": 1100,
+  "maxLevel": 1,
+  "level": 3,
+  "effect": {},
+  "unlock": [
+   "paint"
+  ]
+ },
+ {
+  "id": "scanner",
+  "name": "Diagnostic Scanner",
+  "icon": "ecu",
+  "desc": "Required to flash aftermarket ECUs and tune them.",
+  "cost": 750,
+  "maxLevel": 1,
+  "level": 3,
+  "effect": {},
+  "unlock": [
+   "ecu"
+  ]
+ },
+ {
+  "id": "lift",
+  "name": "Two-Post Lift",
+  "icon": "lift",
+  "desc": "Everything is faster when you can stand up under the car. +10% work speed per level.",
+  "cost": 1800,
+  "growth": 1.8,
+  "maxLevel": 6,
+  "level": 4,
+  "effect": {
+   "workSpeed": 0.1
+  },
+  "unlock": []
+ },
+ {
+  "id": "alignment",
+  "name": "Alignment Rack",
+  "icon": "coilover",
+  "desc": "Unlocks ride-height, damping and geometry tuning.",
+  "cost": 2400,
+  "maxLevel": 1,
+  "level": 5,
+  "effect": {},
+  "unlock": [
+   "align"
+  ]
+ },
+ {
+  "id": "welder",
+  "name": "Welding Rig",
+  "icon": "weld",
+  "desc": "Required for roll cages and body-widening fenders.",
+  "cost": 3200,
+  "maxLevel": 1,
+  "level": 6,
+  "effect": {},
+  "unlock": [
+   "weld"
+  ]
+ },
+ {
+  "id": "dyno",
+  "name": "Chassis Dyno",
+  "icon": "gauge",
+  "desc": "Unlocks dyno runs and +2% tuning gains per level.",
+  "cost": 6500,
+  "growth": 2.2,
+  "maxLevel": 3,
+  "level": 7,
+  "effect": {
+   "tuneBonus": 0.02
+  },
+  "unlock": [
+   "dyno"
+  ]
+ },
+ {
+  "id": "washer",
+  "name": "Parts Washer & Bench",
+  "icon": "washer",
+  "desc": "Makes repair work much faster (+15% repair per click per level).",
+  "cost": 1500,
+  "growth": 1.9,
+  "maxLevel": 5,
+  "level": 3,
+  "effect": {
+   "repairMult": 0.15
+  },
+  "unlock": []
+ },
+ {
+  "id": "cnc",
+  "name": "CNC Machine",
+  "icon": "cnc",
+  "desc": "Precision manufacturing. +1.5 click power per level and better order payouts.",
+  "cost": 42000,
+  "growth": 2.2,
+  "maxLevel": 5,
+  "level": 14,
+  "effect": {
+   "clickPower": 1.5,
+   "orderPay": 0.03
+  },
+  "unlock": []
+ }
+]

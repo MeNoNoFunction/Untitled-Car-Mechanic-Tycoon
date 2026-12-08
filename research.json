@@ -1,0 +1,456 @@
+[
+ {
+  "id": "r_tools1",
+  "name": "Pneumatic Tooling",
+  "desc": "+0.8 click power.",
+  "cost": 500,
+  "time": 30,
+  "level": 2,
+  "prereq": [],
+  "effect": {
+   "clickPower": 0.8
+  },
+  "icon": "drill"
+ },
+ {
+  "id": "r_dispatch",
+  "name": "Dispatch Board",
+  "desc": "+1 open job slot on the job board.",
+  "cost": 900,
+  "time": 45,
+  "level": 2,
+  "prereq": [],
+  "effect": {
+   "jobSlots": 1
+  },
+  "icon": "board"
+ },
+ {
+  "id": "r_market1",
+  "name": "Local Advertising",
+  "desc": "+4% vehicle sale prices.",
+  "cost": 1200,
+  "time": 60,
+  "level": 3,
+  "prereq": [],
+  "effect": {
+   "sellBonus": 0.04
+  },
+  "icon": "megaphone"
+ },
+ {
+  "id": "r_supplier1",
+  "name": "Bulk Supplier Account",
+  "desc": "-4% part prices.",
+  "cost": 1500,
+  "time": 60,
+  "level": 3,
+  "prereq": [],
+  "effect": {
+   "partDiscount": 0.04
+  },
+  "icon": "store"
+ },
+ {
+  "id": "r_forced",
+  "name": "Forced Induction I",
+  "desc": "Unlocks turbocharger kits.",
+  "cost": 4500,
+  "time": 90,
+  "level": 5,
+  "prereq": [],
+  "effect": {
+   "unlock": [
+    "turbo"
+   ]
+  },
+  "icon": "turbo"
+ },
+ {
+  "id": "r_diag",
+  "name": "Diagnostic Methods",
+  "desc": "+20% repair speed.",
+  "cost": 2200,
+  "time": 70,
+  "level": 4,
+  "prereq": [],
+  "effect": {
+   "repairMult": 0.2
+  },
+  "icon": "ecu"
+ },
+ {
+  "id": "r_tune1",
+  "name": "ECU Calibration Basics",
+  "desc": "+3% ECU tuning gains.",
+  "cost": 2800,
+  "time": 80,
+  "level": 5,
+  "prereq": [],
+  "effect": {
+   "tuneBonus": 0.03
+  },
+  "icon": "ecu"
+ },
+ {
+  "id": "r_off1",
+  "name": "Night Shift",
+  "desc": "+2 hours of offline earnings cap.",
+  "cost": 3500,
+  "time": 90,
+  "level": 5,
+  "prereq": [],
+  "effect": {
+   "offlineHours": 2
+  },
+  "icon": "moon"
+ },
+ {
+  "id": "r_automation",
+  "name": "Shop Automation",
+  "desc": "+25% crew work speed.",
+  "cost": 5000,
+  "time": 100,
+  "level": 6,
+  "prereq": [
+   "r_dispatch"
+  ],
+  "effect": {
+   "crewSpeed": 0.25
+  },
+  "icon": "crew"
+ },
+ {
+  "id": "r_carbon",
+  "name": "Carbon Fibre Layup",
+  "desc": "Unlocks carbon-fibre components.",
+  "cost": 9000,
+  "time": 120,
+  "level": 8,
+  "prereq": [
+   "r_tools1"
+  ],
+  "effect": {
+   "unlock": [
+    "carbon"
+   ]
+  },
+  "icon": "carbon"
+ },
+ {
+  "id": "r_super",
+  "name": "Positive Displacement Blowers",
+  "desc": "Unlocks supercharger kits.",
+  "cost": 7500,
+  "time": 110,
+  "level": 7,
+  "prereq": [
+   "r_forced"
+  ],
+  "effect": {
+   "unlock": [
+    "blower"
+   ]
+  },
+  "icon": "sc"
+ },
+ {
+  "id": "r_market2",
+  "name": "Brand Building",
+  "desc": "+5% vehicle sale prices.",
+  "cost": 9000,
+  "time": 120,
+  "level": 8,
+  "prereq": [
+   "r_market1"
+  ],
+  "effect": {
+   "sellBonus": 0.05
+  },
+  "icon": "megaphone"
+ },
+ {
+  "id": "r_supplier2",
+  "name": "Wholesale Network",
+  "desc": "-6% part prices.",
+  "cost": 11000,
+  "time": 130,
+  "level": 8,
+  "prereq": [
+   "r_supplier1"
+  ],
+  "effect": {
+   "partDiscount": 0.06
+  },
+  "icon": "store"
+ },
+ {
+  "id": "r_autoaccept",
+  "name": "Auto-Dispatch",
+  "desc": "Jobs are accepted automatically.",
+  "cost": 8000,
+  "time": 90,
+  "level": 7,
+  "prereq": [
+   "r_dispatch"
+  ],
+  "effect": {
+   "autoAccept": true
+  },
+  "icon": "board"
+ },
+ {
+  "id": "r_combo",
+  "name": "Flow State",
+  "desc": "+1.0 max combo multiplier.",
+  "cost": 6500,
+  "time": 100,
+  "level": 6,
+  "prereq": [
+   "r_tools1"
+  ],
+  "effect": {
+   "comboMax": 1
+  },
+  "icon": "bolt"
+ },
+ {
+  "id": "r_tools2",
+  "name": "Precision Tooling",
+  "desc": "+1.5 click power.",
+  "cost": 16000,
+  "time": 160,
+  "level": 10,
+  "prereq": [
+   "r_tools1"
+  ],
+  "effect": {
+   "clickPower": 1.5
+  },
+  "icon": "drill"
+ },
+ {
+  "id": "r_seq",
+  "name": "Sequential Gearbox Engineering",
+  "desc": "Unlocks sequential and dual-clutch gearboxes.",
+  "cost": 18000,
+  "time": 160,
+  "level": 11,
+  "prereq": [
+   "r_carbon"
+  ],
+  "effect": {
+   "unlock": [
+    "seq"
+   ]
+  },
+  "icon": "gearbox"
+ },
+ {
+  "id": "r_wide",
+  "name": "Fabrication Techniques",
+  "desc": "Unlocks extreme wide-body kits.",
+  "cost": 15000,
+  "time": 150,
+  "level": 10,
+  "prereq": [
+   "r_carbon"
+  ],
+  "effect": {
+   "unlock": [
+    "wide"
+   ]
+  },
+  "icon": "fender"
+ },
+ {
+  "id": "r_dyno",
+  "name": "Dyno Mastery",
+  "desc": "+3% tuning gains.",
+  "cost": 20000,
+  "time": 170,
+  "level": 11,
+  "prereq": [
+   "r_tune1"
+  ],
+  "effect": {
+   "tuneBonus": 0.03
+  },
+  "icon": "gauge"
+ },
+ {
+  "id": "r_labslot",
+  "name": "R&D Lab Expansion",
+  "desc": "+1 simultaneous research project.",
+  "cost": 25000,
+  "time": 180,
+  "level": 12,
+  "prereq": [],
+  "effect": {
+   "researchSlots": 1
+  },
+  "icon": "flask"
+ },
+ {
+  "id": "r_crit",
+  "name": "Master Technician",
+  "desc": "+7% crit chance, +1x crit multiplier.",
+  "cost": 22000,
+  "time": 150,
+  "level": 12,
+  "prereq": [
+   "r_combo"
+  ],
+  "effect": {
+   "critChance": 0.07,
+   "critMult": 1
+  },
+  "icon": "star"
+ },
+ {
+  "id": "r_market3",
+  "name": "Classifieds Network",
+  "desc": "+3 vehicle listings, faster refresh.",
+  "cost": 24000,
+  "time": 160,
+  "level": 12,
+  "prereq": [
+   "r_market2"
+  ],
+  "effect": {
+   "marketListings": 3,
+   "marketRefresh": 0.25
+  },
+  "icon": "cars"
+ },
+ {
+  "id": "r_cc",
+  "name": "Advanced Brake Materials",
+  "desc": "Unlocks carbon-ceramic brakes.",
+  "cost": 30000,
+  "time": 190,
+  "level": 14,
+  "prereq": [
+   "r_carbon"
+  ],
+  "effect": {
+   "unlock": [
+    "cc"
+   ]
+  },
+  "icon": "rotor"
+ },
+ {
+  "id": "r_off2",
+  "name": "Remote Management",
+  "desc": "+4 hours offline cap, +15% offline efficiency.",
+  "cost": 38000,
+  "time": 200,
+  "level": 14,
+  "prereq": [
+   "r_off1"
+  ],
+  "effect": {
+   "offlineHours": 4,
+   "offlineEff": 0.15
+  },
+  "icon": "moon"
+ },
+ {
+  "id": "r_valuation",
+  "name": "Appraisal Expertise",
+  "desc": "+6% vehicle sale prices.",
+  "cost": 45000,
+  "time": 220,
+  "level": 15,
+  "prereq": [
+   "r_market2"
+  ],
+  "effect": {
+   "sellBonus": 0.06
+  },
+  "icon": "megaphone"
+ },
+ {
+  "id": "r_orders",
+  "name": "Client Relations",
+  "desc": "+1 customer order slot, +8% order pay.",
+  "cost": 52000,
+  "time": 220,
+  "level": 16,
+  "prereq": [
+   "r_market2"
+  ],
+  "effect": {
+   "orderSlots": 1,
+   "orderPay": 0.08
+  },
+  "icon": "users"
+ },
+ {
+  "id": "r_race",
+  "name": "Race Engineering",
+  "desc": "Unlocks race-spec internals, ECUs and slicks.",
+  "cost": 80000,
+  "time": 260,
+  "level": 18,
+  "prereq": [
+   "r_seq",
+   "r_dyno"
+  ],
+  "effect": {
+   "unlock": [
+    "race"
+   ]
+  },
+  "icon": "flag"
+ },
+ {
+  "id": "r_lean",
+  "name": "Lean Manufacturing",
+  "desc": "+10% passive income.",
+  "cost": 120000,
+  "time": 300,
+  "level": 20,
+  "prereq": [
+   "r_automation"
+  ],
+  "effect": {
+   "incomeMult": 0.1
+  },
+  "icon": "cog"
+ },
+ {
+  "id": "r_crew2",
+  "name": "Master Mechanics",
+  "desc": "+50% crew work speed.",
+  "cost": 160000,
+  "time": 320,
+  "level": 22,
+  "prereq": [
+   "r_automation",
+   "r_lean"
+  ],
+  "effect": {
+   "crewSpeed": 0.5
+  },
+  "icon": "crew"
+ },
+ {
+  "id": "r_hyper",
+  "name": "Hypercar Programme",
+  "desc": "+8% sale prices, +10% race winnings.",
+  "cost": 600000,
+  "time": 420,
+  "level": 26,
+  "prereq": [
+   "r_race",
+   "r_valuation"
+  ],
+  "effect": {
+   "sellBonus": 0.08,
+   "raceBonus": 0.1
+  },
+  "icon": "star"
+ }
+]

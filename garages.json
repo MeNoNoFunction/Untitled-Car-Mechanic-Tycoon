@@ -1,0 +1,62 @@
+[
+ {
+  "id": 0,
+  "name": "Backyard Shed",
+  "slots": 2,
+  "bays": 1,
+  "cost": 0,
+  "level": 1,
+  "desc": "A dusty shed with one bay and big dreams.",
+  "art": 0
+ },
+ {
+  "id": 1,
+  "name": "Two-Bay Workshop",
+  "slots": 4,
+  "bays": 2,
+  "cost": 11000,
+  "level": 4,
+  "desc": "A proper rented workshop with a second bay and a lift.",
+  "art": 1
+ },
+ {
+  "id": 2,
+  "name": "Service Center",
+  "slots": 7,
+  "bays": 3,
+  "cost": 58000,
+  "level": 8,
+  "desc": "Neon sign, tool wall, three working bays.",
+  "art": 2
+ },
+ {
+  "id": 3,
+  "name": "Performance Warehouse",
+  "slots": 11,
+  "bays": 4,
+  "cost": 260000,
+  "level": 13,
+  "desc": "A converted warehouse with a showroom floor.",
+  "art": 3
+ },
+ {
+  "id": 4,
+  "name": "Auto Complex",
+  "slots": 16,
+  "bays": 6,
+  "cost": 1300000,
+  "level": 19,
+  "desc": "Multi-building complex with dedicated paint and engine halls.",
+  "art": 4
+ },
+ {
+  "id": 5,
+  "name": "Motorsport Campus",
+  "slots": 24,
+  "bays": 8,
+  "cost": 9000000,
+  "level": 26,
+  "desc": "A full motorsport facility with a private test track.",
+  "art": 5
+ }
+]

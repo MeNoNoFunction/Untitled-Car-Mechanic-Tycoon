@@ -1,0 +1,7323 @@
+[
+ {
+  "id": "oem_intake_1",
+  "slot": "intake",
+  "name": "Stock Airbox",
+  "brand": "OEM",
+  "tier": 0,
+  "price": 70,
+  "weight": 3,
+  "quality": 30,
+  "looks": 0,
+  "desc": "Factory original equipment.",
+  "req": {
+   "level": 1,
+   "tags": []
+  },
+  "hp": 0,
+  "tq": 0,
+  "oem": true
+ },
+ {
+  "id": "oem_exhaust_1",
+  "slot": "exhaust",
+  "name": "Stock Exhaust",
+  "brand": "OEM",
+  "tier": 0,
+  "price": 160,
+  "weight": 14,
+  "quality": 30,
+  "looks": 0,
+  "desc": "Factory original equipment.",
+  "req": {
+   "level": 1,
+   "tags": []
+  },
+  "hp": 0,
+  "tq": 0,
+  "tip": "single",
+  "oem": true
+ },
+ {
+  "id": "oem_cooling_1",
+  "slot": "cooling",
+  "name": "Stock Radiator",
+  "brand": "OEM",
+  "tier": 0,
+  "price": 120,
+  "weight": 9,
+  "quality": 30,
+  "looks": 0,
+  "desc": "Factory original equipment.",
+  "req": {
+   "level": 1,
+   "tags": []
+  },
+  "cap": 1,
+  "oem": true
+ },
+ {
+  "id": "oem_fuel_1",
+  "slot": "fuel",
+  "name": "Stock Fuel System",
+  "brand": "OEM",
+  "tier": 0,
+  "price": 140,
+  "weight": 8,
+  "quality": 30,
+  "looks": 0,
+  "desc": "Factory original equipment.",
+  "req": {
+   "level": 1,
+   "tags": []
+  },
+  "flow": 1.22,
+  "oem": true
+ },
+ {
+  "id": "oem_internals_1",
+  "slot": "internals",
+  "name": "Stock Internals",
+  "brand": "OEM",
+  "tier": 0,
+  "price": 400,
+  "weight": 0,
+  "quality": 30,
+  "looks": 0,
+  "desc": "Factory original equipment.",
+  "req": {
+   "level": 1,
+   "tags": []
+  },
+  "strength": 1,
+  "rpm": 0,
+  "oem": true
+ },
+ {
+  "id": "oem_ecu_1",
+  "slot": "ecu",
+  "name": "Factory ECU",
+  "brand": "OEM",
+  "tier": 0,
+  "price": 160,
+  "weight": 1,
+  "quality": 30,
+  "looks": 0,
+  "desc": "Factory original equipment.",
+  "req": {
+   "level": 1,
+   "tags": []
+  },
+  "hp": 0,
+  "tq": 0,
+  "risk": 0,
+  "boostMax": 0,
+  "locked": true,
+  "oem": true
+ },
+ {
+  "id": "oem_clutch_1",
+  "slot": "clutch",
+  "name": "Stock Clutch",
+  "brand": "OEM",
+  "tier": 0,
+  "price": 160,
+  "weight": 7,
+  "quality": 30,
+  "looks": 0,
+  "desc": "Factory original equipment.",
+  "req": {
+   "level": 1,
+   "tags": []
+  },
+  "cap": 210,
+  "shift": 0,
+  "oem": true
+ },
+ {
+  "id": "oem_differential_1",
+  "slot": "differential",
+  "name": "Open Differential",
+  "brand": "OEM",
+  "tier": 0,
+  "price": 220,
+  "weight": 14,
+  "quality": 30,
+  "looks": 0,
+  "desc": "Factory original equipment.",
+  "req": {
+   "level": 1,
+   "tags": []
+  },
+  "traction": 0,
+  "fd": 3.9,
+  "eff": 0.985,
+  "variants": {
+   "ratio": {
+    "label": "Final Drive",
+    "values": [
+     3.9
+    ],
+    "unit": ":1"
+   }
+  },
+  "oem": true
+ },
+ {
+  "id": "oem_axles_1",
+  "slot": "axles",
+  "name": "Stock Axles",
+  "brand": "OEM",
+  "tier": 0,
+  "price": 200,
+  "weight": 16,
+  "quality": 30,
+  "looks": 0,
+  "desc": "Factory original equipment.",
+  "req": {
+   "level": 1,
+   "tags": []
+  },
+  "cap": 260,
+  "loss": 0,
+  "oem": true
+ },
+ {
+  "id": "oem_suspension_1",
+  "slot": "suspension",
+  "name": "Stock Suspension",
+  "brand": "OEM",
+  "tier": 0,
+  "price": 300,
+  "weight": 34,
+  "quality": 30,
+  "looks": 0,
+  "desc": "Factory original equipment.",
+  "req": {
+   "level": 1,
+   "tags": []
+  },
+  "handling": 0,
+  "type": "stock",
+  "comfort": 8,
+  "ride": 0,
+  "adj": false,
+  "rideMin": 0,
+  "rideMax": 0,
+  "oem": true
+ },
+ {
+  "id": "oem_swaybars_1",
+  "slot": "swaybars",
+  "name": "Stock Sway Bars",
+  "brand": "OEM",
+  "tier": 0,
+  "price": 80,
+  "weight": 4,
+  "quality": 30,
+  "looks": 0,
+  "desc": "Factory original equipment.",
+  "req": {
+   "level": 1,
+   "tags": []
+  },
+  "handling": 0,
+  "oem": true
+ },
+ {
+  "id": "oem_controlarms_1",
+  "slot": "controlarms",
+  "name": "Stock Control Arms",
+  "brand": "OEM",
+  "tier": 0,
+  "price": 160,
+  "weight": 12,
+  "quality": 30,
+  "looks": 0,
+  "desc": "Factory original equipment.",
+  "req": {
+   "level": 1,
+   "tags": []
+  },
+  "handling": 0,
+  "oem": true
+ },
+ {
+  "id": "oem_bumper_1",
+  "slot": "bumper",
+  "name": "Factory Bumpers",
+  "brand": "OEM",
+  "tier": 0,
+  "price": 250,
+  "weight": 14,
+  "quality": 30,
+  "looks": 0,
+  "desc": "Factory original equipment.",
+  "req": {
+   "level": 1,
+   "tags": []
+  },
+  "cd": 0,
+  "df": 0,
+  "visual": {
+   "style": "stock"
+  },
+  "oem": true
+ },
+ {
+  "id": "oem_hood_1",
+  "slot": "hood",
+  "name": "Factory Hood",
+  "brand": "OEM",
+  "tier": 0,
+  "price": 200,
+  "weight": 14,
+  "quality": 30,
+  "looks": 0,
+  "desc": "Factory original equipment.",
+  "req": {
+   "level": 1,
+   "tags": []
+  },
+  "visual": {
+   "style": "stock"
+  },
+  "oem": true
+ },
+ {
+  "id": "oem_fenders_1",
+  "slot": "fenders",
+  "name": "Factory Fenders",
+  "brand": "OEM",
+  "tier": 0,
+  "price": 260,
+  "weight": 26,
+  "quality": 30,
+  "looks": 0,
+  "desc": "Factory original equipment.",
+  "req": {
+   "level": 1,
+   "tags": []
+  },
+  "widthBonus": 0,
+  "visual": {
+   "style": "stock"
+  },
+  "oem": true
+ },
+ {
+  "id": "oem_headlights_1",
+  "slot": "headlights",
+  "name": "Halogen Headlights",
+  "brand": "OEM",
+  "tier": 0,
+  "price": 120,
+  "weight": 2.4,
+  "quality": 30,
+  "looks": 0,
+  "desc": "Factory original equipment.",
+  "req": {
+   "level": 1,
+   "tags": []
+  },
+  "visual": {
+   "style": "round",
+   "glow": "#fff3c4"
+  },
+  "oem": true
+ },
+ {
+  "id": "oem_taillights_1",
+  "slot": "taillights",
+  "name": "Factory Taillights",
+  "brand": "OEM",
+  "tier": 0,
+  "price": 90,
+  "weight": 2,
+  "quality": 30,
+  "looks": 0,
+  "desc": "Factory original equipment.",
+  "req": {
+   "level": 1,
+   "tags": []
+  },
+  "visual": {
+   "style": "round",
+   "glow": "#ff2b3a"
+  },
+  "oem": true
+ },
+ {
+  "id": "oem_wheels_1",
+  "slot": "wheels",
+  "name": "Steel Wheels",
+  "brand": "OEM",
+  "tier": 0,
+  "price": 260,
+  "weight": 22,
+  "quality": 30,
+  "looks": 0,
+  "desc": "Factory original equipment.",
+  "req": {
+   "level": 1,
+   "tags": []
+  },
+  "design": "steel",
+  "grip": 0,
+  "color": "#8d949e",
+  "variants": {
+   "size": {
+    "label": "Wheel Size",
+    "values": [
+     14,
+     15,
+     16,
+     17,
+     18,
+     19
+    ],
+    "unit": "\"",
+    "priceMult": [
+     0.8,
+     0.9,
+     1,
+     1.15,
+     1.35,
+     1.6
+    ],
+    "weightMult": [
+     0.8,
+     0.9,
+     1,
+     1.12,
+     1.25,
+     1.4
+    ]
+   }
+  },
+  "oem": true
+ },
+ {
+  "id": "oem_tires_1",
+  "slot": "tires",
+  "name": "Economy Tires",
+  "brand": "OEM",
+  "tier": 0,
+  "price": 220,
+  "weight": 36,
+  "quality": 30,
+  "looks": 0,
+  "desc": "Factory original equipment.",
+  "req": {
+   "level": 1,
+   "tags": []
+  },
+  "compound": "eco",
+  "grip": 0.88,
+  "launch": 0.85,
+  "mpg": 1.04,
+  "tread": 100,
+  "variants": {
+   "width": {
+    "label": "Tire Width",
+    "values": [
+     155,
+     165,
+     175,
+     185,
+     195,
+     205,
+     215,
+     225,
+     235,
+     245,
+     255,
+     265,
+     275,
+     285,
+     295,
+     305,
+     315,
+     325,
+     335,
+     345,
+     355
+    ],
+    "unit": "mm"
+   }
+  },
+  "oem": true
+ },
+ {
+  "id": "oem_rotors_1",
+  "slot": "rotors",
+  "name": "Stock Rotors",
+  "brand": "OEM",
+  "tier": 0,
+  "price": 160,
+  "weight": 16,
+  "quality": 30,
+  "looks": 0,
+  "desc": "Factory original equipment.",
+  "req": {
+   "level": 1,
+   "tags": []
+  },
+  "force": 1,
+  "diam": 260,
+  "fade": 1,
+  "compat": {
+   "minWheel": 14
+  },
+  "oem": true
+ },
+ {
+  "id": "oem_calipers_1",
+  "slot": "calipers",
+  "name": "Floating Calipers",
+  "brand": "OEM",
+  "tier": 0,
+  "price": 160,
+  "weight": 10,
+  "quality": 30,
+  "looks": 0,
+  "desc": "Factory original equipment.",
+  "req": {
+   "level": 1,
+   "tags": []
+  },
+  "mult": 1,
+  "visual": {
+   "color": "silver"
+  },
+  "variants": {
+   "color": {
+    "label": "Colour",
+    "values": [
+     "silver"
+    ],
+    "unit": ""
+   }
+  },
+  "oem": true
+ },
+ {
+  "id": "oem_pads_1",
+  "slot": "pads",
+  "name": "Stock Pads",
+  "brand": "OEM",
+  "tier": 0,
+  "price": 60,
+  "weight": 3,
+  "quality": 30,
+  "looks": 0,
+  "desc": "Factory original equipment.",
+  "req": {
+   "level": 1,
+   "tags": []
+  },
+  "mult": 1,
+  "fade": 1,
+  "oem": true
+ },
+ {
+  "id": "oem_seats_1",
+  "slot": "seats",
+  "name": "Cloth Seats",
+  "brand": "OEM",
+  "tier": 0,
+  "price": 400,
+  "weight": 38,
+  "quality": 30,
+  "looks": 0,
+  "desc": "Factory original equipment.",
+  "req": {
+   "level": 1,
+   "tags": []
+  },
+  "comfort": 7,
+  "visual": {
+   "style": "bench"
+  },
+  "oem": true
+ },
+ {
+  "id": "oem_steering_1",
+  "slot": "steering",
+  "name": "Factory Steering Wheel",
+  "brand": "OEM",
+  "tier": 0,
+  "price": 120,
+  "weight": 1.8,
+  "quality": 30,
+  "looks": 0,
+  "desc": "Factory original equipment.",
+  "req": {
+   "level": 1,
+   "tags": []
+  },
+  "visual": {
+   "style": "stock"
+  },
+  "oem": true
+ },
+ {
+  "id": "oem_dash_1",
+  "slot": "dash",
+  "name": "Factory Dashboard",
+  "brand": "OEM",
+  "tier": 0,
+  "price": 280,
+  "weight": 12,
+  "quality": 30,
+  "looks": 0,
+  "desc": "Factory original equipment.",
+  "req": {
+   "level": 1,
+   "tags": []
+  },
+  "visual": {
+   "style": "stock"
+  },
+  "oem": true
+ },
+ {
+  "id": "oem_gauges_1",
+  "slot": "gauges",
+  "name": "Factory Gauges",
+  "brand": "OEM",
+  "tier": 0,
+  "price": 100,
+  "weight": 1,
+  "quality": 30,
+  "looks": 0,
+  "desc": "Factory original equipment.",
+  "req": {
+   "level": 1,
+   "tags": []
+  },
+  "info": 1,
+  "oem": true
+ },
+ {
+  "id": "oem_materials_1",
+  "slot": "materials",
+  "name": "Cloth Trim",
+  "brand": "OEM",
+  "tier": 0,
+  "price": 300,
+  "weight": 8,
+  "quality": 30,
+  "looks": 0,
+  "desc": "Factory original equipment.",
+  "req": {
+   "level": 1,
+   "tags": []
+  },
+  "comfort": 0,
+  "oem": true
+ },
+ {
+  "id": "oem_intake_2",
+  "slot": "intake",
+  "name": "Sport Airbox",
+  "brand": "OEM",
+  "tier": 0,
+  "price": 140,
+  "weight": 2.8000000000000003,
+  "quality": 40,
+  "looks": 0,
+  "desc": "Factory original equipment.",
+  "req": {
+   "level": 1,
+   "tags": []
+  },
+  "hp": 0,
+  "tq": 0,
+  "oem": true
+ },
+ {
+  "id": "oem_exhaust_2",
+  "slot": "exhaust",
+  "name": "Sport Exhaust",
+  "brand": "OEM",
+  "tier": 0,
+  "price": 320,
+  "weight": 13,
+  "quality": 40,
+  "looks": 0,
+  "desc": "Factory original equipment.",
+  "req": {
+   "level": 1,
+   "tags": []
+  },
+  "hp": 0,
+  "tq": 0,
+  "tip": "dual",
+  "oem": true
+ },
+ {
+  "id": "oem_cooling_2",
+  "slot": "cooling",
+  "name": "Uprated Radiator",
+  "brand": "OEM",
+  "tier": 0,
+  "price": 240,
+  "weight": 10,
+  "quality": 40,
+  "looks": 0,
+  "desc": "Factory original equipment.",
+  "req": {
+   "level": 1,
+   "tags": []
+  },
+  "cap": 1.08,
+  "oem": true
+ },
+ {
+  "id": "oem_fuel_2",
+  "slot": "fuel",
+  "name": "Uprated Fuel System",
+  "brand": "OEM",
+  "tier": 0,
+  "price": 280,
+  "weight": 8,
+  "quality": 40,
+  "looks": 0,
+  "desc": "Factory original equipment.",
+  "req": {
+   "level": 1,
+   "tags": []
+  },
+  "flow": 1.3,
+  "oem": true
+ },
+ {
+  "id": "oem_internals_2",
+  "slot": "internals",
+  "name": "Reinforced Internals",
+  "brand": "OEM",
+  "tier": 0,
+  "price": 800,
+  "weight": 0,
+  "quality": 40,
+  "looks": 0,
+  "desc": "Factory original equipment.",
+  "req": {
+   "level": 1,
+   "tags": []
+  },
+  "strength": 1.05,
+  "rpm": 0,
+  "oem": true
+ },
+ {
+  "id": "oem_ecu_2",
+  "slot": "ecu",
+  "name": "Sport-Mapped ECU",
+  "brand": "OEM",
+  "tier": 0,
+  "price": 320,
+  "weight": 1,
+  "quality": 40,
+  "looks": 0,
+  "desc": "Factory original equipment.",
+  "req": {
+   "level": 1,
+   "tags": []
+  },
+  "hp": 0,
+  "tq": 0,
+  "risk": 0,
+  "boostMax": 0,
+  "locked": true,
+  "oem": true
+ },
+ {
+  "id": "oem_clutch_2",
+  "slot": "clutch",
+  "name": "Heavy-Duty Clutch",
+  "brand": "OEM",
+  "tier": 0,
+  "price": 320,
+  "weight": 7,
+  "quality": 40,
+  "looks": 0,
+  "desc": "Factory original equipment.",
+  "req": {
+   "level": 1,
+   "tags": []
+  },
+  "cap": 340,
+  "shift": 0,
+  "oem": true
+ },
+ {
+  "id": "oem_differential_2",
+  "slot": "differential",
+  "name": "Limited Open Diff",
+  "brand": "OEM",
+  "tier": 0,
+  "price": 440,
+  "weight": 14,
+  "quality": 40,
+  "looks": 0,
+  "desc": "Factory original equipment.",
+  "req": {
+   "level": 1,
+   "tags": []
+  },
+  "traction": 0.03,
+  "fd": 3.7,
+  "eff": 0.985,
+  "variants": {
+   "ratio": {
+    "label": "Final Drive",
+    "values": [
+     3.9
+    ],
+    "unit": ":1"
+   }
+  },
+  "oem": true
+ },
+ {
+  "id": "oem_axles_2",
+  "slot": "axles",
+  "name": "Reinforced Axles",
+  "brand": "OEM",
+  "tier": 0,
+  "price": 400,
+  "weight": 16,
+  "quality": 40,
+  "looks": 0,
+  "desc": "Factory original equipment.",
+  "req": {
+   "level": 1,
+   "tags": []
+  },
+  "cap": 420,
+  "loss": 0,
+  "oem": true
+ },
+ {
+  "id": "oem_suspension_2",
+  "slot": "suspension",
+  "name": "Sport Suspension",
+  "brand": "OEM",
+  "tier": 0,
+  "price": 600,
+  "weight": 34,
+  "quality": 40,
+  "looks": 0,
+  "desc": "Factory original equipment.",
+  "req": {
+   "level": 1,
+   "tags": []
+  },
+  "handling": 3,
+  "type": "stock",
+  "comfort": 6,
+  "ride": 0,
+  "adj": false,
+  "rideMin": 0,
+  "rideMax": 0,
+  "oem": true
+ },
+ {
+  "id": "oem_swaybars_2",
+  "slot": "swaybars",
+  "name": "Sport Sway Bars",
+  "brand": "OEM",
+  "tier": 0,
+  "price": 160,
+  "weight": 4,
+  "quality": 40,
+  "looks": 0,
+  "desc": "Factory original equipment.",
+  "req": {
+   "level": 1,
+   "tags": []
+  },
+  "handling": 1,
+  "oem": true
+ },
+ {
+  "id": "oem_controlarms_2",
+  "slot": "controlarms",
+  "name": "Stiffened Control Arms",
+  "brand": "OEM",
+  "tier": 0,
+  "price": 320,
+  "weight": 12,
+  "quality": 40,
+  "looks": 0,
+  "desc": "Factory original equipment.",
+  "req": {
+   "level": 1,
+   "tags": []
+  },
+  "handling": 1,
+  "oem": true
+ },
+ {
+  "id": "oem_bumper_2",
+  "slot": "bumper",
+  "name": "Factory Bumpers",
+  "brand": "OEM",
+  "tier": 0,
+  "price": 500,
+  "weight": 14,
+  "quality": 40,
+  "looks": 0,
+  "desc": "Factory original equipment.",
+  "req": {
+   "level": 1,
+   "tags": []
+  },
+  "cd": 0,
+  "df": 0,
+  "visual": {
+   "style": "stock"
+  },
+  "oem": true
+ },
+ {
+  "id": "oem_hood_2",
+  "slot": "hood",
+  "name": "Factory Hood",
+  "brand": "OEM",
+  "tier": 0,
+  "price": 400,
+  "weight": 14,
+  "quality": 40,
+  "looks": 0,
+  "desc": "Factory original equipment.",
+  "req": {
+   "level": 1,
+   "tags": []
+  },
+  "visual": {
+   "style": "stock"
+  },
+  "oem": true
+ },
+ {
+  "id": "oem_fenders_2",
+  "slot": "fenders",
+  "name": "Factory Fenders",
+  "brand": "OEM",
+  "tier": 0,
+  "price": 520,
+  "weight": 26,
+  "quality": 40,
+  "looks": 0,
+  "desc": "Factory original equipment.",
+  "req": {
+   "level": 1,
+   "tags": []
+  },
+  "widthBonus": 0,
+  "visual": {
+   "style": "stock"
+  },
+  "oem": true
+ },
+ {
+  "id": "oem_headlights_2",
+  "slot": "headlights",
+  "name": "Halogen Projectors",
+  "brand": "OEM",
+  "tier": 0,
+  "price": 240,
+  "weight": 2.4,
+  "quality": 40,
+  "looks": 0,
+  "desc": "Factory original equipment.",
+  "req": {
+   "level": 1,
+   "tags": []
+  },
+  "visual": {
+   "style": "sharp",
+   "glow": "#fff3c4"
+  },
+  "oem": true
+ },
+ {
+  "id": "oem_taillights_2",
+  "slot": "taillights",
+  "name": "Factory Taillights",
+  "brand": "OEM",
+  "tier": 0,
+  "price": 180,
+  "weight": 2,
+  "quality": 40,
+  "looks": 0,
+  "desc": "Factory original equipment.",
+  "req": {
+   "level": 1,
+   "tags": []
+  },
+  "visual": {
+   "style": "sharp",
+   "glow": "#ff2b3a"
+  },
+  "oem": true
+ },
+ {
+  "id": "oem_wheels_2",
+  "slot": "wheels",
+  "name": "Alloy Wheels",
+  "brand": "OEM",
+  "tier": 0,
+  "price": 520,
+  "weight": 22,
+  "quality": 40,
+  "looks": 0,
+  "desc": "Factory original equipment.",
+  "req": {
+   "level": 1,
+   "tags": []
+  },
+  "design": "multi5",
+  "grip": 0,
+  "color": "#b9c0c9",
+  "variants": {
+   "size": {
+    "label": "Wheel Size",
+    "values": [
+     14,
+     15,
+     16,
+     17,
+     18,
+     19
+    ],
+    "unit": "\"",
+    "priceMult": [
+     0.8,
+     0.9,
+     1,
+     1.15,
+     1.35,
+     1.6
+    ],
+    "weightMult": [
+     0.8,
+     0.9,
+     1,
+     1.12,
+     1.25,
+     1.4
+    ]
+   }
+  },
+  "oem": true
+ },
+ {
+  "id": "oem_tires_2",
+  "slot": "tires",
+  "name": "All-Season Tires",
+  "brand": "OEM",
+  "tier": 0,
+  "price": 440,
+  "weight": 36,
+  "quality": 40,
+  "looks": 0,
+  "desc": "Factory original equipment.",
+  "req": {
+   "level": 1,
+   "tags": []
+  },
+  "compound": "all",
+  "grip": 1,
+  "launch": 1,
+  "mpg": 1,
+  "tread": 100,
+  "variants": {
+   "width": {
+    "label": "Tire Width",
+    "values": [
+     155,
+     165,
+     175,
+     185,
+     195,
+     205,
+     215,
+     225,
+     235,
+     245,
+     255,
+     265,
+     275,
+     285,
+     295,
+     305,
+     315,
+     325,
+     335,
+     345,
+     355
+    ],
+    "unit": "mm"
+   }
+  },
+  "oem": true
+ },
+ {
+  "id": "oem_rotors_2",
+  "slot": "rotors",
+  "name": "Vented Rotors",
+  "brand": "OEM",
+  "tier": 0,
+  "price": 320,
+  "weight": 16,
+  "quality": 40,
+  "looks": 0,
+  "desc": "Factory original equipment.",
+  "req": {
+   "level": 1,
+   "tags": []
+  },
+  "force": 1.1,
+  "diam": 290,
+  "fade": 1,
+  "compat": {
+   "minWheel": 15
+  },
+  "oem": true
+ },
+ {
+  "id": "oem_calipers_2",
+  "slot": "calipers",
+  "name": "Four-Piston Calipers",
+  "brand": "OEM",
+  "tier": 0,
+  "price": 320,
+  "weight": 10,
+  "quality": 40,
+  "looks": 0,
+  "desc": "Factory original equipment.",
+  "req": {
+   "level": 1,
+   "tags": []
+  },
+  "mult": 1.08,
+  "visual": {
+   "color": "silver"
+  },
+  "variants": {
+   "color": {
+    "label": "Colour",
+    "values": [
+     "silver"
+    ],
+    "unit": ""
+   }
+  },
+  "oem": true
+ },
+ {
+  "id": "oem_pads_2",
+  "slot": "pads",
+  "name": "Semi-Metallic Pads",
+  "brand": "OEM",
+  "tier": 0,
+  "price": 120,
+  "weight": 3,
+  "quality": 40,
+  "looks": 0,
+  "desc": "Factory original equipment.",
+  "req": {
+   "level": 1,
+   "tags": []
+  },
+  "mult": 1.07,
+  "fade": 1,
+  "oem": true
+ },
+ {
+  "id": "oem_seats_2",
+  "slot": "seats",
+  "name": "Sport Seats",
+  "brand": "OEM",
+  "tier": 0,
+  "price": 800,
+  "weight": 36,
+  "quality": 40,
+  "looks": 0,
+  "desc": "Factory original equipment.",
+  "req": {
+   "level": 1,
+   "tags": []
+  },
+  "comfort": 8,
+  "visual": {
+   "style": "sport"
+  },
+  "oem": true
+ },
+ {
+  "id": "oem_steering_2",
+  "slot": "steering",
+  "name": "Factory Steering Wheel",
+  "brand": "OEM",
+  "tier": 0,
+  "price": 240,
+  "weight": 1.8,
+  "quality": 40,
+  "looks": 0,
+  "desc": "Factory original equipment.",
+  "req": {
+   "level": 1,
+   "tags": []
+  },
+  "visual": {
+   "style": "stock"
+  },
+  "oem": true
+ },
+ {
+  "id": "oem_dash_2",
+  "slot": "dash",
+  "name": "Factory Dashboard",
+  "brand": "OEM",
+  "tier": 0,
+  "price": 560,
+  "weight": 12,
+  "quality": 40,
+  "looks": 0,
+  "desc": "Factory original equipment.",
+  "req": {
+   "level": 1,
+   "tags": []
+  },
+  "visual": {
+   "style": "stock"
+  },
+  "oem": true
+ },
+ {
+  "id": "oem_gauges_2",
+  "slot": "gauges",
+  "name": "Factory Gauges",
+  "brand": "OEM",
+  "tier": 0,
+  "price": 200,
+  "weight": 1,
+  "quality": 40,
+  "looks": 0,
+  "desc": "Factory original equipment.",
+  "req": {
+   "level": 1,
+   "tags": []
+  },
+  "info": 1,
+  "oem": true
+ },
+ {
+  "id": "oem_materials_2",
+  "slot": "materials",
+  "name": "Mixed Trim",
+  "brand": "OEM",
+  "tier": 0,
+  "price": 600,
+  "weight": 8,
+  "quality": 40,
+  "looks": 2,
+  "desc": "Factory original equipment.",
+  "req": {
+   "level": 1,
+   "tags": []
+  },
+  "comfort": 2,
+  "oem": true
+ },
+ {
+  "id": "oem_intake_3",
+  "slot": "intake",
+  "name": "Performance Airbox",
+  "brand": "OEM",
+  "tier": 0,
+  "price": 210,
+  "weight": 2.6,
+  "quality": 50,
+  "looks": 0,
+  "desc": "Factory original equipment.",
+  "req": {
+   "level": 1,
+   "tags": []
+  },
+  "hp": 0,
+  "tq": 0,
+  "oem": true
+ },
+ {
+  "id": "oem_exhaust_3",
+  "slot": "exhaust",
+  "name": "Dual-Tip Exhaust",
+  "brand": "OEM",
+  "tier": 0,
+  "price": 480,
+  "weight": 12,
+  "quality": 50,
+  "looks": 0,
+  "desc": "Factory original equipment.",
+  "req": {
+   "level": 1,
+   "tags": []
+  },
+  "hp": 0,
+  "tq": 0,
+  "tip": "dual",
+  "oem": true
+ },
+ {
+  "id": "oem_cooling_3",
+  "slot": "cooling",
+  "name": "Dual-Core Radiator",
+  "brand": "OEM",
+  "tier": 0,
+  "price": 360,
+  "weight": 11,
+  "quality": 50,
+  "looks": 0,
+  "desc": "Factory original equipment.",
+  "req": {
+   "level": 1,
+   "tags": []
+  },
+  "cap": 1.18,
+  "oem": true
+ },
+ {
+  "id": "oem_fuel_3",
+  "slot": "fuel",
+  "name": "High-Flow Fuel System",
+  "brand": "OEM",
+  "tier": 0,
+  "price": 420,
+  "weight": 8,
+  "quality": 50,
+  "looks": 0,
+  "desc": "Factory original equipment.",
+  "req": {
+   "level": 1,
+   "tags": []
+  },
+  "flow": 1.4,
+  "oem": true
+ },
+ {
+  "id": "oem_internals_3",
+  "slot": "internals",
+  "name": "Forged Crank & Rods",
+  "brand": "OEM",
+  "tier": 0,
+  "price": 1200,
+  "weight": 0,
+  "quality": 50,
+  "looks": 0,
+  "desc": "Factory original equipment.",
+  "req": {
+   "level": 1,
+   "tags": []
+  },
+  "strength": 1.12,
+  "rpm": 0,
+  "oem": true
+ },
+ {
+  "id": "oem_ecu_3",
+  "slot": "ecu",
+  "name": "Performance ECU",
+  "brand": "OEM",
+  "tier": 0,
+  "price": 480,
+  "weight": 1,
+  "quality": 50,
+  "looks": 0,
+  "desc": "Factory original equipment.",
+  "req": {
+   "level": 1,
+   "tags": []
+  },
+  "hp": 0,
+  "tq": 0,
+  "risk": 0,
+  "boostMax": 0,
+  "locked": true,
+  "oem": true
+ },
+ {
+  "id": "oem_clutch_3",
+  "slot": "clutch",
+  "name": "Sport Clutch",
+  "brand": "OEM",
+  "tier": 0,
+  "price": 480,
+  "weight": 7,
+  "quality": 50,
+  "looks": 0,
+  "desc": "Factory original equipment.",
+  "req": {
+   "level": 1,
+   "tags": []
+  },
+  "cap": 540,
+  "shift": 0,
+  "oem": true
+ },
+ {
+  "id": "oem_differential_3",
+  "slot": "differential",
+  "name": "Factory LSD",
+  "brand": "OEM",
+  "tier": 0,
+  "price": 660,
+  "weight": 14,
+  "quality": 50,
+  "looks": 0,
+  "desc": "Factory original equipment.",
+  "req": {
+   "level": 1,
+   "tags": []
+  },
+  "traction": 0.06,
+  "fd": 3.45,
+  "eff": 0.985,
+  "variants": {
+   "ratio": {
+    "label": "Final Drive",
+    "values": [
+     3.9
+    ],
+    "unit": ":1"
+   }
+  },
+  "oem": true
+ },
+ {
+  "id": "oem_axles_3",
+  "slot": "axles",
+  "name": "Chromoly Axles",
+  "brand": "OEM",
+  "tier": 0,
+  "price": 600,
+  "weight": 16,
+  "quality": 50,
+  "looks": 0,
+  "desc": "Factory original equipment.",
+  "req": {
+   "level": 1,
+   "tags": []
+  },
+  "cap": 640,
+  "loss": 0,
+  "oem": true
+ },
+ {
+  "id": "oem_suspension_3",
+  "slot": "suspension",
+  "name": "Performance Suspension",
+  "brand": "OEM",
+  "tier": 0,
+  "price": 900,
+  "weight": 34,
+  "quality": 50,
+  "looks": 0,
+  "desc": "Factory original equipment.",
+  "req": {
+   "level": 1,
+   "tags": []
+  },
+  "handling": 6,
+  "type": "stock",
+  "comfort": 5,
+  "ride": 0,
+  "adj": false,
+  "rideMin": 0,
+  "rideMax": 0,
+  "oem": true
+ },
+ {
+  "id": "oem_swaybars_3",
+  "slot": "swaybars",
+  "name": "Performance Sway Bars",
+  "brand": "OEM",
+  "tier": 0,
+  "price": 240,
+  "weight": 4,
+  "quality": 50,
+  "looks": 0,
+  "desc": "Factory original equipment.",
+  "req": {
+   "level": 1,
+   "tags": []
+  },
+  "handling": 2.5,
+  "oem": true
+ },
+ {
+  "id": "oem_controlarms_3",
+  "slot": "controlarms",
+  "name": "Sport Control Arms",
+  "brand": "OEM",
+  "tier": 0,
+  "price": 480,
+  "weight": 12,
+  "quality": 50,
+  "looks": 0,
+  "desc": "Factory original equipment.",
+  "req": {
+   "level": 1,
+   "tags": []
+  },
+  "handling": 2,
+  "oem": true
+ },
+ {
+  "id": "oem_bumper_3",
+  "slot": "bumper",
+  "name": "Factory Bumpers",
+  "brand": "OEM",
+  "tier": 0,
+  "price": 750,
+  "weight": 14,
+  "quality": 50,
+  "looks": 0,
+  "desc": "Factory original equipment.",
+  "req": {
+   "level": 1,
+   "tags": []
+  },
+  "cd": 0,
+  "df": 0,
+  "visual": {
+   "style": "sport"
+  },
+  "oem": true
+ },
+ {
+  "id": "oem_hood_3",
+  "slot": "hood",
+  "name": "Factory Hood",
+  "brand": "OEM",
+  "tier": 0,
+  "price": 600,
+  "weight": 14,
+  "quality": 50,
+  "looks": 0,
+  "desc": "Factory original equipment.",
+  "req": {
+   "level": 1,
+   "tags": []
+  },
+  "visual": {
+   "style": "stock"
+  },
+  "oem": true
+ },
+ {
+  "id": "oem_fenders_3",
+  "slot": "fenders",
+  "name": "Factory Fenders",
+  "brand": "OEM",
+  "tier": 0,
+  "price": 780,
+  "weight": 26,
+  "quality": 50,
+  "looks": 0,
+  "desc": "Factory original equipment.",
+  "req": {
+   "level": 1,
+   "tags": []
+  },
+  "widthBonus": 0,
+  "visual": {
+   "style": "stock"
+  },
+  "oem": true
+ },
+ {
+  "id": "oem_headlights_3",
+  "slot": "headlights",
+  "name": "Xenon Headlights",
+  "brand": "OEM",
+  "tier": 0,
+  "price": 360,
+  "weight": 2.4,
+  "quality": 50,
+  "looks": 0,
+  "desc": "Factory original equipment.",
+  "req": {
+   "level": 1,
+   "tags": []
+  },
+  "visual": {
+   "style": "sharp",
+   "glow": "#dff3ff"
+  },
+  "oem": true
+ },
+ {
+  "id": "oem_taillights_3",
+  "slot": "taillights",
+  "name": "Factory Taillights",
+  "brand": "OEM",
+  "tier": 0,
+  "price": 270,
+  "weight": 2,
+  "quality": 50,
+  "looks": 0,
+  "desc": "Factory original equipment.",
+  "req": {
+   "level": 1,
+   "tags": []
+  },
+  "visual": {
+   "style": "led",
+   "glow": "#ff2b3a"
+  },
+  "oem": true
+ },
+ {
+  "id": "oem_wheels_3",
+  "slot": "wheels",
+  "name": "Sport Alloys",
+  "brand": "OEM",
+  "tier": 0,
+  "price": 780,
+  "weight": 22,
+  "quality": 50,
+  "looks": 0,
+  "desc": "Factory original equipment.",
+  "req": {
+   "level": 1,
+   "tags": []
+  },
+  "design": "mesh",
+  "grip": 0,
+  "color": "#aeb6c1",
+  "variants": {
+   "size": {
+    "label": "Wheel Size",
+    "values": [
+     14,
+     15,
+     16,
+     17,
+     18,
+     19
+    ],
+    "unit": "\"",
+    "priceMult": [
+     0.8,
+     0.9,
+     1,
+     1.15,
+     1.35,
+     1.6
+    ],
+    "weightMult": [
+     0.8,
+     0.9,
+     1,
+     1.12,
+     1.25,
+     1.4
+    ]
+   }
+  },
+  "oem": true
+ },
+ {
+  "id": "oem_tires_3",
+  "slot": "tires",
+  "name": "Sport Tires",
+  "brand": "OEM",
+  "tier": 0,
+  "price": 660,
+  "weight": 36,
+  "quality": 50,
+  "looks": 0,
+  "desc": "Factory original equipment.",
+  "req": {
+   "level": 1,
+   "tags": []
+  },
+  "compound": "sport",
+  "grip": 1.14,
+  "launch": 1.12,
+  "mpg": 0.97,
+  "tread": 100,
+  "variants": {
+   "width": {
+    "label": "Tire Width",
+    "values": [
+     155,
+     165,
+     175,
+     185,
+     195,
+     205,
+     215,
+     225,
+     235,
+     245,
+     255,
+     265,
+     275,
+     285,
+     295,
+     305,
+     315,
+     325,
+     335,
+     345,
+     355
+    ],
+    "unit": "mm"
+   }
+  },
+  "oem": true
+ },
+ {
+  "id": "oem_rotors_3",
+  "slot": "rotors",
+  "name": "Large Vented Rotors",
+  "brand": "OEM",
+  "tier": 0,
+  "price": 480,
+  "weight": 16,
+  "quality": 50,
+  "looks": 0,
+  "desc": "Factory original equipment.",
+  "req": {
+   "level": 1,
+   "tags": []
+  },
+  "force": 1.22,
+  "diam": 325,
+  "fade": 1,
+  "compat": {
+   "minWheel": 17
+  },
+  "oem": true
+ },
+ {
+  "id": "oem_calipers_3",
+  "slot": "calipers",
+  "name": "Performance Calipers",
+  "brand": "OEM",
+  "tier": 0,
+  "price": 480,
+  "weight": 10,
+  "quality": 50,
+  "looks": 0,
+  "desc": "Factory original equipment.",
+  "req": {
+   "level": 1,
+   "tags": []
+  },
+  "mult": 1.16,
+  "visual": {
+   "color": "silver"
+  },
+  "variants": {
+   "color": {
+    "label": "Colour",
+    "values": [
+     "silver"
+    ],
+    "unit": ""
+   }
+  },
+  "oem": true
+ },
+ {
+  "id": "oem_pads_3",
+  "slot": "pads",
+  "name": "Sport Pads",
+  "brand": "OEM",
+  "tier": 0,
+  "price": 180,
+  "weight": 3,
+  "quality": 50,
+  "looks": 0,
+  "desc": "Factory original equipment.",
+  "req": {
+   "level": 1,
+   "tags": []
+  },
+  "mult": 1.14,
+  "fade": 1,
+  "oem": true
+ },
+ {
+  "id": "oem_seats_3",
+  "slot": "seats",
+  "name": "Bolstered Sport Seats",
+  "brand": "OEM",
+  "tier": 0,
+  "price": 1200,
+  "weight": 34,
+  "quality": 50,
+  "looks": 0,
+  "desc": "Factory original equipment.",
+  "req": {
+   "level": 1,
+   "tags": []
+  },
+  "comfort": 8,
+  "visual": {
+   "style": "sport"
+  },
+  "oem": true
+ },
+ {
+  "id": "oem_steering_3",
+  "slot": "steering",
+  "name": "Factory Steering Wheel",
+  "brand": "OEM",
+  "tier": 0,
+  "price": 360,
+  "weight": 1.8,
+  "quality": 50,
+  "looks": 0,
+  "desc": "Factory original equipment.",
+  "req": {
+   "level": 1,
+   "tags": []
+  },
+  "visual": {
+   "style": "sport"
+  },
+  "oem": true
+ },
+ {
+  "id": "oem_dash_3",
+  "slot": "dash",
+  "name": "Factory Dashboard",
+  "brand": "OEM",
+  "tier": 0,
+  "price": 840,
+  "weight": 12,
+  "quality": 50,
+  "looks": 0,
+  "desc": "Factory original equipment.",
+  "req": {
+   "level": 1,
+   "tags": []
+  },
+  "visual": {
+   "style": "stock"
+  },
+  "oem": true
+ },
+ {
+  "id": "oem_gauges_3",
+  "slot": "gauges",
+  "name": "Factory Gauges",
+  "brand": "OEM",
+  "tier": 0,
+  "price": 300,
+  "weight": 1,
+  "quality": 50,
+  "looks": 0,
+  "desc": "Factory original equipment.",
+  "req": {
+   "level": 1,
+   "tags": []
+  },
+  "info": 1,
+  "oem": true
+ },
+ {
+  "id": "oem_materials_3",
+  "slot": "materials",
+  "name": "Leather Trim",
+  "brand": "OEM",
+  "tier": 0,
+  "price": 900,
+  "weight": 8,
+  "quality": 50,
+  "looks": 4,
+  "desc": "Factory original equipment.",
+  "req": {
+   "level": 1,
+   "tags": []
+  },
+  "comfort": 4,
+  "oem": true
+ },
+ {
+  "id": "oem_drivetrain_FWD",
+  "slot": "drivetrain",
+  "name": "Factory FWD Layout",
+  "brand": "OEM",
+  "tier": 0,
+  "price": 1200,
+  "weight": 0,
+  "quality": 20,
+  "looks": 0,
+  "desc": "Factory drive layout.",
+  "req": {
+   "level": 1,
+   "tags": []
+  },
+  "layout": "FWD",
+  "loss": 0.12,
+  "oem": true
+ },
+ {
+  "id": "oem_drivetrain_RWD",
+  "slot": "drivetrain",
+  "name": "Factory RWD Layout",
+  "brand": "OEM",
+  "tier": 0,
+  "price": 1200,
+  "weight": 18,
+  "quality": 20,
+  "looks": 0,
+  "desc": "Factory drive layout.",
+  "req": {
+   "level": 1,
+   "tags": []
+  },
+  "layout": "RWD",
+  "loss": 0.14,
+  "oem": true
+ },
+ {
+  "id": "oem_drivetrain_AWD",
+  "slot": "drivetrain",
+  "name": "Factory AWD Layout",
+  "brand": "OEM",
+  "tier": 0,
+  "price": 1200,
+  "weight": 62,
+  "quality": 20,
+  "looks": 0,
+  "desc": "Factory drive layout.",
+  "req": {
+   "level": 1,
+   "tags": []
+  },
+  "layout": "AWD",
+  "loss": 0.19,
+  "oem": true
+ },
+ {
+  "id": "tr_m5f",
+  "slot": "transmission",
+  "name": "5-Speed Manual (Transaxle)",
+  "brand": "OEM",
+  "tier": 0,
+  "price": 900,
+  "weight": 42,
+  "quality": 20,
+  "looks": 0,
+  "desc": "Factory transmission.",
+  "req": {
+   "level": 1,
+   "tags": []
+  },
+  "type": "manual",
+  "gears": [
+   3.55,
+   1.95,
+   1.3,
+   0.97,
+   0.78
+  ],
+  "cap": 190,
+  "eff": 0.95,
+  "shift": 0.42,
+  "layouts": [
+   "FWD"
+  ],
+  "sound": "manual",
+  "oem": true
+ },
+ {
+  "id": "tr_m5r",
+  "slot": "transmission",
+  "name": "5-Speed Manual",
+  "brand": "OEM",
+  "tier": 0,
+  "price": 1200,
+  "weight": 52,
+  "quality": 20,
+  "looks": 0,
+  "desc": "Factory transmission.",
+  "req": {
+   "level": 1,
+   "tags": []
+  },
+  "type": "manual",
+  "gears": [
+   3.6,
+   2.05,
+   1.4,
+   1,
+   0.8
+  ],
+  "cap": 260,
+  "eff": 0.95,
+  "shift": 0.4,
+  "layouts": [
+   "RWD",
+   "AWD"
+  ],
+  "sound": "manual",
+  "oem": true
+ },
+ {
+  "id": "tr_m6r",
+  "slot": "transmission",
+  "name": "6-Speed Manual",
+  "brand": "OEM",
+  "tier": 0,
+  "price": 1900,
+  "weight": 58,
+  "quality": 20,
+  "looks": 0,
+  "desc": "Factory transmission.",
+  "req": {
+   "level": 1,
+   "tags": []
+  },
+  "type": "manual",
+  "gears": [
+   3.63,
+   2.19,
+   1.54,
+   1.2,
+   0.98,
+   0.8
+  ],
+  "cap": 420,
+  "eff": 0.955,
+  "shift": 0.34,
+  "layouts": [
+   "RWD",
+   "AWD"
+  ],
+  "sound": "manual",
+  "oem": true
+ },
+ {
+  "id": "tr_a6r",
+  "slot": "transmission",
+  "name": "6-Speed Automatic",
+  "brand": "OEM",
+  "tier": 0,
+  "price": 2200,
+  "weight": 78,
+  "quality": 20,
+  "looks": 0,
+  "desc": "Factory transmission.",
+  "req": {
+   "level": 1,
+   "tags": []
+  },
+  "type": "auto",
+  "gears": [
+   4.17,
+   2.34,
+   1.52,
+   1.14,
+   0.87,
+   0.69
+  ],
+  "cap": 440,
+  "eff": 0.88,
+  "shift": 0.24,
+  "layouts": [
+   "RWD",
+   "AWD"
+  ],
+  "sound": "auto",
+  "oem": true
+ },
+ {
+  "id": "tr_a8r",
+  "slot": "transmission",
+  "name": "8-Speed Automatic",
+  "brand": "OEM",
+  "tier": 0,
+  "price": 3400,
+  "weight": 84,
+  "quality": 20,
+  "looks": 0,
+  "desc": "Factory transmission.",
+  "req": {
+   "level": 1,
+   "tags": []
+  },
+  "type": "auto",
+  "gears": [
+   4.7,
+   3.13,
+   2.1,
+   1.67,
+   1.29,
+   1,
+   0.84,
+   0.67
+  ],
+  "cap": 560,
+  "eff": 0.91,
+  "shift": 0.17,
+  "layouts": [
+   "RWD",
+   "AWD"
+  ],
+  "sound": "auto",
+  "oem": true
+ },
+ {
+  "id": "tr_dct7",
+  "slot": "transmission",
+  "name": "7-Speed Dual-Clutch",
+  "brand": "OEM",
+  "tier": 0,
+  "price": 6200,
+  "weight": 88,
+  "quality": 20,
+  "looks": 0,
+  "desc": "Factory transmission.",
+  "req": {
+   "level": 1,
+   "tags": []
+  },
+  "type": "dct",
+  "gears": [
+   3.9,
+   2.5,
+   1.8,
+   1.4,
+   1.1,
+   0.9,
+   0.75
+  ],
+  "cap": 620,
+  "eff": 0.955,
+  "shift": 0.09,
+  "layouts": [
+   "RWD",
+   "AWD"
+  ],
+  "sound": "dct",
+  "oem": true
+ },
+ {
+  "id": "tr_seq7s",
+  "slot": "transmission",
+  "name": "7-Speed Sequential",
+  "brand": "OEM",
+  "tier": 0,
+  "price": 14000,
+  "weight": 82,
+  "quality": 20,
+  "looks": 0,
+  "desc": "Factory transmission.",
+  "req": {
+   "level": 1,
+   "tags": []
+  },
+  "type": "seq",
+  "gears": [
+   3.3,
+   2.35,
+   1.82,
+   1.5,
+   1.25,
+   1.05,
+   0.88
+  ],
+  "cap": 1000,
+  "eff": 0.97,
+  "shift": 0.05,
+  "layouts": [
+   "RWD",
+   "AWD"
+  ],
+  "sound": "seq",
+  "oem": true
+ },
+ {
+  "id": "tr_a4f",
+  "slot": "transmission",
+  "name": "4-Speed Automatic (Transaxle)",
+  "brand": "OEM",
+  "tier": 0,
+  "price": 900,
+  "weight": 66,
+  "quality": 20,
+  "looks": 0,
+  "desc": "Factory transmission.",
+  "req": {
+   "level": 1,
+   "tags": []
+  },
+  "type": "auto",
+  "gears": [
+   2.85,
+   1.55,
+   1,
+   0.7
+  ],
+  "cap": 200,
+  "eff": 0.86,
+  "shift": 0.3,
+  "layouts": [
+   "FWD"
+  ],
+  "sound": "auto",
+  "oem": true
+ },
+ {
+  "id": "int_cone",
+  "slot": "intake",
+  "name": "Cone Filter Intake",
+  "brand": "Stratos",
+  "tier": 1,
+  "price": 180,
+  "weight": 1.4,
+  "quality": 36,
+  "looks": 0,
+  "desc": "Open-element filter. Adds a little induction noise and a few horses.",
+  "req": {
+   "level": 1,
+   "tags": []
+  },
+  "hp": 0.02,
+  "tq": 0.012
+ },
+ {
+  "id": "int_cold",
+  "slot": "intake",
+  "name": "Cold Air Intake",
+  "brand": "Quillon",
+  "tier": 2,
+  "price": 520,
+  "weight": 1.8,
+  "quality": 52,
+  "looks": 0,
+  "desc": "Sealed cold-air box that pulls cooler, denser air.",
+  "req": {
+   "level": 3,
+   "tags": []
+  },
+  "hp": 0.045,
+  "tq": 0.03
+ },
+ {
+  "id": "int_ram",
+  "slot": "intake",
+  "name": "Ram-Air Intake",
+  "brand": "Brakeforge",
+  "tier": 3,
+  "price": 1350,
+  "weight": 1.6,
+  "quality": 68,
+  "looks": 0,
+  "desc": "High-flow ram-air system with polished piping.",
+  "req": {
+   "level": 7,
+   "tags": []
+  },
+  "hp": 0.07,
+  "tq": 0.045
+ },
+ {
+  "id": "int_itb",
+  "slot": "intake",
+  "name": "Individual Throttle Bodies",
+  "brand": "Tarmac",
+  "tier": 4,
+  "price": 4800,
+  "weight": 3.5,
+  "quality": 84,
+  "looks": 0,
+  "desc": "Race-style individual throttle bodies. Razor-sharp response.",
+  "req": {
+   "level": 12,
+   "tags": []
+  },
+  "hp": 0.11,
+  "tq": 0.06,
+  "rel": -2
+ },
+ {
+  "id": "int_carbon",
+  "slot": "intake",
+  "name": "Carbon Airbox System",
+  "brand": "Gridlock",
+  "tier": 5,
+  "price": 9800,
+  "weight": 1,
+  "quality": 100,
+  "looks": 0,
+  "desc": "Pressure-optimised carbon airbox with heat shielding.",
+  "req": {
+   "level": 20,
+   "tags": [
+    "carbon"
+   ]
+  },
+  "hp": 0.085,
+  "tq": 0.075,
+  "rel": 1
+ },
+ {
+  "id": "exh_cat",
+  "slot": "exhaust",
+  "name": "Cat-Back Exhaust",
+  "brand": "Halcyon",
+  "tier": 1,
+  "price": 420,
+  "weight": 11,
+  "quality": 36,
+  "looks": 2,
+  "desc": "Freer-flowing cat-back with a sporty note.",
+  "req": {
+   "level": 1,
+   "tags": []
+  },
+  "hp": 0.02,
+  "tq": 0.01,
+  "tip": "dual"
+ },
+ {
+  "id": "exh_hdr",
+  "slot": "exhaust",
+  "name": "Header & Cat-Back",
+  "brand": "Vortex",
+  "tier": 2,
+  "price": 1100,
+  "weight": 10,
+  "quality": 52,
+  "looks": 3,
+  "desc": "Long-tube headers paired with a mandrel-bent cat-back.",
+  "req": {
+   "level": 3,
+   "tags": []
+  },
+  "hp": 0.045,
+  "tq": 0.03,
+  "tip": "dual"
+ },
+ {
+  "id": "exh_steel",
+  "slot": "exhaust",
+  "name": "Stainless Full System",
+  "brand": "Haldane",
+  "tier": 3,
+  "price": 2600,
+  "weight": 9,
+  "quality": 68,
+  "looks": 4,
+  "desc": "Full stainless system, decat pipe and resonators deleted.",
+  "req": {
+   "level": 7,
+   "tags": []
+  },
+  "hp": 0.075,
+  "tq": 0.045,
+  "tip": "quad"
+ },
+ {
+  "id": "exh_ti",
+  "slot": "exhaust",
+  "name": "Titanium Full System",
+  "brand": "Kinetix",
+  "tier": 4,
+  "price": 7200,
+  "weight": 5.5,
+  "quality": 84,
+  "looks": 6,
+  "desc": "Featherweight titanium — burnt-blue tips and a glorious note.",
+  "req": {
+   "level": 12,
+   "tags": []
+  },
+  "hp": 0.095,
+  "tq": 0.05,
+  "tip": "quad"
+ },
+ {
+  "id": "exh_race",
+  "slot": "exhaust",
+  "name": "Race Straight-Pipe",
+  "brand": "Ironclad",
+  "tier": 5,
+  "price": 13500,
+  "weight": 4.5,
+  "quality": 100,
+  "looks": 5,
+  "desc": "No-compromise race pipe. Absolutely deafening.",
+  "req": {
+   "level": 20,
+   "tags": []
+  },
+  "hp": 0.115,
+  "tq": 0.06,
+  "tip": "center",
+  "rel": -1
+ },
+ {
+  "id": "cool_rad",
+  "slot": "cooling",
+  "name": "High-Flow Radiator",
+  "brand": "Sable Works",
+  "tier": 1,
+  "price": 380,
+  "weight": 8,
+  "quality": 36,
+  "looks": 0,
+  "desc": "Thicker core and a beefier fan.",
+  "req": {
+   "level": 1,
+   "tags": []
+  },
+  "cap": 1.2
+ },
+ {
+  "id": "cool_alu",
+  "slot": "cooling",
+  "name": "Aluminium Radiator + Fans",
+  "brand": "Apexion",
+  "tier": 2,
+  "price": 1050,
+  "weight": 7,
+  "quality": 52,
+  "looks": 0,
+  "desc": "Lightweight alloy radiator with twin high-flow fans.",
+  "req": {
+   "level": 3,
+   "tags": []
+  },
+  "cap": 1.4
+ },
+ {
+  "id": "cool_ic",
+  "slot": "cooling",
+  "name": "Cooling Pack + Intercooler",
+  "brand": "Nimbus",
+  "tier": 3,
+  "price": 2800,
+  "weight": 12,
+  "quality": 68,
+  "looks": 0,
+  "desc": "Large radiator and front-mount intercooler.",
+  "req": {
+   "level": 7,
+   "tags": []
+  },
+  "cap": 1.68
+ },
+ {
+  "id": "cool_oil",
+  "slot": "cooling",
+  "name": "Race Cooling Pack + Oil Cooler",
+  "brand": "Rallis",
+  "tier": 4,
+  "price": 6000,
+  "weight": 14,
+  "quality": 84,
+  "looks": 0,
+  "desc": "Triple-pass radiator, oil cooler and ducting.",
+  "req": {
+   "level": 12,
+   "tags": []
+  },
+  "cap": 2
+ },
+ {
+  "id": "cool_race",
+  "slot": "cooling",
+  "name": "Endurance Cooling System",
+  "brand": "Stratos",
+  "tier": 5,
+  "price": 14000,
+  "weight": 15,
+  "quality": 100,
+  "looks": 0,
+  "desc": "Everything the engine bay could possibly need to stay cool.",
+  "req": {
+   "level": 20,
+   "tags": []
+  },
+  "cap": 2.5
+ },
+ {
+  "id": "fuel_inj",
+  "slot": "fuel",
+  "name": "Larger Injectors",
+  "brand": "Quillon",
+  "tier": 1,
+  "price": 450,
+  "weight": 8,
+  "quality": 36,
+  "looks": 0,
+  "desc": "Bigger injectors for more fuel flow.",
+  "req": {
+   "level": 1,
+   "tags": []
+  },
+  "flow": 1.5
+ },
+ {
+  "id": "fuel_pump",
+  "slot": "fuel",
+  "name": "High-Flow Pump & Injectors",
+  "brand": "Brakeforge",
+  "tier": 2,
+  "price": 1200,
+  "weight": 8.4,
+  "quality": 52,
+  "looks": 0,
+  "desc": "Upgraded pump and injectors.",
+  "req": {
+   "level": 3,
+   "tags": []
+  },
+  "flow": 1.8
+ },
+ {
+  "id": "fuel_rail",
+  "slot": "fuel",
+  "name": "Fuel Rail & Pump Kit",
+  "brand": "Tarmac",
+  "tier": 3,
+  "price": 3100,
+  "weight": 9,
+  "quality": 68,
+  "looks": 0,
+  "desc": "Billet fuel rail with a dual-stage pump.",
+  "req": {
+   "level": 7,
+   "tags": []
+  },
+  "flow": 2.2
+ },
+ {
+  "id": "fuel_dual",
+  "slot": "fuel",
+  "name": "Dual-Pump Race System",
+  "brand": "Gridlock",
+  "tier": 4,
+  "price": 7500,
+  "weight": 10,
+  "quality": 84,
+  "looks": 0,
+  "desc": "Twin pumps and massive injectors.",
+  "req": {
+   "level": 12,
+   "tags": []
+  },
+  "flow": 2.8
+ },
+ {
+  "id": "fuel_e85",
+  "slot": "fuel",
+  "name": "E85 Flex-Fuel System",
+  "brand": "Halcyon",
+  "tier": 5,
+  "price": 16000,
+  "weight": 11,
+  "quality": 100,
+  "looks": 0,
+  "desc": "Flex-fuel conversion with enormous flow capacity.",
+  "req": {
+   "level": 20,
+   "tags": []
+  },
+  "flow": 3.5,
+  "hp": 0.03,
+  "mpg": 0.9
+ },
+ {
+  "id": "int_for1",
+  "slot": "internals",
+  "name": "Forged Pistons",
+  "brand": "Vortex",
+  "tier": 2,
+  "price": 1900,
+  "weight": 0,
+  "quality": 52,
+  "looks": 0,
+  "desc": "Forged pistons for increased cylinder pressure tolerance.",
+  "req": {
+   "level": 3,
+   "tags": []
+  },
+  "strength": 1.2,
+  "rpm": 200
+ },
+ {
+  "id": "int_for2",
+  "slot": "internals",
+  "name": "Forged Pistons & Rods",
+  "brand": "Haldane",
+  "tier": 3,
+  "price": 4800,
+  "weight": 0,
+  "quality": 68,
+  "looks": 0,
+  "desc": "Forged pistons and H-beam rods.",
+  "req": {
+   "level": 7,
+   "tags": []
+  },
+  "strength": 1.45,
+  "rpm": 300
+ },
+ {
+  "id": "int_built",
+  "slot": "internals",
+  "name": "Fully Built Bottom End",
+  "brand": "Kinetix",
+  "tier": 4,
+  "price": 11500,
+  "weight": -1,
+  "quality": 84,
+  "looks": 0,
+  "desc": "A fully built bottom end with a forged crank.",
+  "req": {
+   "level": 12,
+   "tags": []
+  },
+  "strength": 1.8,
+  "rpm": 500
+ },
+ {
+  "id": "int_race",
+  "slot": "internals",
+  "name": "Race-Spec Sleeved Block",
+  "brand": "Ironclad",
+  "tier": 5,
+  "price": 28000,
+  "weight": -3,
+  "quality": 100,
+  "looks": 0,
+  "desc": "Sleeved block, titanium rods and coated pistons.",
+  "req": {
+   "level": 20,
+   "tags": [
+    "race"
+   ]
+  },
+  "strength": 2.3,
+  "rpm": 800
+ },
+ {
+  "id": "ecu_flash",
+  "slot": "ecu",
+  "name": "Stage 1 ECU Flash",
+  "brand": "Sable Works",
+  "tier": 1,
+  "price": 650,
+  "weight": 0,
+  "quality": 36,
+  "looks": 0,
+  "desc": "A safe flash tune. Unlocks ECU tuning.",
+  "req": {
+   "level": 1,
+   "tags": [
+    "ecu"
+   ]
+  },
+  "hp": 0.045,
+  "tq": 0.05,
+  "risk": 0.08,
+  "boostMax": 2,
+  "rpm": 0
+ },
+ {
+  "id": "ecu_pig",
+  "slot": "ecu",
+  "name": "Piggyback ECU",
+  "brand": "Apexion",
+  "tier": 2,
+  "price": 1700,
+  "weight": 0.5,
+  "quality": 52,
+  "looks": 0,
+  "desc": "Piggyback controller with adjustable maps.",
+  "req": {
+   "level": 3,
+   "tags": [
+    "ecu"
+   ]
+  },
+  "hp": 0.07,
+  "tq": 0.07,
+  "risk": 0.1,
+  "boostMax": 5,
+  "rpm": 0
+ },
+ {
+  "id": "ecu_stand",
+  "slot": "ecu",
+  "name": "Standalone ECU",
+  "brand": "Nimbus",
+  "tier": 3,
+  "price": 4200,
+  "weight": 1,
+  "quality": 68,
+  "looks": 0,
+  "desc": "Fully programmable standalone engine management.",
+  "req": {
+   "level": 7,
+   "tags": [
+    "ecu"
+   ]
+  },
+  "hp": 0.1,
+  "tq": 0.09,
+  "risk": 0.12,
+  "boostMax": 9,
+  "rpm": 100
+ },
+ {
+  "id": "ecu_pro",
+  "slot": "ecu",
+  "name": "Pro Race ECU",
+  "brand": "Rallis",
+  "tier": 4,
+  "price": 9000,
+  "weight": 1,
+  "quality": 84,
+  "looks": 0,
+  "desc": "Pro-level engine management with traction control and launch.",
+  "req": {
+   "level": 12,
+   "tags": [
+    "ecu"
+   ]
+  },
+  "hp": 0.125,
+  "tq": 0.11,
+  "risk": 0.14,
+  "boostMax": 14,
+  "rpm": 200
+ },
+ {
+  "id": "ecu_race",
+  "slot": "ecu",
+  "name": "Motorsport ECU",
+  "brand": "Stratos",
+  "tier": 5,
+  "price": 18000,
+  "weight": 1,
+  "quality": 100,
+  "looks": 0,
+  "desc": "Motorsport-grade engine management.",
+  "req": {
+   "level": 20,
+   "tags": [
+    "ecu",
+    "race"
+   ]
+  },
+  "hp": 0.15,
+  "tq": 0.13,
+  "risk": 0.15,
+  "boostMax": 22,
+  "rpm": 300
+ },
+ {
+  "id": "ind_cent",
+  "slot": "induction",
+  "name": "Centrifugal Supercharger Kit",
+  "brand": "Quillon",
+  "tier": 3,
+  "price": 9000,
+  "weight": 22,
+  "quality": 68,
+  "looks": 0,
+  "desc": "Belt-driven centrifugal blower. Power builds with revs.",
+  "req": {
+   "level": 7,
+   "tags": [
+    "hoist",
+    "blower"
+   ]
+  },
+  "boost": 6.5,
+  "eff": 0.68,
+  "lag": 0.05,
+  "kind": "sc",
+  "compat": {
+   "aspiration": "na"
+  }
+ },
+ {
+  "id": "ind_turbo_s",
+  "slot": "induction",
+  "name": "Small Turbo Kit",
+  "brand": "Brakeforge",
+  "tier": 2,
+  "price": 5800,
+  "weight": 20,
+  "quality": 52,
+  "looks": 0,
+  "desc": "Spools quickly and adds a healthy punch.",
+  "req": {
+   "level": 3,
+   "tags": [
+    "hoist",
+    "turbo"
+   ]
+  },
+  "boost": 7,
+  "eff": 0.72,
+  "lag": 0.38,
+  "kind": "turbo",
+  "compat": {
+   "aspiration": "na"
+  }
+ },
+ {
+  "id": "ind_turbo_m",
+  "slot": "induction",
+  "name": "Mid-Frame Turbo Kit",
+  "brand": "Tarmac",
+  "tier": 3,
+  "price": 9800,
+  "weight": 26,
+  "quality": 68,
+  "looks": 0,
+  "desc": "A balanced turbo with a big top end.",
+  "req": {
+   "level": 7,
+   "tags": [
+    "hoist",
+    "turbo"
+   ]
+  },
+  "boost": 11,
+  "eff": 0.76,
+  "lag": 0.52,
+  "kind": "turbo",
+  "compat": {
+   "aspiration": "na"
+  }
+ },
+ {
+  "id": "ind_roots",
+  "slot": "induction",
+  "name": "Roots Supercharger Kit",
+  "brand": "Gridlock",
+  "tier": 3,
+  "price": 12000,
+  "weight": 36,
+  "quality": 68,
+  "looks": 0,
+  "desc": "Instant torque, iconic whine.",
+  "req": {
+   "level": 7,
+   "tags": [
+    "hoist",
+    "blower"
+   ]
+  },
+  "boost": 8,
+  "eff": 0.64,
+  "lag": 0,
+  "kind": "sc",
+  "compat": {
+   "aspiration": "na"
+  }
+ },
+ {
+  "id": "ind_turbo_l",
+  "slot": "induction",
+  "name": "Large Turbo Kit",
+  "brand": "Halcyon",
+  "tier": 4,
+  "price": 16500,
+  "weight": 32,
+  "quality": 84,
+  "looks": 0,
+  "desc": "Big power, big lag. Brutal when it hits.",
+  "req": {
+   "level": 12,
+   "tags": [
+    "hoist",
+    "turbo"
+   ]
+  },
+  "boost": 15,
+  "eff": 0.8,
+  "lag": 0.72,
+  "kind": "turbo",
+  "compat": {
+   "aspiration": "na"
+  }
+ },
+ {
+  "id": "ind_twin",
+  "slot": "induction",
+  "name": "Twin-Turbo Kit",
+  "brand": "Vortex",
+  "tier": 4,
+  "price": 26000,
+  "weight": 44,
+  "quality": 84,
+  "looks": 0,
+  "desc": "Twin turbos for quick spool and huge power.",
+  "req": {
+   "level": 12,
+   "tags": [
+    "hoist",
+    "turbo"
+   ]
+  },
+  "boost": 16,
+  "eff": 0.83,
+  "lag": 0.45,
+  "kind": "turbo",
+  "compat": {
+   "aspiration": "na"
+  }
+ },
+ {
+  "id": "ind_twscrew",
+  "slot": "induction",
+  "name": "Twin-Screw Supercharger Kit",
+  "brand": "Haldane",
+  "tier": 5,
+  "price": 24000,
+  "weight": 34,
+  "quality": 100,
+  "looks": 0,
+  "desc": "Efficient twin-screw blower with massive torque.",
+  "req": {
+   "level": 20,
+   "tags": [
+    "hoist",
+    "blower",
+    "race"
+   ]
+  },
+  "boost": 12,
+  "eff": 0.76,
+  "lag": 0,
+  "kind": "sc",
+  "compat": {
+   "aspiration": "na"
+  }
+ },
+ {
+  "id": "tm_5spd",
+  "slot": "transmission",
+  "name": "5-Speed Close-Ratio Manual",
+  "brand": "Kinetix",
+  "tier": 1,
+  "price": 900,
+  "weight": 46,
+  "quality": 36,
+  "looks": 0,
+  "desc": "A tougher five-speed with quicker shifts.",
+  "req": {
+   "level": 1,
+   "tags": []
+  },
+  "type": "manual",
+  "gears": [
+   3.58,
+   2.05,
+   1.38,
+   1,
+   0.82
+  ],
+  "cap": 300,
+  "eff": 0.95,
+  "shift": 0.36,
+  "layouts": [
+   "FWD",
+   "RWD",
+   "AWD"
+  ],
+  "sound": "manual"
+ },
+ {
+  "id": "tm_6spd",
+  "slot": "transmission",
+  "name": "6-Speed Manual",
+  "brand": "Ironclad",
+  "tier": 2,
+  "price": 2400,
+  "weight": 50,
+  "quality": 52,
+  "looks": 0,
+  "desc": "Close-spaced six-speed manual.",
+  "req": {
+   "level": 3,
+   "tags": []
+  },
+  "type": "manual",
+  "gears": [
+   3.62,
+   2.19,
+   1.55,
+   1.19,
+   0.97,
+   0.8
+  ],
+  "cap": 380,
+  "eff": 0.955,
+  "shift": 0.3,
+  "layouts": [
+   "FWD",
+   "RWD",
+   "AWD"
+  ],
+  "sound": "manual"
+ },
+ {
+  "id": "ta_6auto",
+  "slot": "transmission",
+  "name": "Performance 6-Speed Auto",
+  "brand": "Sable Works",
+  "tier": 2,
+  "price": 3000,
+  "weight": 76,
+  "quality": 52,
+  "looks": 0,
+  "desc": "Beefed-up automatic with shorter shifts.",
+  "req": {
+   "level": 3,
+   "tags": []
+  },
+  "type": "auto",
+  "gears": [
+   4.17,
+   2.34,
+   1.52,
+   1.14,
+   0.87,
+   0.69
+  ],
+  "cap": 480,
+  "eff": 0.88,
+  "shift": 0.2,
+  "layouts": [
+   "FWD",
+   "RWD",
+   "AWD"
+  ],
+  "sound": "auto"
+ },
+ {
+  "id": "tm_6close",
+  "slot": "transmission",
+  "name": "Close-Ratio 6-Speed Manual",
+  "brand": "Apexion",
+  "tier": 3,
+  "price": 4600,
+  "weight": 52,
+  "quality": 68,
+  "looks": 0,
+  "desc": "Race-style gear spacing.",
+  "req": {
+   "level": 7,
+   "tags": []
+  },
+  "type": "manual",
+  "gears": [
+   3.3,
+   2.2,
+   1.65,
+   1.3,
+   1.05,
+   0.88
+  ],
+  "cap": 520,
+  "eff": 0.96,
+  "shift": 0.26,
+  "layouts": [
+   "FWD",
+   "RWD",
+   "AWD"
+  ],
+  "sound": "manual"
+ },
+ {
+  "id": "ta_8auto",
+  "slot": "transmission",
+  "name": "Performance 8-Speed Auto",
+  "brand": "Nimbus",
+  "tier": 3,
+  "price": 5500,
+  "weight": 84,
+  "quality": 68,
+  "looks": 0,
+  "desc": "Lightning-quick eight-speed automatic.",
+  "req": {
+   "level": 7,
+   "tags": []
+  },
+  "type": "auto",
+  "gears": [
+   4.7,
+   3.13,
+   2.1,
+   1.67,
+   1.29,
+   1,
+   0.84,
+   0.67
+  ],
+  "cap": 680,
+  "eff": 0.915,
+  "shift": 0.14,
+  "layouts": [
+   "FWD",
+   "RWD",
+   "AWD"
+  ],
+  "sound": "auto"
+ },
+ {
+  "id": "tm_6hd",
+  "slot": "transmission",
+  "name": "Heavy-Duty 6-Speed Manual",
+  "brand": "Rallis",
+  "tier": 4,
+  "price": 8400,
+  "weight": 56,
+  "quality": 84,
+  "looks": 0,
+  "desc": "Built for serious torque.",
+  "req": {
+   "level": 12,
+   "tags": []
+  },
+  "type": "manual",
+  "gears": [
+   3.1,
+   2.1,
+   1.6,
+   1.3,
+   1.1,
+   0.92
+  ],
+  "cap": 800,
+  "eff": 0.96,
+  "shift": 0.24,
+  "layouts": [
+   "FWD",
+   "RWD",
+   "AWD"
+  ],
+  "sound": "manual"
+ },
+ {
+  "id": "tq_dct",
+  "slot": "transmission",
+  "name": "Dual-Clutch 7-Speed",
+  "brand": "Stratos",
+  "tier": 4,
+  "price": 11500,
+  "weight": 80,
+  "quality": 84,
+  "looks": 0,
+  "desc": "Lightning shifts from a dual-clutch gearbox.",
+  "req": {
+   "level": 12,
+   "tags": [
+    "seq"
+   ]
+  },
+  "type": "dct",
+  "gears": [
+   3.9,
+   2.5,
+   1.8,
+   1.4,
+   1.1,
+   0.9,
+   0.75
+  ],
+  "cap": 650,
+  "eff": 0.955,
+  "shift": 0.08,
+  "layouts": [
+   "FWD",
+   "RWD",
+   "AWD"
+  ],
+  "sound": "dct"
+ },
+ {
+  "id": "ts_seq6",
+  "slot": "transmission",
+  "name": "Sequential Dog-Box 6-Speed",
+  "brand": "Quillon",
+  "tier": 4,
+  "price": 14500,
+  "weight": 48,
+  "quality": 84,
+  "looks": 0,
+  "desc": "Motorsport sequential with a flat-shift.",
+  "req": {
+   "level": 12,
+   "tags": [
+    "seq"
+   ]
+  },
+  "type": "seq",
+  "gears": [
+   3,
+   2.1,
+   1.65,
+   1.35,
+   1.12,
+   0.94
+  ],
+  "cap": 850,
+  "eff": 0.975,
+  "shift": 0.05,
+  "layouts": [
+   "FWD",
+   "RWD",
+   "AWD"
+  ],
+  "sound": "seq"
+ },
+ {
+  "id": "tm_drag3",
+  "slot": "transmission",
+  "name": "Drag 3-Speed Auto",
+  "brand": "Brakeforge",
+  "tier": 3,
+  "price": 7200,
+  "weight": 72,
+  "quality": 68,
+  "looks": 0,
+  "desc": "Brute-force drag automatic.",
+  "req": {
+   "level": 7,
+   "tags": [
+    "seq"
+   ]
+  },
+  "type": "auto",
+  "gears": [
+   2.9,
+   1.6,
+   1
+  ],
+  "cap": 1400,
+  "eff": 0.92,
+  "shift": 0.18,
+  "layouts": [
+   "FWD",
+   "RWD",
+   "AWD"
+  ],
+  "sound": "auto"
+ },
+ {
+  "id": "ts_seq7",
+  "slot": "transmission",
+  "name": "Sequential Dog-Box 7-Speed",
+  "brand": "Tarmac",
+  "tier": 5,
+  "price": 32000,
+  "weight": 44,
+  "quality": 100,
+  "looks": 0,
+  "desc": "The pinnacle of racing gearboxes.",
+  "req": {
+   "level": 20,
+   "tags": [
+    "seq",
+    "race"
+   ]
+  },
+  "type": "seq",
+  "gears": [
+   3.2,
+   2.3,
+   1.8,
+   1.5,
+   1.25,
+   1.05,
+   0.88
+  ],
+  "cap": 1150,
+  "eff": 0.98,
+  "shift": 0.03,
+  "layouts": [
+   "FWD",
+   "RWD",
+   "AWD"
+  ],
+  "sound": "seq"
+ },
+ {
+  "id": "cl_s1",
+  "slot": "clutch",
+  "name": "Stage 1 Clutch",
+  "brand": "Gridlock",
+  "tier": 1,
+  "price": 350,
+  "weight": 7,
+  "quality": 36,
+  "looks": 0,
+  "desc": "Upgraded organic clutch.",
+  "req": {
+   "level": 1,
+   "tags": []
+  },
+  "cap": 330,
+  "shift": 0
+ },
+ {
+  "id": "cl_s2",
+  "slot": "clutch",
+  "name": "Stage 2 Clutch",
+  "brand": "Halcyon",
+  "tier": 2,
+  "price": 750,
+  "weight": 7,
+  "quality": 52,
+  "looks": 0,
+  "desc": "Heavy-duty clutch with stronger springs.",
+  "req": {
+   "level": 3,
+   "tags": []
+  },
+  "cap": 480,
+  "shift": 0
+ },
+ {
+  "id": "cl_s3",
+  "slot": "clutch",
+  "name": "Stage 3 Clutch",
+  "brand": "Vortex",
+  "tier": 3,
+  "price": 1500,
+  "weight": 6.5,
+  "quality": 68,
+  "looks": 0,
+  "desc": "Sintered clutch.",
+  "req": {
+   "level": 7,
+   "tags": []
+  },
+  "cap": 680,
+  "shift": -0.01
+ },
+ {
+  "id": "cl_sint",
+  "slot": "clutch",
+  "name": "Sintered Race Clutch",
+  "brand": "Haldane",
+  "tier": 4,
+  "price": 2800,
+  "weight": 6,
+  "quality": 84,
+  "looks": 0,
+  "desc": "Light and grippy sintered metallic disc.",
+  "req": {
+   "level": 12,
+   "tags": []
+  },
+  "cap": 900,
+  "shift": -0.02
+ },
+ {
+  "id": "cl_twin",
+  "slot": "clutch",
+  "name": "Twin-Plate Clutch",
+  "brand": "Kinetix",
+  "tier": 4,
+  "price": 4600,
+  "weight": 7,
+  "quality": 84,
+  "looks": 0,
+  "desc": "Twin-plate with a short-throw action.",
+  "req": {
+   "level": 12,
+   "tags": []
+  },
+  "cap": 1150,
+  "shift": -0.02
+ },
+ {
+  "id": "cl_tri",
+  "slot": "clutch",
+  "name": "Triple-Plate Race Clutch",
+  "brand": "Ironclad",
+  "tier": 5,
+  "price": 7500,
+  "weight": 8,
+  "quality": 100,
+  "looks": 0,
+  "desc": "Handles almost any power level.",
+  "req": {
+   "level": 20,
+   "tags": []
+  },
+  "cap": 1600,
+  "shift": -0.03
+ },
+ {
+  "id": "diff_lsd1",
+  "slot": "differential",
+  "name": "1-Way LSD",
+  "brand": "Sable Works",
+  "tier": 2,
+  "price": 900,
+  "weight": 12,
+  "quality": 52,
+  "looks": 0,
+  "desc": "Locks under acceleration to put power down.",
+  "req": {
+   "level": 3,
+   "tags": []
+  },
+  "traction": 0.07,
+  "eff": 0.985,
+  "fd": 3.9,
+  "handling": 0,
+  "variants": {
+   "ratio": {
+    "label": "Final Drive",
+    "values": [
+     3.42,
+     3.73,
+     3.9,
+     4.1,
+     4.3,
+     4.56
+    ],
+    "unit": ":1"
+   }
+  }
+ },
+ {
+  "id": "diff_hel",
+  "slot": "differential",
+  "name": "Helical LSD",
+  "brand": "Apexion",
+  "tier": 2,
+  "price": 1400,
+  "weight": 11,
+  "quality": 52,
+  "looks": 0,
+  "desc": "Smooth, torque-biasing helical differential.",
+  "req": {
+   "level": 3,
+   "tags": []
+  },
+  "traction": 0.09,
+  "eff": 0.987,
+  "fd": 3.9,
+  "handling": 0,
+  "variants": {
+   "ratio": {
+    "label": "Final Drive",
+    "values": [
+     3.42,
+     3.73,
+     3.9,
+     4.1,
+     4.3,
+     4.56
+    ],
+    "unit": ":1"
+   }
+  }
+ },
+ {
+  "id": "diff_tor",
+  "slot": "differential",
+  "name": "Torque-Sensing Differential",
+  "brand": "Nimbus",
+  "tier": 3,
+  "price": 2600,
+  "weight": 11,
+  "quality": 68,
+  "looks": 0,
+  "desc": "Progressive torque-sensing differential.",
+  "req": {
+   "level": 7,
+   "tags": []
+  },
+  "traction": 0.12,
+  "eff": 0.988,
+  "fd": 3.9,
+  "handling": 1,
+  "variants": {
+   "ratio": {
+    "label": "Final Drive",
+    "values": [
+     3.42,
+     3.73,
+     3.9,
+     4.1,
+     4.3,
+     4.56
+    ],
+    "unit": ":1"
+   }
+  }
+ },
+ {
+  "id": "diff_2way",
+  "slot": "differential",
+  "name": "2-Way Plate LSD",
+  "brand": "Rallis",
+  "tier": 4,
+  "price": 4800,
+  "weight": 13,
+  "quality": 84,
+  "looks": 0,
+  "desc": "Locks on throttle and trail braking.",
+  "req": {
+   "level": 12,
+   "tags": []
+  },
+  "traction": 0.16,
+  "eff": 0.985,
+  "fd": 3.9,
+  "handling": 2,
+  "variants": {
+   "ratio": {
+    "label": "Final Drive",
+    "values": [
+     3.42,
+     3.73,
+     3.9,
+     4.1,
+     4.3,
+     4.56
+    ],
+    "unit": ":1"
+   }
+  }
+ },
+ {
+  "id": "diff_act",
+  "slot": "differential",
+  "name": "Active Electronic Diff",
+  "brand": "Stratos",
+  "tier": 5,
+  "price": 11500,
+  "weight": 14,
+  "quality": 100,
+  "looks": 0,
+  "desc": "Fully electronic torque vectoring.",
+  "req": {
+   "level": 20,
+   "tags": []
+  },
+  "traction": 0.2,
+  "eff": 0.99,
+  "fd": 3.9,
+  "handling": 4,
+  "variants": {
+   "ratio": {
+    "label": "Final Drive",
+    "values": [
+     3.42,
+     3.73,
+     3.9,
+     4.1,
+     4.3,
+     4.56
+    ],
+    "unit": ":1"
+   }
+  }
+ },
+ {
+  "id": "ax_str",
+  "slot": "axles",
+  "name": "Strengthened Axles",
+  "brand": "Quillon",
+  "tier": 2,
+  "price": 800,
+  "weight": 15,
+  "quality": 52,
+  "looks": 0,
+  "desc": "Stronger shafts and CV joints.",
+  "req": {
+   "level": 3,
+   "tags": []
+  },
+  "cap": 720,
+  "loss": -0.004
+ },
+ {
+  "id": "ax_chro",
+  "slot": "axles",
+  "name": "Chromoly Axles",
+  "brand": "Brakeforge",
+  "tier": 3,
+  "price": 1900,
+  "weight": 14,
+  "quality": 68,
+  "looks": 0,
+  "desc": "Chromoly shafts for serious torque.",
+  "req": {
+   "level": 7,
+   "tags": []
+  },
+  "cap": 1050,
+  "loss": -0.01
+ },
+ {
+  "id": "ax_carb",
+  "slot": "axles",
+  "name": "Carbon Driveshaft & Axles",
+  "brand": "Tarmac",
+  "tier": 4,
+  "price": 4500,
+  "weight": 7,
+  "quality": 84,
+  "looks": 0,
+  "desc": "Carbon-fibre prop shaft cuts rotating mass.",
+  "req": {
+   "level": 12,
+   "tags": [
+    "carbon"
+   ]
+  },
+  "cap": 1500,
+  "loss": -0.018
+ },
+ {
+  "id": "ax_race",
+  "slot": "axles",
+  "name": "Race Driveline",
+  "brand": "Gridlock",
+  "tier": 5,
+  "price": 9000,
+  "weight": 8,
+  "quality": 100,
+  "looks": 0,
+  "desc": "Indestructible race-spec driveline.",
+  "req": {
+   "level": 20,
+   "tags": []
+  },
+  "cap": 2300,
+  "loss": -0.025
+ },
+ {
+  "id": "dt_fwd",
+  "slot": "drivetrain",
+  "name": "FWD Conversion Kit",
+  "brand": "Halcyon",
+  "tier": 2,
+  "price": 3200,
+  "weight": 0,
+  "quality": 52,
+  "looks": 0,
+  "desc": "Convert to front-wheel drive.",
+  "req": {
+   "level": 3,
+   "tags": []
+  },
+  "layout": "FWD",
+  "loss": 0.12
+ },
+ {
+  "id": "dt_rwd",
+  "slot": "drivetrain",
+  "name": "RWD Conversion Kit",
+  "brand": "Vortex",
+  "tier": 3,
+  "price": 6500,
+  "weight": 18,
+  "quality": 68,
+  "looks": 0,
+  "desc": "Convert to rear-wheel drive. Includes basic OEM transmission/diff if needed.",
+  "req": {
+   "level": 7,
+   "tags": []
+  },
+  "layout": "RWD",
+  "loss": 0.14
+ },
+ {
+  "id": "dt_awd",
+  "slot": "drivetrain",
+  "name": "AWD Conversion Kit",
+  "brand": "Haldane",
+  "tier": 4,
+  "price": 12500,
+  "weight": 62,
+  "quality": 84,
+  "looks": 0,
+  "desc": "Full all-wheel-drive conversion with a centre diff.",
+  "req": {
+   "level": 12,
+   "tags": []
+  },
+  "layout": "AWD",
+  "loss": 0.19
+ },
+ {
+  "id": "sus_spring",
+  "slot": "suspension",
+  "name": "Lowering Springs",
+  "brand": "Kinetix",
+  "tier": 1,
+  "price": 420,
+  "weight": 30,
+  "quality": 36,
+  "looks": 3,
+  "desc": "Drops the car 25 mm and firms up the ride.",
+  "req": {
+   "level": 1,
+   "tags": []
+  },
+  "handling": 4.5,
+  "type": "springs",
+  "comfort": 5,
+  "ride": -25,
+  "adj": false,
+  "rideMin": -25,
+  "rideMax": -25
+ },
+ {
+  "id": "sus_sport",
+  "slot": "suspension",
+  "name": "Sport Coilovers",
+  "brand": "Ironclad",
+  "tier": 2,
+  "price": 1500,
+  "weight": 31,
+  "quality": 52,
+  "looks": 4,
+  "desc": "Height-adjustable coilovers.",
+  "req": {
+   "level": 3,
+   "tags": []
+  },
+  "handling": 7.5,
+  "type": "coilover",
+  "comfort": 4,
+  "adj": true,
+  "rideMin": -55,
+  "rideMax": 10
+ },
+ {
+  "id": "sus_air",
+  "slot": "suspension",
+  "name": "Air Suspension",
+  "brand": "Sable Works",
+  "tier": 3,
+  "price": 5800,
+  "weight": 42,
+  "quality": 68,
+  "looks": 8,
+  "desc": "Slam it at the show, raise it for the road.",
+  "req": {
+   "level": 7,
+   "tags": []
+  },
+  "handling": 6,
+  "type": "air",
+  "comfort": 8,
+  "adj": true,
+  "rideMin": -110,
+  "rideMax": 20
+ },
+ {
+  "id": "sus_race",
+  "slot": "suspension",
+  "name": "Race Coilovers",
+  "brand": "Apexion",
+  "tier": 4,
+  "price": 4200,
+  "weight": 29,
+  "quality": 84,
+  "looks": 4,
+  "desc": "Remote-reservoir race coilovers.",
+  "req": {
+   "level": 12,
+   "tags": []
+  },
+  "handling": 11.5,
+  "type": "coilover",
+  "comfort": 2,
+  "adj": true,
+  "rideMin": -80,
+  "rideMax": 0
+ },
+ {
+  "id": "sus_pro",
+  "slot": "suspension",
+  "name": "Pro-Damper Track Coilovers",
+  "brand": "Nimbus",
+  "tier": 5,
+  "price": 12000,
+  "weight": 27,
+  "quality": 100,
+  "looks": 3,
+  "desc": "Motorsport multi-way adjustable dampers.",
+  "req": {
+   "level": 20,
+   "tags": []
+  },
+  "handling": 15,
+  "type": "coilover",
+  "comfort": 1,
+  "adj": true,
+  "rideMin": -70,
+  "rideMax": 0
+ },
+ {
+  "id": "sb_1",
+  "slot": "swaybars",
+  "name": "Sport Sway Bars",
+  "brand": "Rallis",
+  "tier": 1,
+  "price": 280,
+  "weight": 5,
+  "quality": 36,
+  "looks": 0,
+  "desc": "Thicker front and rear bars.",
+  "req": {
+   "level": 1,
+   "tags": []
+  },
+  "handling": 2.5
+ },
+ {
+  "id": "sb_2",
+  "slot": "swaybars",
+  "name": "Adjustable Sway Bars",
+  "brand": "Stratos",
+  "tier": 2,
+  "price": 650,
+  "weight": 5,
+  "quality": 52,
+  "looks": 0,
+  "desc": "Blade-adjustable sway bar set.",
+  "req": {
+   "level": 3,
+   "tags": []
+  },
+  "handling": 4.5
+ },
+ {
+  "id": "sb_3",
+  "slot": "swaybars",
+  "name": "Hollow Race Sway Bars",
+  "brand": "Quillon",
+  "tier": 3,
+  "price": 1300,
+  "weight": 4,
+  "quality": 68,
+  "looks": 0,
+  "desc": "Lightweight hollow race bars.",
+  "req": {
+   "level": 7,
+   "tags": []
+  },
+  "handling": 6.5
+ },
+ {
+  "id": "sb_4",
+  "slot": "swaybars",
+  "name": "Billet Race Sway Bars",
+  "brand": "Brakeforge",
+  "tier": 4,
+  "price": 2400,
+  "weight": 4,
+  "quality": 84,
+  "looks": 0,
+  "desc": "Billet bars with a splined centre.",
+  "req": {
+   "level": 12,
+   "tags": []
+  },
+  "handling": 8.5
+ },
+ {
+  "id": "ca_1",
+  "slot": "controlarms",
+  "name": "Adjustable Control Arms",
+  "brand": "Tarmac",
+  "tier": 2,
+  "price": 780,
+  "weight": 11,
+  "quality": 52,
+  "looks": 0,
+  "desc": "Camber-adjustable arms.",
+  "req": {
+   "level": 3,
+   "tags": []
+  },
+  "handling": 3.5
+ },
+ {
+  "id": "ca_2",
+  "slot": "controlarms",
+  "name": "Forged Control Arms",
+  "brand": "Gridlock",
+  "tier": 3,
+  "price": 1900,
+  "weight": 10,
+  "quality": 68,
+  "looks": 0,
+  "desc": "Forged aluminium control arms with spherical bearings.",
+  "req": {
+   "level": 7,
+   "tags": []
+  },
+  "handling": 5.5
+ },
+ {
+  "id": "ca_3",
+  "slot": "controlarms",
+  "name": "Race Control Arms",
+  "brand": "Halcyon",
+  "tier": 4,
+  "price": 4100,
+  "weight": 9,
+  "quality": 84,
+  "looks": 0,
+  "desc": "Spherical race arms.",
+  "req": {
+   "level": 12,
+   "tags": []
+  },
+  "handling": 7.5
+ },
+ {
+  "id": "ca_4",
+  "slot": "controlarms",
+  "name": "Billet Race Control Arms",
+  "brand": "Vortex",
+  "tier": 5,
+  "price": 8000,
+  "weight": 8,
+  "quality": 100,
+  "looks": 0,
+  "desc": "Fully-adjustable billet arms.",
+  "req": {
+   "level": 20,
+   "tags": []
+  },
+  "handling": 9.5
+ },
+ {
+  "id": "bmp_lip",
+  "slot": "bumper",
+  "name": "Front Lip Bumper",
+  "brand": "Haldane",
+  "tier": 1,
+  "price": 900,
+  "weight": 12,
+  "quality": 36,
+  "looks": 3,
+  "desc": "Bumper with a subtle chin lip.",
+  "req": {
+   "level": 1,
+   "tags": []
+  },
+  "cd": 0,
+  "df": 0.012,
+  "visual": {
+   "style": "lip"
+  }
+ },
+ {
+  "id": "bmp_sport",
+  "slot": "bumper",
+  "name": "Sport Bumpers",
+  "brand": "Kinetix",
+  "tier": 2,
+  "price": 1900,
+  "weight": 13,
+  "quality": 52,
+  "looks": 5,
+  "desc": "Sporty intakes and a deeper splitter.",
+  "req": {
+   "level": 3,
+   "tags": []
+  },
+  "cd": -0.002,
+  "df": 0.02,
+  "visual": {
+   "style": "sport"
+  }
+ },
+ {
+  "id": "bmp_aggr",
+  "slot": "bumper",
+  "name": "Aggressive Bumpers",
+  "brand": "Ironclad",
+  "tier": 3,
+  "price": 3800,
+  "weight": 12.5,
+  "quality": 68,
+  "looks": 8,
+  "desc": "Canards, big intakes and a prominent splitter.",
+  "req": {
+   "level": 7,
+   "tags": []
+  },
+  "cd": 0.004,
+  "df": 0.04,
+  "visual": {
+   "style": "aggr"
+  }
+ },
+ {
+  "id": "bmp_carb",
+  "slot": "bumper",
+  "name": "Carbon Splitter Bumpers",
+  "brand": "Sable Works",
+  "tier": 4,
+  "price": 6500,
+  "weight": 8,
+  "quality": 84,
+  "looks": 10,
+  "desc": "Carbon-fibre bumpers with a huge splitter.",
+  "req": {
+   "level": 12,
+   "tags": [
+    "carbon"
+   ]
+  },
+  "cd": 0.003,
+  "df": 0.06,
+  "visual": {
+   "style": "carbon"
+  }
+ },
+ {
+  "id": "bmp_race",
+  "slot": "bumper",
+  "name": "Race Bumpers",
+  "brand": "Apexion",
+  "tier": 5,
+  "price": 9500,
+  "weight": 7,
+  "quality": 100,
+  "looks": 9,
+  "desc": "Track-spec bumpers with tow hook and ducting.",
+  "req": {
+   "level": 20,
+   "tags": [
+    "carbon"
+   ]
+  },
+  "cd": 0.006,
+  "df": 0.08,
+  "visual": {
+   "style": "race"
+  }
+ },
+ {
+  "id": "hd_vent",
+  "slot": "hood",
+  "name": "Vented Hood",
+  "brand": "Nimbus",
+  "tier": 1,
+  "price": 700,
+  "weight": 13,
+  "quality": 36,
+  "looks": 3,
+  "desc": "Heat extraction vents.",
+  "req": {
+   "level": 1,
+   "tags": []
+  },
+  "cd": 0,
+  "df": 0,
+  "visual": {
+   "style": "vent"
+  }
+ },
+ {
+  "id": "hd_scoop",
+  "slot": "hood",
+  "name": "Scooped Hood",
+  "brand": "Rallis",
+  "tier": 2,
+  "price": 1400,
+  "weight": 14,
+  "quality": 52,
+  "looks": 5,
+  "desc": "A functional scoop and aggressive stance.",
+  "req": {
+   "level": 3,
+   "tags": []
+  },
+  "cd": 0.004,
+  "df": 0,
+  "visual": {
+   "style": "scoop"
+  }
+ },
+ {
+  "id": "hd_alu",
+  "slot": "hood",
+  "name": "Aluminium Hood",
+  "brand": "Stratos",
+  "tier": 2,
+  "price": 1100,
+  "weight": 8,
+  "quality": 52,
+  "looks": 3,
+  "desc": "Lightweight aluminium hood.",
+  "req": {
+   "level": 3,
+   "tags": []
+  },
+  "cd": 0,
+  "df": 0,
+  "visual": {
+   "style": "alu"
+  }
+ },
+ {
+  "id": "hd_carb",
+  "slot": "hood",
+  "name": "Carbon Hood",
+  "brand": "Quillon",
+  "tier": 3,
+  "price": 3200,
+  "weight": 5,
+  "quality": 68,
+  "looks": 7,
+  "desc": "Carbon-fibre hood. Saves almost 10 kg.",
+  "req": {
+   "level": 7,
+   "tags": [
+    "carbon"
+   ]
+  },
+  "cd": 0,
+  "df": 0,
+  "visual": {
+   "style": "carbon"
+  }
+ },
+ {
+  "id": "hd_cvent",
+  "slot": "hood",
+  "name": "Carbon Vented Hood",
+  "brand": "Brakeforge",
+  "tier": 4,
+  "price": 5000,
+  "weight": 5.5,
+  "quality": 84,
+  "looks": 9,
+  "desc": "Carbon vented hood with a pair of louvres.",
+  "req": {
+   "level": 12,
+   "tags": [
+    "carbon"
+   ]
+  },
+  "cd": 0,
+  "df": 0,
+  "visual": {
+   "style": "carbonvent"
+  }
+ },
+ {
+  "id": "sp_lip",
+  "slot": "spoiler",
+  "name": "Trunk Lip Spoiler",
+  "brand": "Tarmac",
+  "tier": 1,
+  "price": 320,
+  "weight": 2,
+  "quality": 36,
+  "looks": 3,
+  "desc": "A subtle lip on the trunk edge.",
+  "req": {
+   "level": 1,
+   "tags": []
+  },
+  "cd": 0.001,
+  "df": 0.02,
+  "visual": {
+   "style": "lip"
+  }
+ },
+ {
+  "id": "sp_duck",
+  "slot": "spoiler",
+  "name": "Ducktail Spoiler",
+  "brand": "Gridlock",
+  "tier": 2,
+  "price": 780,
+  "weight": 3,
+  "quality": 52,
+  "looks": 5,
+  "desc": "Retro ducktail spoiler.",
+  "req": {
+   "level": 3,
+   "tags": []
+  },
+  "cd": 0.002,
+  "df": 0.03,
+  "visual": {
+   "style": "ducktail"
+  }
+ },
+ {
+  "id": "sp_wl",
+  "slot": "spoiler",
+  "name": "Low GT Wing",
+  "brand": "Halcyon",
+  "tier": 2,
+  "price": 1350,
+  "weight": 5,
+  "quality": 52,
+  "looks": 6,
+  "desc": "Small GT wing on low stands.",
+  "req": {
+   "level": 3,
+   "tags": []
+  },
+  "cd": 0.005,
+  "df": 0.07,
+  "visual": {
+   "style": "wing_low"
+  },
+  "compat": {
+   "notStyles": [
+    "pickup"
+   ]
+  }
+ },
+ {
+  "id": "sp_gt",
+  "slot": "spoiler",
+  "name": "GT Wing",
+  "brand": "Vortex",
+  "tier": 3,
+  "price": 2900,
+  "weight": 7,
+  "quality": 68,
+  "looks": 8,
+  "desc": "Track-ready adjustable GT wing.",
+  "req": {
+   "level": 7,
+   "tags": []
+  },
+  "cd": 0.012,
+  "df": 0.12,
+  "visual": {
+   "style": "wing_gt"
+  },
+  "compat": {
+   "notStyles": [
+    "pickup"
+   ]
+  }
+ },
+ {
+  "id": "sp_cw",
+  "slot": "spoiler",
+  "name": "Carbon Wing",
+  "brand": "Haldane",
+  "tier": 4,
+  "price": 5400,
+  "weight": 4,
+  "quality": 84,
+  "looks": 10,
+  "desc": "Carbon-fibre wing with big endplates.",
+  "req": {
+   "level": 12,
+   "tags": [
+    "carbon"
+   ]
+  },
+  "cd": 0.014,
+  "df": 0.16,
+  "visual": {
+   "style": "wing_carbon"
+  },
+  "compat": {
+   "notStyles": [
+    "pickup"
+   ]
+  }
+ },
+ {
+  "id": "sp_swan",
+  "slot": "spoiler",
+  "name": "Swan-Neck Wing",
+  "brand": "Kinetix",
+  "tier": 5,
+  "price": 8800,
+  "weight": 4,
+  "quality": 100,
+  "looks": 12,
+  "desc": "Swan-neck mounted GT3-style wing.",
+  "req": {
+   "level": 20,
+   "tags": [
+    "carbon"
+   ]
+  },
+  "cd": 0.017,
+  "df": 0.23,
+  "visual": {
+   "style": "wing_swan"
+  },
+  "compat": {
+   "notStyles": [
+    "pickup"
+   ]
+  }
+ },
+ {
+  "id": "fd_flare",
+  "slot": "fenders",
+  "name": "Fender Flares",
+  "brand": "Ironclad",
+  "tier": 2,
+  "price": 1800,
+  "weight": 4,
+  "quality": 52,
+  "looks": 5,
+  "desc": "Bolt-on flares for slightly wider rubber.",
+  "req": {
+   "level": 4,
+   "tags": [
+    "weld"
+   ]
+  },
+  "widthBonus": 20,
+  "visual": {
+   "style": "flare"
+  }
+ },
+ {
+  "id": "fd_wide",
+  "slot": "fenders",
+  "name": "Wide-Body Kit",
+  "brand": "Sable Works",
+  "tier": 3,
+  "price": 4500,
+  "weight": 10,
+  "quality": 68,
+  "looks": 9,
+  "desc": "Riveted wide-body fenders.",
+  "req": {
+   "level": 8,
+   "tags": [
+    "weld"
+   ]
+  },
+  "widthBonus": 40,
+  "cd": 0.006,
+  "visual": {
+   "style": "wide"
+  }
+ },
+ {
+  "id": "fd_widex",
+  "slot": "fenders",
+  "name": "Extreme Wide-Body Kit",
+  "brand": "Apexion",
+  "tier": 4,
+  "price": 8800,
+  "weight": 16,
+  "quality": 84,
+  "looks": 12,
+  "desc": "Massive over-fenders for enormous rubber.",
+  "req": {
+   "level": 13,
+   "tags": [
+    "weld",
+    "wide"
+   ]
+  },
+  "widthBonus": 70,
+  "cd": 0.012,
+  "df": 0.02,
+  "visual": {
+   "style": "widex"
+  }
+ },
+ {
+  "id": "fd_race",
+  "slot": "fenders",
+  "name": "Race Wide-Body",
+  "brand": "Nimbus",
+  "tier": 5,
+  "price": 16000,
+  "weight": 14,
+  "quality": 100,
+  "looks": 14,
+  "desc": "Full race aero fenders.",
+  "req": {
+   "level": 20,
+   "tags": [
+    "weld",
+    "wide",
+    "carbon"
+   ]
+  },
+  "widthBonus": 100,
+  "cd": 0.014,
+  "df": 0.04,
+  "visual": {
+   "style": "race"
+  }
+ },
+ {
+  "id": "sk_sport",
+  "slot": "skirts",
+  "name": "Sport Side Skirts",
+  "brand": "Rallis",
+  "tier": 1,
+  "price": 550,
+  "weight": 5,
+  "quality": 36,
+  "looks": 3,
+  "desc": "Subtle side skirts.",
+  "req": {
+   "level": 1,
+   "tags": []
+  },
+  "cd": 0,
+  "df": 0.005,
+  "visual": {
+   "style": "sport"
+  }
+ },
+ {
+  "id": "sk_aero",
+  "slot": "skirts",
+  "name": "Aero Side Skirts",
+  "brand": "Stratos",
+  "tier": 2,
+  "price": 1200,
+  "weight": 6,
+  "quality": 52,
+  "looks": 5,
+  "desc": "Aero skirts to smooth airflow along the sills.",
+  "req": {
+   "level": 3,
+   "tags": []
+  },
+  "cd": -0.002,
+  "df": 0.012,
+  "visual": {
+   "style": "aero"
+  }
+ },
+ {
+  "id": "sk_carb",
+  "slot": "skirts",
+  "name": "Carbon Side Skirts",
+  "brand": "Quillon",
+  "tier": 3,
+  "price": 2600,
+  "weight": 3,
+  "quality": 68,
+  "looks": 7,
+  "desc": "Lightweight carbon skirts.",
+  "req": {
+   "level": 7,
+   "tags": [
+    "carbon"
+   ]
+  },
+  "cd": -0.002,
+  "df": 0.016,
+  "visual": {
+   "style": "carbon"
+  }
+ },
+ {
+  "id": "sk_race",
+  "slot": "skirts",
+  "name": "Race Side Skirts",
+  "brand": "Brakeforge",
+  "tier": 4,
+  "price": 3800,
+  "weight": 3.5,
+  "quality": 84,
+  "looks": 7,
+  "desc": "Skirts with a double-stage splitter blade.",
+  "req": {
+   "level": 12,
+   "tags": [
+    "carbon"
+   ]
+  },
+  "cd": -0.001,
+  "df": 0.02,
+  "visual": {
+   "style": "race"
+  }
+ },
+ {
+  "id": "bk_st",
+  "slot": "bodykit",
+  "name": "Street Aero Kit",
+  "brand": "Tarmac",
+  "tier": 2,
+  "price": 3200,
+  "weight": 8,
+  "quality": 52,
+  "looks": 6,
+  "desc": "Splitter, skirts and diffuser in one box.",
+  "req": {
+   "level": 3,
+   "tags": []
+  },
+  "cd": 0.002,
+  "df": 0.03,
+  "visual": {
+   "style": "street"
+  }
+ },
+ {
+  "id": "bk_sp",
+  "slot": "bodykit",
+  "name": "Sport Aero Kit",
+  "brand": "Gridlock",
+  "tier": 3,
+  "price": 6800,
+  "weight": 10,
+  "quality": 68,
+  "looks": 9,
+  "desc": "Full sport aero with canards.",
+  "req": {
+   "level": 7,
+   "tags": []
+  },
+  "cd": 0.006,
+  "df": 0.07,
+  "visual": {
+   "style": "sport"
+  }
+ },
+ {
+  "id": "bk_gt",
+  "slot": "bodykit",
+  "name": "GT Aero Kit",
+  "brand": "Halcyon",
+  "tier": 4,
+  "price": 12500,
+  "weight": 12,
+  "quality": 84,
+  "looks": 12,
+  "desc": "Race-derived front splitter, flicks and diffuser.",
+  "req": {
+   "level": 12,
+   "tags": [
+    "carbon"
+   ]
+  },
+  "cd": 0.01,
+  "df": 0.12,
+  "visual": {
+   "style": "gt"
+  }
+ },
+ {
+  "id": "bk_ultra",
+  "slot": "bodykit",
+  "name": "Ultra Aero Package",
+  "brand": "Vortex",
+  "tier": 5,
+  "price": 24000,
+  "weight": 14,
+  "quality": 100,
+  "looks": 15,
+  "desc": "Track-only aero with a massive diffuser and dive planes.",
+  "req": {
+   "level": 20,
+   "tags": [
+    "carbon",
+    "race"
+   ]
+  },
+  "cd": 0.016,
+  "df": 0.2,
+  "visual": {
+   "style": "ultra"
+  }
+ },
+ {
+  "id": "hl_retro",
+  "slot": "headlights",
+  "name": "Retro Round LED Headlights",
+  "brand": "Haldane",
+  "tier": 1,
+  "price": 380,
+  "weight": 2.2,
+  "quality": 36,
+  "looks": 3,
+  "desc": "Classic round beams with modern LEDs.",
+  "req": {
+   "level": 1,
+   "tags": []
+  },
+  "visual": {
+   "style": "round",
+   "glow": "#fff3c4"
+  }
+ },
+ {
+  "id": "hl_led",
+  "slot": "headlights",
+  "name": "LED Headlights",
+  "brand": "Kinetix",
+  "tier": 2,
+  "price": 480,
+  "weight": 2.2,
+  "quality": 52,
+  "looks": 4,
+  "desc": "Crisp white LED units.",
+  "req": {
+   "level": 3,
+   "tags": []
+  },
+  "visual": {
+   "style": "sharp",
+   "glow": "#e6f4ff"
+  }
+ },
+ {
+  "id": "hl_proj",
+  "slot": "headlights",
+  "name": "Projector Headlights",
+  "brand": "Ironclad",
+  "tier": 2,
+  "price": 620,
+  "weight": 2.2,
+  "quality": 52,
+  "looks": 5,
+  "desc": "Sharp projector units with halos.",
+  "req": {
+   "level": 3,
+   "tags": []
+  },
+  "visual": {
+   "style": "proj",
+   "glow": "#e8f1ff"
+  }
+ },
+ {
+  "id": "hl_bar",
+  "slot": "headlights",
+  "name": "LED Bar Headlights",
+  "brand": "Sable Works",
+  "tier": 3,
+  "price": 1100,
+  "weight": 2.2,
+  "quality": 68,
+  "looks": 8,
+  "desc": "Light-bar styling with sequential indicators.",
+  "req": {
+   "level": 7,
+   "tags": []
+  },
+  "visual": {
+   "style": "bar",
+   "glow": "#d6f3ff"
+  }
+ },
+ {
+  "id": "hl_laser",
+  "slot": "headlights",
+  "name": "Laser Headlights",
+  "brand": "Apexion",
+  "tier": 4,
+  "price": 2500,
+  "weight": 2.2,
+  "quality": 84,
+  "looks": 10,
+  "desc": "Ultra-bright laser high beams.",
+  "req": {
+   "level": 12,
+   "tags": []
+  },
+  "visual": {
+   "style": "laser",
+   "glow": "#c9ecff"
+  }
+ },
+ {
+  "id": "tl_smoke",
+  "slot": "taillights",
+  "name": "Smoked Taillights",
+  "brand": "Nimbus",
+  "tier": 1,
+  "price": 340,
+  "weight": 1.8,
+  "quality": 36,
+  "looks": 3,
+  "desc": "Smoked tint for a stealthy look.",
+  "req": {
+   "level": 1,
+   "tags": []
+  },
+  "visual": {
+   "style": "smoked",
+   "glow": "#ff2b3a"
+  }
+ },
+ {
+  "id": "tl_led",
+  "slot": "taillights",
+  "name": "LED Taillights",
+  "brand": "Rallis",
+  "tier": 2,
+  "price": 520,
+  "weight": 1.8,
+  "quality": 52,
+  "looks": 4,
+  "desc": "Crisp LED taillights.",
+  "req": {
+   "level": 3,
+   "tags": []
+  },
+  "visual": {
+   "style": "led",
+   "glow": "#ff2b3a"
+  }
+ },
+ {
+  "id": "tl_bar",
+  "slot": "taillights",
+  "name": "Light-Bar Taillights",
+  "brand": "Stratos",
+  "tier": 3,
+  "price": 1000,
+  "weight": 1.8,
+  "quality": 68,
+  "looks": 7,
+  "desc": "Full-width light-bar look.",
+  "req": {
+   "level": 7,
+   "tags": []
+  },
+  "visual": {
+   "style": "bar",
+   "glow": "#ff2b3a"
+  }
+ },
+ {
+  "id": "tl_seq",
+  "slot": "taillights",
+  "name": "Sequential Taillights",
+  "brand": "Quillon",
+  "tier": 3,
+  "price": 1300,
+  "weight": 1.8,
+  "quality": 68,
+  "looks": 8,
+  "desc": "Sequential indicators that sweep.",
+  "req": {
+   "level": 7,
+   "tags": []
+  },
+  "visual": {
+   "style": "seq",
+   "glow": "#ff3d4d"
+  }
+ },
+ {
+  "id": "tl_oled",
+  "slot": "taillights",
+  "name": "OLED Taillights",
+  "brand": "Brakeforge",
+  "tier": 4,
+  "price": 2400,
+  "weight": 1.8,
+  "quality": 84,
+  "looks": 10,
+  "desc": "Ultra-thin OLED panels.",
+  "req": {
+   "level": 12,
+   "tags": []
+  },
+  "visual": {
+   "style": "oled",
+   "glow": "#ff5566"
+  }
+ },
+ {
+  "id": "wh_steel",
+  "slot": "wheels",
+  "name": "Steel Wheels",
+  "brand": "Tarmac",
+  "tier": 1,
+  "price": 320,
+  "weight": 25,
+  "quality": 36,
+  "looks": 1,
+  "desc": "Cheap, strong, ugly. Plain steelies.",
+  "req": {
+   "level": 1,
+   "tags": []
+  },
+  "design": "steel",
+  "grip": 0,
+  "color": "#8d949e",
+  "variants": {
+   "size": {
+    "label": "Wheel Size",
+    "values": [
+     14,
+     15,
+     16
+    ],
+    "unit": "\"",
+    "priceMult": [
+     1,
+     1.12,
+     1.24
+    ],
+    "weightMult": [
+     0.81,
+     0.9,
+     1
+    ]
+   }
+  }
+ },
+ {
+  "id": "wh_cast",
+  "slot": "wheels",
+  "name": "Cast 5-Spoke",
+  "brand": "Gridlock",
+  "tier": 1,
+  "price": 640,
+  "weight": 22,
+  "quality": 36,
+  "looks": 4,
+  "desc": "Simple cast five-spokes.",
+  "req": {
+   "level": 1,
+   "tags": []
+  },
+  "design": "multi5",
+  "grip": 0.01,
+  "color": "#bfc6cf",
+  "variants": {
+   "size": {
+    "label": "Wheel Size",
+    "values": [
+     15,
+     16,
+     17
+    ],
+    "unit": "\"",
+    "priceMult": [
+     1,
+     1.12,
+     1.24
+    ],
+    "weightMult": [
+     0.9,
+     1,
+     1.1
+    ]
+   }
+  }
+ },
+ {
+  "id": "wh_drag",
+  "slot": "wheels",
+  "name": "Drag Wheels",
+  "brand": "Halcyon",
+  "tier": 2,
+  "price": 1100,
+  "weight": 20,
+  "quality": 52,
+  "looks": 5,
+  "desc": "Skinny fronts, wide rears for the strip.",
+  "req": {
+   "level": 3,
+   "tags": []
+  },
+  "design": "drag",
+  "grip": 0,
+  "color": "#d8dde5",
+  "variants": {
+   "size": {
+    "label": "Wheel Size",
+    "values": [
+     15,
+     16,
+     17
+    ],
+    "unit": "\"",
+    "priceMult": [
+     1,
+     1.12,
+     1.24
+    ],
+    "weightMult": [
+     0.9,
+     1,
+     1.1
+    ]
+   }
+  }
+ },
+ {
+  "id": "wh_mesh",
+  "slot": "wheels",
+  "name": "Mesh Wheels",
+  "brand": "Vortex",
+  "tier": 2,
+  "price": 1150,
+  "weight": 21,
+  "quality": 52,
+  "looks": 7,
+  "desc": "Classic mesh — never goes out of style.",
+  "req": {
+   "level": 3,
+   "tags": []
+  },
+  "design": "mesh",
+  "grip": 0.01,
+  "color": "#c9d0d8",
+  "variants": {
+   "size": {
+    "label": "Wheel Size",
+    "values": [
+     16,
+     17,
+     18
+    ],
+    "unit": "\"",
+    "priceMult": [
+     1,
+     1.12,
+     1.24
+    ],
+    "weightMult": [
+     1,
+     1.1,
+     1.21
+    ]
+   }
+  }
+ },
+ {
+  "id": "wh_split",
+  "slot": "wheels",
+  "name": "Split 7-Spoke",
+  "brand": "Haldane",
+  "tier": 2,
+  "price": 1450,
+  "weight": 20,
+  "quality": 52,
+  "looks": 8,
+  "desc": "Slim twin-spoke design.",
+  "req": {
+   "level": 3,
+   "tags": []
+  },
+  "design": "split7",
+  "grip": 0.015,
+  "color": "#dfe4ea",
+  "variants": {
+   "size": {
+    "label": "Wheel Size",
+    "values": [
+     16,
+     17,
+     18,
+     19
+    ],
+    "unit": "\"",
+    "priceMult": [
+     1,
+     1.12,
+     1.24,
+     1.36
+    ],
+    "weightMult": [
+     1,
+     1.1,
+     1.21,
+     1.32
+    ]
+   }
+  }
+ },
+ {
+  "id": "wh_turb",
+  "slot": "wheels",
+  "name": "Turbine Wheels",
+  "brand": "Kinetix",
+  "tier": 3,
+  "price": 1900,
+  "weight": 19,
+  "quality": 68,
+  "looks": 8,
+  "desc": "Turbine-fan inspired aero wheels.",
+  "req": {
+   "level": 7,
+   "tags": []
+  },
+  "design": "turbine",
+  "grip": 0.015,
+  "color": "#b8c0ca",
+  "variants": {
+   "size": {
+    "label": "Wheel Size",
+    "values": [
+     17,
+     18,
+     19
+    ],
+    "unit": "\"",
+    "priceMult": [
+     1,
+     1.12,
+     1.24
+    ],
+    "weightMult": [
+     1.1,
+     1.21,
+     1.32
+    ]
+   }
+  }
+ },
+ {
+  "id": "wh_deep",
+  "slot": "wheels",
+  "name": "Deep-Dish Wheels",
+  "brand": "Ironclad",
+  "tier": 3,
+  "price": 2300,
+  "weight": 22,
+  "quality": 68,
+  "looks": 10,
+  "desc": "Stanced, wide and flush.",
+  "req": {
+   "level": 7,
+   "tags": []
+  },
+  "design": "deepdish",
+  "grip": 0.01,
+  "color": "#e8ecf1",
+  "variants": {
+   "size": {
+    "label": "Wheel Size",
+    "values": [
+     17,
+     18,
+     19,
+     20
+    ],
+    "unit": "\"",
+    "priceMult": [
+     1,
+     1.12,
+     1.24,
+     1.36
+    ],
+    "weightMult": [
+     1.1,
+     1.21,
+     1.32,
+     1.43
+    ]
+   }
+  }
+ },
+ {
+  "id": "wh_forged",
+  "slot": "wheels",
+  "name": "Forged 10-Spoke",
+  "brand": "Sable Works",
+  "tier": 4,
+  "price": 3800,
+  "weight": 15,
+  "quality": 84,
+  "looks": 10,
+  "desc": "Ultra-light forged monoblocks.",
+  "req": {
+   "level": 12,
+   "tags": [
+    "carbon"
+   ]
+  },
+  "design": "forged10",
+  "grip": 0.03,
+  "color": "#2b2f36",
+  "variants": {
+   "size": {
+    "label": "Wheel Size",
+    "values": [
+     17,
+     18,
+     19,
+     20,
+     21
+    ],
+    "unit": "\"",
+    "priceMult": [
+     1,
+     1.12,
+     1.24,
+     1.36,
+     1.48
+    ],
+    "weightMult": [
+     1.1,
+     1.21,
+     1.32,
+     1.43,
+     1.55
+    ]
+   }
+  }
+ },
+ {
+  "id": "wh_aero",
+  "slot": "wheels",
+  "name": "Aero Disc Wheels",
+  "brand": "Apexion",
+  "tier": 4,
+  "price": 4600,
+  "weight": 16,
+  "quality": 84,
+  "looks": 11,
+  "desc": "Smooth aero discs for low drag.",
+  "req": {
+   "level": 12,
+   "tags": []
+  },
+  "design": "aero",
+  "grip": 0.025,
+  "color": "#1c1f25",
+  "variants": {
+   "size": {
+    "label": "Wheel Size",
+    "values": [
+     18,
+     19,
+     20,
+     21
+    ],
+    "unit": "\"",
+    "priceMult": [
+     1,
+     1.12,
+     1.24,
+     1.36
+    ],
+    "weightMult": [
+     1.21,
+     1.32,
+     1.43,
+     1.55
+    ]
+   }
+  }
+ },
+ {
+  "id": "wh_race",
+  "slot": "wheels",
+  "name": "Center-Lock Race Wheels",
+  "brand": "Nimbus",
+  "tier": 5,
+  "price": 7200,
+  "weight": 12.5,
+  "quality": 100,
+  "looks": 12,
+  "desc": "Gold center-locks used by the pros.",
+  "req": {
+   "level": 20,
+   "tags": [
+    "carbon"
+   ]
+  },
+  "design": "race7",
+  "grip": 0.04,
+  "color": "#d6a64a",
+  "variants": {
+   "size": {
+    "label": "Wheel Size",
+    "values": [
+     18,
+     19,
+     20,
+     21
+    ],
+    "unit": "\"",
+    "priceMult": [
+     1,
+     1.12,
+     1.24,
+     1.36
+    ],
+    "weightMult": [
+     1.21,
+     1.32,
+     1.43,
+     1.55
+    ]
+   }
+  }
+ },
+ {
+  "id": "tire_eco",
+  "slot": "tires",
+  "name": "Eco Tires",
+  "brand": "Rallis",
+  "tier": 1,
+  "price": 380,
+  "weight": 36,
+  "quality": 36,
+  "looks": 1,
+  "desc": "Low rolling resistance.",
+  "req": {
+   "level": 1,
+   "tags": []
+  },
+  "compound": "eco",
+  "grip": 0.9,
+  "launch": 0.88,
+  "mpg": 1.05,
+  "tread": 100,
+  "variants": {
+   "width": {
+    "label": "Tire Width",
+    "values": [
+     155,
+     165,
+     175,
+     185,
+     195,
+     205,
+     215,
+     225,
+     235,
+     245,
+     255,
+     265,
+     275,
+     285,
+     295,
+     305,
+     315,
+     325,
+     335,
+     345,
+     355
+    ],
+    "unit": "mm",
+    "priceMult": [
+     0.66,
+     0.72,
+     0.79,
+     0.86,
+     0.93,
+     1,
+     1.07,
+     1.15,
+     1.23,
+     1.31,
+     1.39,
+     1.47,
+     1.55,
+     1.64,
+     1.73,
+     1.81,
+     1.9,
+     2,
+     2.09,
+     2.18,
+     2.28
+    ]
+   }
+  }
+ },
+ {
+  "id": "tire_all",
+  "slot": "tires",
+  "name": "All-Season Tires",
+  "brand": "Stratos",
+  "tier": 1,
+  "price": 520,
+  "weight": 36,
+  "quality": 36,
+  "looks": 1,
+  "desc": "A solid all-rounder.",
+  "req": {
+   "level": 1,
+   "tags": []
+  },
+  "compound": "all",
+  "grip": 1.02,
+  "launch": 1,
+  "mpg": 1,
+  "tread": 100,
+  "variants": {
+   "width": {
+    "label": "Tire Width",
+    "values": [
+     155,
+     165,
+     175,
+     185,
+     195,
+     205,
+     215,
+     225,
+     235,
+     245,
+     255,
+     265,
+     275,
+     285,
+     295,
+     305,
+     315,
+     325,
+     335,
+     345,
+     355
+    ],
+    "unit": "mm",
+    "priceMult": [
+     0.66,
+     0.72,
+     0.79,
+     0.86,
+     0.93,
+     1,
+     1.07,
+     1.15,
+     1.23,
+     1.31,
+     1.39,
+     1.47,
+     1.55,
+     1.64,
+     1.73,
+     1.81,
+     1.9,
+     2,
+     2.09,
+     2.18,
+     2.28
+    ]
+   }
+  }
+ },
+ {
+  "id": "tire_sport",
+  "slot": "tires",
+  "name": "Sport Tires",
+  "brand": "Quillon",
+  "tier": 2,
+  "price": 980,
+  "weight": 36,
+  "quality": 52,
+  "looks": 1,
+  "desc": "Soft compound sport tires.",
+  "req": {
+   "level": 3,
+   "tags": []
+  },
+  "compound": "sport",
+  "grip": 1.18,
+  "launch": 1.15,
+  "mpg": 0.97,
+  "tread": 100,
+  "variants": {
+   "width": {
+    "label": "Tire Width",
+    "values": [
+     155,
+     165,
+     175,
+     185,
+     195,
+     205,
+     215,
+     225,
+     235,
+     245,
+     255,
+     265,
+     275,
+     285,
+     295,
+     305,
+     315,
+     325,
+     335,
+     345,
+     355
+    ],
+    "unit": "mm",
+    "priceMult": [
+     0.66,
+     0.72,
+     0.79,
+     0.86,
+     0.93,
+     1,
+     1.07,
+     1.15,
+     1.23,
+     1.31,
+     1.39,
+     1.47,
+     1.55,
+     1.64,
+     1.73,
+     1.81,
+     1.9,
+     2,
+     2.09,
+     2.18,
+     2.28
+    ]
+   }
+  }
+ },
+ {
+  "id": "tire_perf",
+  "slot": "tires",
+  "name": "Max-Performance Tires",
+  "brand": "Brakeforge",
+  "tier": 3,
+  "price": 1600,
+  "weight": 36,
+  "quality": 68,
+  "looks": 1,
+  "desc": "Ultra-high-performance summer tires.",
+  "req": {
+   "level": 7,
+   "tags": []
+  },
+  "compound": "perf",
+  "grip": 1.34,
+  "launch": 1.3,
+  "mpg": 0.94,
+  "tread": 100,
+  "variants": {
+   "width": {
+    "label": "Tire Width",
+    "values": [
+     155,
+     165,
+     175,
+     185,
+     195,
+     205,
+     215,
+     225,
+     235,
+     245,
+     255,
+     265,
+     275,
+     285,
+     295,
+     305,
+     315,
+     325,
+     335,
+     345,
+     355
+    ],
+    "unit": "mm",
+    "priceMult": [
+     0.66,
+     0.72,
+     0.79,
+     0.86,
+     0.93,
+     1,
+     1.07,
+     1.15,
+     1.23,
+     1.31,
+     1.39,
+     1.47,
+     1.55,
+     1.64,
+     1.73,
+     1.81,
+     1.9,
+     2,
+     2.09,
+     2.18,
+     2.28
+    ]
+   }
+  }
+ },
+ {
+  "id": "tire_drag",
+  "slot": "tires",
+  "name": "Drag Radials",
+  "brand": "Tarmac",
+  "tier": 3,
+  "price": 1800,
+  "weight": 36,
+  "quality": 68,
+  "looks": 1,
+  "desc": "Sticky radials built for hard launches.",
+  "req": {
+   "level": 7,
+   "tags": []
+  },
+  "compound": "drag",
+  "grip": 0.85,
+  "launch": 1.72,
+  "mpg": 0.92,
+  "tread": 100,
+  "variants": {
+   "width": {
+    "label": "Tire Width",
+    "values": [
+     155,
+     165,
+     175,
+     185,
+     195,
+     205,
+     215,
+     225,
+     235,
+     245,
+     255,
+     265,
+     275,
+     285,
+     295,
+     305,
+     315,
+     325,
+     335,
+     345,
+     355
+    ],
+    "unit": "mm",
+    "priceMult": [
+     0.66,
+     0.72,
+     0.79,
+     0.86,
+     0.93,
+     1,
+     1.07,
+     1.15,
+     1.23,
+     1.31,
+     1.39,
+     1.47,
+     1.55,
+     1.64,
+     1.73,
+     1.81,
+     1.9,
+     2,
+     2.09,
+     2.18,
+     2.28
+    ]
+   }
+  }
+ },
+ {
+  "id": "tire_track",
+  "slot": "tires",
+  "name": "Semi-Slick Track Tires",
+  "brand": "Gridlock",
+  "tier": 4,
+  "price": 2300,
+  "weight": 36,
+  "quality": 84,
+  "looks": 1,
+  "desc": "DOT-legal semi-slicks.",
+  "req": {
+   "level": 12,
+   "tags": []
+  },
+  "compound": "track",
+  "grip": 1.52,
+  "launch": 1.5,
+  "mpg": 0.9,
+  "tread": 100,
+  "variants": {
+   "width": {
+    "label": "Tire Width",
+    "values": [
+     155,
+     165,
+     175,
+     185,
+     195,
+     205,
+     215,
+     225,
+     235,
+     245,
+     255,
+     265,
+     275,
+     285,
+     295,
+     305,
+     315,
+     325,
+     335,
+     345,
+     355
+    ],
+    "unit": "mm",
+    "priceMult": [
+     0.66,
+     0.72,
+     0.79,
+     0.86,
+     0.93,
+     1,
+     1.07,
+     1.15,
+     1.23,
+     1.31,
+     1.39,
+     1.47,
+     1.55,
+     1.64,
+     1.73,
+     1.81,
+     1.9,
+     2,
+     2.09,
+     2.18,
+     2.28
+    ]
+   }
+  }
+ },
+ {
+  "id": "tire_slick",
+  "slot": "tires",
+  "name": "Full Slick Tires",
+  "brand": "Halcyon",
+  "tier": 5,
+  "price": 3500,
+  "weight": 36,
+  "quality": 100,
+  "looks": 1,
+  "desc": "Pure racing slicks.",
+  "req": {
+   "level": 20,
+   "tags": [
+    "race"
+   ]
+  },
+  "compound": "slick",
+  "grip": 1.72,
+  "launch": 1.72,
+  "mpg": 0.88,
+  "tread": 100,
+  "variants": {
+   "width": {
+    "label": "Tire Width",
+    "values": [
+     155,
+     165,
+     175,
+     185,
+     195,
+     205,
+     215,
+     225,
+     235,
+     245,
+     255,
+     265,
+     275,
+     285,
+     295,
+     305,
+     315,
+     325,
+     335,
+     345,
+     355
+    ],
+    "unit": "mm",
+    "priceMult": [
+     0.66,
+     0.72,
+     0.79,
+     0.86,
+     0.93,
+     1,
+     1.07,
+     1.15,
+     1.23,
+     1.31,
+     1.39,
+     1.47,
+     1.55,
+     1.64,
+     1.73,
+     1.81,
+     1.9,
+     2,
+     2.09,
+     2.18,
+     2.28
+    ]
+   }
+  }
+ },
+ {
+  "id": "rot_slot",
+  "slot": "rotors",
+  "name": "Slotted Rotors",
+  "brand": "Vortex",
+  "tier": 1,
+  "price": 450,
+  "weight": 15,
+  "quality": 36,
+  "looks": 0,
+  "desc": "Slotted rotors shed gas and dust.",
+  "req": {
+   "level": 1,
+   "tags": []
+  },
+  "force": 1.14,
+  "diam": 290,
+  "fade": 1.1,
+  "compat": {
+   "minWheel": 15
+  }
+ },
+ {
+  "id": "rot_drill",
+  "slot": "rotors",
+  "name": "Drilled Rotors",
+  "brand": "Haldane",
+  "tier": 2,
+  "price": 780,
+  "weight": 14,
+  "quality": 52,
+  "looks": 0,
+  "desc": "Drilled for faster cooling.",
+  "req": {
+   "level": 3,
+   "tags": []
+  },
+  "force": 1.22,
+  "diam": 310,
+  "fade": 1.15,
+  "compat": {
+   "minWheel": 16
+  }
+ },
+ {
+  "id": "rot_two",
+  "slot": "rotors",
+  "name": "Two-Piece Floating Rotors",
+  "brand": "Kinetix",
+  "tier": 3,
+  "price": 1900,
+  "weight": 12,
+  "quality": 68,
+  "looks": 0,
+  "desc": "Aluminium hat and floating discs.",
+  "req": {
+   "level": 7,
+   "tags": []
+  },
+  "force": 1.38,
+  "diam": 345,
+  "fade": 1.3,
+  "compat": {
+   "minWheel": 17
+  }
+ },
+ {
+  "id": "rot_cc",
+  "slot": "rotors",
+  "name": "Carbon-Ceramic Rotors",
+  "brand": "Ironclad",
+  "tier": 5,
+  "price": 9500,
+  "weight": 9,
+  "quality": 100,
+  "looks": 0,
+  "desc": "Carbon-ceramic discs. Immune to fade.",
+  "req": {
+   "level": 20,
+   "tags": [
+    "cc"
+   ]
+  },
+  "force": 1.6,
+  "diam": 380,
+  "fade": 1.8,
+  "compat": {
+   "minWheel": 18
+  }
+ },
+ {
+  "id": "cal_4",
+  "slot": "calipers",
+  "name": "Four-Piston Calipers",
+  "brand": "Sable Works",
+  "tier": 2,
+  "price": 900,
+  "weight": 9,
+  "quality": 52,
+  "looks": 0,
+  "desc": "Fixed four-piston calipers.",
+  "req": {
+   "level": 3,
+   "tags": []
+  },
+  "mult": 1.2,
+  "visual": {
+   "color": "red"
+  },
+  "variants": {
+   "color": {
+    "label": "Colour",
+    "values": [
+     "red",
+     "yellow",
+     "blue",
+     "orange",
+     "gold",
+     "silver",
+     "black"
+    ],
+    "unit": ""
+   }
+  }
+ },
+ {
+  "id": "cal_6",
+  "slot": "calipers",
+  "name": "Six-Piston Calipers",
+  "brand": "Apexion",
+  "tier": 3,
+  "price": 2400,
+  "weight": 10,
+  "quality": 68,
+  "looks": 0,
+  "desc": "Monoblock six-pots.",
+  "req": {
+   "level": 7,
+   "tags": []
+  },
+  "mult": 1.35,
+  "visual": {
+   "color": "red"
+  },
+  "variants": {
+   "color": {
+    "label": "Colour",
+    "values": [
+     "red",
+     "yellow",
+     "blue",
+     "orange",
+     "gold",
+     "silver",
+     "black"
+    ],
+    "unit": ""
+   }
+  }
+ },
+ {
+  "id": "cal_8",
+  "slot": "calipers",
+  "name": "Eight-Piston Calipers",
+  "brand": "Nimbus",
+  "tier": 4,
+  "price": 4500,
+  "weight": 11,
+  "quality": 84,
+  "looks": 0,
+  "desc": "Race-grade eight-piston calipers.",
+  "req": {
+   "level": 12,
+   "tags": []
+  },
+  "mult": 1.5,
+  "visual": {
+   "color": "red"
+  },
+  "variants": {
+   "color": {
+    "label": "Colour",
+    "values": [
+     "red",
+     "yellow",
+     "blue",
+     "orange",
+     "gold",
+     "silver",
+     "black"
+    ],
+    "unit": ""
+   }
+  }
+ },
+ {
+  "id": "pad_street",
+  "slot": "pads",
+  "name": "Street Performance Pads",
+  "brand": "Rallis",
+  "tier": 1,
+  "price": 180,
+  "weight": 3,
+  "quality": 36,
+  "looks": 0,
+  "desc": "Quiet, low dust.",
+  "req": {
+   "level": 1,
+   "tags": []
+  },
+  "mult": 1.12,
+  "fade": 1.05
+ },
+ {
+  "id": "pad_sport",
+  "slot": "pads",
+  "name": "Sport Pads",
+  "brand": "Stratos",
+  "tier": 2,
+  "price": 320,
+  "weight": 3,
+  "quality": 52,
+  "looks": 0,
+  "desc": "Aggressive sport compound.",
+  "req": {
+   "level": 3,
+   "tags": []
+  },
+  "mult": 1.2,
+  "fade": 1.12
+ },
+ {
+  "id": "pad_track",
+  "slot": "pads",
+  "name": "Track Pads",
+  "brand": "Quillon",
+  "tier": 3,
+  "price": 520,
+  "weight": 3,
+  "quality": 68,
+  "looks": 0,
+  "desc": "Squealy but strong.",
+  "req": {
+   "level": 7,
+   "tags": []
+  },
+  "mult": 1.3,
+  "fade": 1.3
+ },
+ {
+  "id": "pad_race",
+  "slot": "pads",
+  "name": "Race Pads",
+  "brand": "Brakeforge",
+  "tier": 4,
+  "price": 780,
+  "weight": 3,
+  "quality": 84,
+  "looks": 0,
+  "desc": "Full race compound.",
+  "req": {
+   "level": 12,
+   "tags": []
+  },
+  "mult": 1.4,
+  "fade": 1.5
+ },
+ {
+  "id": "bbk_1",
+  "slot": "bbk",
+  "name": "Street Big Brake Kit",
+  "brand": "Tarmac",
+  "tier": 2,
+  "price": 2800,
+  "weight": 24,
+  "quality": 52,
+  "looks": 6,
+  "desc": "330 mm discs with four-pot calipers.",
+  "req": {
+   "level": 3,
+   "tags": []
+  },
+  "force": 1.65,
+  "mult": 1,
+  "diam": 330,
+  "fade": 1.24,
+  "compat": {
+   "minWheel": 17
+  },
+  "visual": {
+   "color": "red"
+  },
+  "variants": {
+   "color": {
+    "label": "Colour",
+    "values": [
+     "red",
+     "yellow",
+     "blue",
+     "orange",
+     "gold",
+     "silver",
+     "black"
+    ],
+    "unit": ""
+   }
+  }
+ },
+ {
+  "id": "bbk_2",
+  "slot": "bbk",
+  "name": "Sport Big Brake Kit",
+  "brand": "Gridlock",
+  "tier": 3,
+  "price": 5500,
+  "weight": 24,
+  "quality": 68,
+  "looks": 7,
+  "desc": "355 mm discs with six-pot calipers.",
+  "req": {
+   "level": 7,
+   "tags": []
+  },
+  "force": 1.95,
+  "mult": 1,
+  "diam": 355,
+  "fade": 1.3599999999999999,
+  "compat": {
+   "minWheel": 18
+  },
+  "visual": {
+   "color": "red"
+  },
+  "variants": {
+   "color": {
+    "label": "Colour",
+    "values": [
+     "red",
+     "yellow",
+     "blue",
+     "orange",
+     "gold",
+     "silver",
+     "black"
+    ],
+    "unit": ""
+   }
+  }
+ },
+ {
+  "id": "bbk_3",
+  "slot": "bbk",
+  "name": "Track Big Brake Kit",
+  "brand": "Halcyon",
+  "tier": 4,
+  "price": 9800,
+  "weight": 22,
+  "quality": 84,
+  "looks": 8,
+  "desc": "380 mm two-piece discs and eight-pot calipers.",
+  "req": {
+   "level": 12,
+   "tags": []
+  },
+  "force": 2.3,
+  "mult": 1,
+  "diam": 380,
+  "fade": 1.48,
+  "compat": {
+   "minWheel": 19
+  },
+  "visual": {
+   "color": "yellow"
+  },
+  "variants": {
+   "color": {
+    "label": "Colour",
+    "values": [
+     "red",
+     "yellow",
+     "blue",
+     "orange",
+     "gold",
+     "silver",
+     "black"
+    ],
+    "unit": ""
+   }
+  }
+ },
+ {
+  "id": "bbk_4",
+  "slot": "bbk",
+  "name": "Carbon-Ceramic Kit",
+  "brand": "Vortex",
+  "tier": 5,
+  "price": 22000,
+  "weight": 16,
+  "quality": 100,
+  "looks": 9,
+  "desc": "400 mm carbon-ceramic discs and monoblock calipers.",
+  "req": {
+   "level": 20,
+   "tags": [
+    "cc"
+   ]
+  },
+  "force": 2.8,
+  "mult": 1,
+  "diam": 400,
+  "fade": 1.6,
+  "compat": {
+   "minWheel": 19
+  },
+  "visual": {
+   "color": "gold"
+  },
+  "variants": {
+   "color": {
+    "label": "Colour",
+    "values": [
+     "red",
+     "yellow",
+     "blue",
+     "orange",
+     "gold",
+     "silver",
+     "black"
+    ],
+    "unit": ""
+   }
+  }
+ },
+ {
+  "id": "st_sport",
+  "slot": "seats",
+  "name": "Sport Bucket Seats",
+  "brand": "Haldane",
+  "tier": 2,
+  "price": 1200,
+  "weight": 22,
+  "quality": 52,
+  "looks": 4,
+  "desc": "Fixed-back sports seats.",
+  "req": {
+   "level": 3,
+   "tags": []
+  },
+  "comfort": 6,
+  "handling": 0.5,
+  "visual": {
+   "style": "bucket"
+  }
+ },
+ {
+  "id": "st_lux",
+  "slot": "seats",
+  "name": "Luxury Recliners",
+  "brand": "Kinetix",
+  "tier": 2,
+  "price": 2200,
+  "weight": 40,
+  "quality": 52,
+  "looks": 5,
+  "desc": "Heated, massaging luxury seats.",
+  "req": {
+   "level": 3,
+   "tags": []
+  },
+  "comfort": 10,
+  "visual": {
+   "style": "lux"
+  }
+ },
+ {
+  "id": "st_race",
+  "slot": "seats",
+  "name": "Race Bucket Seats",
+  "brand": "Ironclad",
+  "tier": 3,
+  "price": 2800,
+  "weight": 15,
+  "quality": 68,
+  "looks": 6,
+  "desc": "FIA-approved race buckets.",
+  "req": {
+   "level": 7,
+   "tags": []
+  },
+  "comfort": 3,
+  "handling": 1,
+  "visual": {
+   "style": "race"
+  }
+ },
+ {
+  "id": "st_carb",
+  "slot": "seats",
+  "name": "Carbon Shell Seats",
+  "brand": "Sable Works",
+  "tier": 4,
+  "price": 5400,
+  "weight": 10,
+  "quality": 84,
+  "looks": 9,
+  "desc": "Ultra-light carbon shells.",
+  "req": {
+   "level": 12,
+   "tags": [
+    "carbon"
+   ]
+  },
+  "comfort": 3,
+  "handling": 1.4,
+  "visual": {
+   "style": "carbon"
+  }
+ },
+ {
+  "id": "sw_sport",
+  "slot": "steering",
+  "name": "Sport Steering Wheel",
+  "brand": "Apexion",
+  "tier": 1,
+  "price": 260,
+  "weight": 1.6,
+  "quality": 36,
+  "looks": 2,
+  "desc": "A grippy sport wheel.",
+  "req": {
+   "level": 1,
+   "tags": []
+  },
+  "visual": {
+   "style": "sport"
+  }
+ },
+ {
+  "id": "sw_suede",
+  "slot": "steering",
+  "name": "Suede Steering Wheel",
+  "brand": "Nimbus",
+  "tier": 2,
+  "price": 480,
+  "weight": 1.5,
+  "quality": 52,
+  "looks": 4,
+  "desc": "Suede rim.",
+  "req": {
+   "level": 3,
+   "tags": []
+  },
+  "visual": {
+   "style": "suede"
+  }
+ },
+ {
+  "id": "sw_flat",
+  "slot": "steering",
+  "name": "Flat-Bottom Carbon Wheel",
+  "brand": "Rallis",
+  "tier": 3,
+  "price": 1100,
+  "weight": 1.1,
+  "quality": 68,
+  "looks": 6,
+  "desc": "Carbon flat-bottom steering wheel.",
+  "req": {
+   "level": 7,
+   "tags": [
+    "carbon"
+   ]
+  },
+  "visual": {
+   "style": "flat"
+  }
+ },
+ {
+  "id": "sw_qr",
+  "slot": "steering",
+  "name": "Quick-Release Race Wheel",
+  "brand": "Stratos",
+  "tier": 4,
+  "price": 1800,
+  "weight": 1,
+  "quality": 84,
+  "looks": 6,
+  "desc": "Quick-release hub and race rim.",
+  "req": {
+   "level": 12,
+   "tags": []
+  },
+  "visual": {
+   "style": "race"
+  }
+ },
+ {
+  "id": "ds_sport",
+  "slot": "dash",
+  "name": "Sport Dashboard",
+  "brand": "Quillon",
+  "tier": 2,
+  "price": 900,
+  "weight": 11,
+  "quality": 52,
+  "looks": 4,
+  "desc": "Carbon-look dash trim.",
+  "req": {
+   "level": 3,
+   "tags": []
+  },
+  "visual": {
+   "style": "sport"
+  }
+ },
+ {
+  "id": "ds_digi",
+  "slot": "dash",
+  "name": "Digital Dashboard",
+  "brand": "Brakeforge",
+  "tier": 3,
+  "price": 2800,
+  "weight": 10,
+  "quality": 68,
+  "looks": 7,
+  "desc": "Full-digital cockpit.",
+  "req": {
+   "level": 7,
+   "tags": []
+  },
+  "visual": {
+   "style": "digital"
+  }
+ },
+ {
+  "id": "ds_race",
+  "slot": "dash",
+  "name": "Lightweight Race Dash",
+  "brand": "Tarmac",
+  "tier": 4,
+  "price": 3500,
+  "weight": 5,
+  "quality": 84,
+  "looks": 5,
+  "desc": "Stripped race dash.",
+  "req": {
+   "level": 12,
+   "tags": []
+  },
+  "visual": {
+   "style": "race"
+  }
+ },
+ {
+  "id": "rc_bar",
+  "slot": "rollcage",
+  "name": "Rear Roll Bar",
+  "brand": "Gridlock",
+  "tier": 2,
+  "price": 900,
+  "weight": 12,
+  "quality": 52,
+  "looks": 2,
+  "desc": "Bolt-in rear roll bar.",
+  "req": {
+   "level": 3,
+   "tags": [
+    "weld"
+   ]
+  },
+  "rigid": 2,
+  "comfort": -2,
+  "visual": {
+   "style": "bar"
+  }
+ },
+ {
+  "id": "rc_half",
+  "slot": "rollcage",
+  "name": "Half Roll Cage",
+  "brand": "Halcyon",
+  "tier": 3,
+  "price": 2200,
+  "weight": 26,
+  "quality": 68,
+  "looks": 4,
+  "desc": "Half cage.",
+  "req": {
+   "level": 7,
+   "tags": [
+    "weld"
+   ]
+  },
+  "rigid": 5,
+  "comfort": -4,
+  "visual": {
+   "style": "half"
+  }
+ },
+ {
+  "id": "rc_full",
+  "slot": "rollcage",
+  "name": "Full Roll Cage",
+  "brand": "Vortex",
+  "tier": 4,
+  "price": 4500,
+  "weight": 45,
+  "quality": 84,
+  "looks": 5,
+  "desc": "Full welded-in cage.",
+  "req": {
+   "level": 12,
+   "tags": [
+    "weld"
+   ]
+  },
+  "rigid": 8,
+  "comfort": -6,
+  "visual": {
+   "style": "full"
+  }
+ },
+ {
+  "id": "rc_fia",
+  "slot": "rollcage",
+  "name": "FIA-Spec Cage",
+  "brand": "Haldane",
+  "tier": 5,
+  "price": 8500,
+  "weight": 52,
+  "quality": 100,
+  "looks": 7,
+  "desc": "FIA-certified race cage.",
+  "req": {
+   "level": 20,
+   "tags": [
+    "weld"
+   ]
+  },
+  "rigid": 11,
+  "comfort": -8,
+  "visual": {
+   "style": "fia"
+  }
+ },
+ {
+  "id": "ga_boost",
+  "slot": "gauges",
+  "name": "Boost & Oil Gauges",
+  "brand": "Kinetix",
+  "tier": 1,
+  "price": 260,
+  "weight": 0.6,
+  "quality": 36,
+  "looks": 2,
+  "desc": "A pair of pod gauges.",
+  "req": {
+   "level": 1,
+   "tags": []
+  },
+  "info": 2
+ },
+ {
+  "id": "ga_full",
+  "slot": "gauges",
+  "name": "Full Gauge Set",
+  "brand": "Ironclad",
+  "tier": 2,
+  "price": 850,
+  "weight": 1.2,
+  "quality": 52,
+  "looks": 4,
+  "desc": "Complete A-pillar and console gauge set.",
+  "req": {
+   "level": 3,
+   "tags": []
+  },
+  "info": 3
+ },
+ {
+  "id": "ga_digi",
+  "slot": "gauges",
+  "name": "Digital Gauge Cluster",
+  "brand": "Sable Works",
+  "tier": 3,
+  "price": 2100,
+  "weight": 0.9,
+  "quality": 68,
+  "looks": 6,
+  "desc": "Programmable digital cluster.",
+  "req": {
+   "level": 7,
+   "tags": []
+  },
+  "info": 4
+ },
+ {
+  "id": "ga_race",
+  "slot": "gauges",
+  "name": "Race Data Display",
+  "brand": "Apexion",
+  "tier": 4,
+  "price": 4500,
+  "weight": 0.8,
+  "quality": 84,
+  "looks": 6,
+  "desc": "Data-logging race display.",
+  "req": {
+   "level": 12,
+   "tags": []
+  },
+  "info": 5
+ },
+ {
+  "id": "mat_leather",
+  "slot": "materials",
+  "name": "Leather Trim",
+  "brand": "Nimbus",
+  "tier": 2,
+  "price": 1800,
+  "weight": 12,
+  "quality": 52,
+  "looks": 4,
+  "desc": "Full leather retrim.",
+  "req": {
+   "level": 3,
+   "tags": []
+  },
+  "comfort": 4
+ },
+ {
+  "id": "mat_alc",
+  "slot": "materials",
+  "name": "Alcantara Trim",
+  "brand": "Rallis",
+  "tier": 3,
+  "price": 2900,
+  "weight": 8,
+  "quality": 68,
+  "looks": 6,
+  "desc": "Suede-like Alcantara.",
+  "req": {
+   "level": 7,
+   "tags": []
+  },
+  "comfort": 3
+ },
+ {
+  "id": "mat_carb",
+  "slot": "materials",
+  "name": "Carbon Trim",
+  "brand": "Stratos",
+  "tier": 4,
+  "price": 4500,
+  "weight": 4,
+  "quality": 84,
+  "looks": 8,
+  "desc": "Exposed carbon panels.",
+  "req": {
+   "level": 12,
+   "tags": [
+    "carbon"
+   ]
+  },
+  "comfort": 1
+ },
+ {
+  "id": "mat_exotic",
+  "slot": "materials",
+  "name": "Exotic Hide Trim",
+  "brand": "Quillon",
+  "tier": 5,
+  "price": 9000,
+  "weight": 9,
+  "quality": 100,
+  "looks": 12,
+  "desc": "Hand-stitched exotic leather.",
+  "req": {
+   "level": 20,
+   "tags": []
+  },
+  "comfort": 6
+ },
+ {
+  "id": "paint_white",
+  "slot": "paint",
+  "name": "Arctic White",
+  "brand": "Gloss Lab",
+  "tier": 1,
+  "price": 150,
+  "weight": 0,
+  "quality": 36,
+  "looks": 1,
+  "desc": "Gloss finish.",
+  "req": {
+   "level": 1,
+   "tags": [
+    "paint"
+   ]
+  },
+  "color": "#f2f4f7",
+  "finish": "gloss"
+ },
+ {
+  "id": "paint_black",
+  "slot": "paint",
+  "name": "Jet Black",
+  "brand": "Gloss Lab",
+  "tier": 1,
+  "price": 150,
+  "weight": 0,
+  "quality": 36,
+  "looks": 1,
+  "desc": "Gloss finish.",
+  "req": {
+   "level": 1,
+   "tags": [
+    "paint"
+   ]
+  },
+  "color": "#14151a",
+  "finish": "gloss"
+ },
+ {
+  "id": "paint_red",
+  "slot": "paint",
+  "name": "Signal Red",
+  "brand": "Gloss Lab",
+  "tier": 1,
+  "price": 190,
+  "weight": 0,
+  "quality": 36,
+  "looks": 1,
+  "desc": "Gloss finish.",
+  "req": {
+   "level": 1,
+   "tags": [
+    "paint"
+   ]
+  },
+  "color": "#c8102e",
+  "finish": "gloss"
+ },
+ {
+  "id": "paint_blue",
+  "slot": "paint",
+  "name": "Cobalt Blue",
+  "brand": "Gloss Lab",
+  "tier": 1,
+  "price": 190,
+  "weight": 0,
+  "quality": 36,
+  "looks": 1,
+  "desc": "Gloss finish.",
+  "req": {
+   "level": 1,
+   "tags": [
+    "paint"
+   ]
+  },
+  "color": "#1c4fd8",
+  "finish": "gloss"
+ },
+ {
+  "id": "paint_green",
+  "slot": "paint",
+  "name": "Racing Green",
+  "brand": "Gloss Lab",
+  "tier": 1,
+  "price": 190,
+  "weight": 0,
+  "quality": 36,
+  "looks": 1,
+  "desc": "Gloss finish.",
+  "req": {
+   "level": 1,
+   "tags": [
+    "paint"
+   ]
+  },
+  "color": "#0f6a43",
+  "finish": "gloss"
+ },
+ {
+  "id": "paint_yellow",
+  "slot": "paint",
+  "name": "Solar Yellow",
+  "brand": "Gloss Lab",
+  "tier": 1,
+  "price": 190,
+  "weight": 0,
+  "quality": 36,
+  "looks": 1,
+  "desc": "Gloss finish.",
+  "req": {
+   "level": 1,
+   "tags": [
+    "paint"
+   ]
+  },
+  "color": "#f4c20d",
+  "finish": "gloss"
+ },
+ {
+  "id": "paint_orange",
+  "slot": "paint",
+  "name": "Tangerine",
+  "brand": "Gloss Lab",
+  "tier": 1,
+  "price": 190,
+  "weight": 0,
+  "quality": 36,
+  "looks": 1,
+  "desc": "Gloss finish.",
+  "req": {
+   "level": 1,
+   "tags": [
+    "paint"
+   ]
+  },
+  "color": "#ff6a13",
+  "finish": "gloss"
+ },
+ {
+  "id": "paint_slate",
+  "slot": "paint",
+  "name": "Slate Grey",
+  "brand": "Gloss Lab",
+  "tier": 1,
+  "price": 170,
+  "weight": 0,
+  "quality": 36,
+  "looks": 1,
+  "desc": "Gloss finish.",
+  "req": {
+   "level": 1,
+   "tags": [
+    "paint"
+   ]
+  },
+  "color": "#5f6874",
+  "finish": "gloss"
+ },
+ {
+  "id": "paint_silver",
+  "slot": "paint",
+  "name": "Silver Streak",
+  "brand": "Gloss Lab",
+  "tier": 2,
+  "price": 380,
+  "weight": 0,
+  "quality": 52,
+  "looks": 3,
+  "desc": "Metallic finish.",
+  "req": {
+   "level": 1,
+   "tags": [
+    "paint"
+   ]
+  },
+  "color": "#c3c9d1",
+  "finish": "metallic"
+ },
+ {
+  "id": "paint_gunmetal",
+  "slot": "paint",
+  "name": "Gunmetal",
+  "brand": "Gloss Lab",
+  "tier": 2,
+  "price": 380,
+  "weight": 0,
+  "quality": 52,
+  "looks": 3,
+  "desc": "Metallic finish.",
+  "req": {
+   "level": 1,
+   "tags": [
+    "paint"
+   ]
+  },
+  "color": "#3d434d",
+  "finish": "metallic"
+ },
+ {
+  "id": "paint_midnight",
+  "slot": "paint",
+  "name": "Midnight Blue",
+  "brand": "Gloss Lab",
+  "tier": 2,
+  "price": 420,
+  "weight": 0,
+  "quality": 52,
+  "looks": 3,
+  "desc": "Metallic finish.",
+  "req": {
+   "level": 1,
+   "tags": [
+    "paint"
+   ]
+  },
+  "color": "#16245a",
+  "finish": "metallic"
+ },
+ {
+  "id": "paint_burgundy",
+  "slot": "paint",
+  "name": "Burgundy Metallic",
+  "brand": "Gloss Lab",
+  "tier": 2,
+  "price": 420,
+  "weight": 0,
+  "quality": 52,
+  "looks": 3,
+  "desc": "Metallic finish.",
+  "req": {
+   "level": 1,
+   "tags": [
+    "paint"
+   ]
+  },
+  "color": "#6b1329",
+  "finish": "metallic"
+ },
+ {
+  "id": "paint_pearlwhite",
+  "slot": "paint",
+  "name": "Pearl White",
+  "brand": "Gloss Lab",
+  "tier": 3,
+  "price": 780,
+  "weight": 0,
+  "quality": 68,
+  "looks": 5,
+  "desc": "Pearl finish.",
+  "req": {
+   "level": 1,
+   "tags": [
+    "paint"
+   ]
+  },
+  "color": "#f6f4ee",
+  "finish": "pearl"
+ },
+ {
+  "id": "paint_violet",
+  "slot": "paint",
+  "name": "Violet Pearl",
+  "brand": "Gloss Lab",
+  "tier": 3,
+  "price": 820,
+  "weight": 0,
+  "quality": 68,
+  "looks": 5,
+  "desc": "Pearl finish.",
+  "req": {
+   "level": 1,
+   "tags": [
+    "paint"
+   ]
+  },
+  "color": "#6a3fb5",
+  "finish": "pearl"
+ },
+ {
+  "id": "paint_teal",
+  "slot": "paint",
+  "name": "Teal Pearl",
+  "brand": "Gloss Lab",
+  "tier": 3,
+  "price": 820,
+  "weight": 0,
+  "quality": 68,
+  "looks": 5,
+  "desc": "Pearl finish.",
+  "req": {
+   "level": 1,
+   "tags": [
+    "paint"
+   ]
+  },
+  "color": "#139b9b",
+  "finish": "pearl"
+ },
+ {
+  "id": "paint_matteblack",
+  "slot": "paint",
+  "name": "Matte Black",
+  "brand": "Gloss Lab",
+  "tier": 2,
+  "price": 640,
+  "weight": 0,
+  "quality": 52,
+  "looks": 4,
+  "desc": "Matte finish.",
+  "req": {
+   "level": 1,
+   "tags": [
+    "paint"
+   ]
+  },
+  "color": "#202226",
+  "finish": "matte"
+ },
+ {
+  "id": "paint_olive",
+  "slot": "paint",
+  "name": "Matte Olive",
+  "brand": "Gloss Lab",
+  "tier": 2,
+  "price": 640,
+  "weight": 0,
+  "quality": 52,
+  "looks": 4,
+  "desc": "Matte finish.",
+  "req": {
+   "level": 1,
+   "tags": [
+    "paint"
+   ]
+  },
+  "color": "#5b6141",
+  "finish": "matte"
+ },
+ {
+  "id": "paint_cement",
+  "slot": "paint",
+  "name": "Cement Grey",
+  "brand": "Gloss Lab",
+  "tier": 2,
+  "price": 640,
+  "weight": 0,
+  "quality": 52,
+  "looks": 4,
+  "desc": "Matte finish.",
+  "req": {
+   "level": 1,
+   "tags": [
+    "paint"
+   ]
+  },
+  "color": "#8c9097",
+  "finish": "matte"
+ },
+ {
+  "id": "paint_candyred",
+  "slot": "paint",
+  "name": "Candy Apple Red",
+  "brand": "Gloss Lab",
+  "tier": 4,
+  "price": 1400,
+  "weight": 0,
+  "quality": 84,
+  "looks": 7,
+  "desc": "Candy finish.",
+  "req": {
+   "level": 1,
+   "tags": [
+    "paint"
+   ]
+  },
+  "color": "#d1081f",
+  "finish": "candy"
+ },
+ {
+  "id": "paint_candyblue",
+  "slot": "paint",
+  "name": "Candy Blue",
+  "brand": "Gloss Lab",
+  "tier": 4,
+  "price": 1400,
+  "weight": 0,
+  "quality": 84,
+  "looks": 7,
+  "desc": "Candy finish.",
+  "req": {
+   "level": 1,
+   "tags": [
+    "paint"
+   ]
+  },
+  "color": "#0f6bff",
+  "finish": "candy"
+ },
+ {
+  "id": "paint_chrome",
+  "slot": "paint",
+  "name": "Liquid Chrome",
+  "brand": "Gloss Lab",
+  "tier": 4,
+  "price": 3200,
+  "weight": 0,
+  "quality": 84,
+  "looks": 9,
+  "desc": "Chrome finish.",
+  "req": {
+   "level": 1,
+   "tags": [
+    "paint"
+   ]
+  },
+  "color": "#d9dee5",
+  "finish": "chrome"
+ },
+ {
+  "id": "paint_gold",
+  "slot": "paint",
+  "name": "Gold Chrome",
+  "brand": "Gloss Lab",
+  "tier": 4,
+  "price": 3600,
+  "weight": 0,
+  "quality": 84,
+  "looks": 9,
+  "desc": "Chrome finish.",
+  "req": {
+   "level": 1,
+   "tags": [
+    "paint"
+   ]
+  },
+  "color": "#e0b13a",
+  "finish": "chrome"
+ },
+ {
+  "id": "wr_stripes",
+  "slot": "wrap",
+  "name": "Twin Racing Stripes",
+  "brand": "Gloss Lab",
+  "tier": 1,
+  "price": 600,
+  "weight": 0,
+  "quality": 36,
+  "looks": 5,
+  "desc": "Twin Racing Stripes: a full-body vinyl wrap.",
+  "req": {
+   "level": 1,
+   "tags": [
+    "paint"
+   ]
+  },
+  "kind": "stripes",
+  "c1": "#f5f5f5",
+  "c2": "#101114"
+ },
+ {
+  "id": "wr_checker",
+  "slot": "wrap",
+  "name": "Checker Band",
+  "brand": "Gloss Lab",
+  "tier": 2,
+  "price": 900,
+  "weight": 0,
+  "quality": 52,
+  "looks": 5,
+  "desc": "Checker Band: a full-body vinyl wrap.",
+  "req": {
+   "level": 3,
+   "tags": [
+    "paint"
+   ]
+  },
+  "kind": "checker",
+  "c1": "#101114",
+  "c2": "#f5f5f5"
+ },
+ {
+  "id": "wr_grad",
+  "slot": "wrap",
+  "name": "Sunset Gradient Fade",
+  "brand": "Gloss Lab",
+  "tier": 2,
+  "price": 1100,
+  "weight": 0,
+  "quality": 52,
+  "looks": 5,
+  "desc": "Sunset Gradient Fade: a full-body vinyl wrap.",
+  "req": {
+   "level": 3,
+   "tags": [
+    "paint"
+   ]
+  },
+  "kind": "gradient",
+  "c1": "#ff4d6d",
+  "c2": "#ffb703"
+ },
+ {
+  "id": "wr_camo",
+  "slot": "wrap",
+  "name": "Woodland Camo",
+  "brand": "Gloss Lab",
+  "tier": 2,
+  "price": 1200,
+  "weight": 0,
+  "quality": 52,
+  "looks": 5,
+  "desc": "Woodland Camo: a full-body vinyl wrap.",
+  "req": {
+   "level": 3,
+   "tags": [
+    "paint"
+   ]
+  },
+  "kind": "camo",
+  "c1": "#4a5a34",
+  "c2": "#232a1a"
+ },
+ {
+  "id": "wr_flames",
+  "slot": "wrap",
+  "name": "Flame Licks",
+  "brand": "Gloss Lab",
+  "tier": 3,
+  "price": 1400,
+  "weight": 0,
+  "quality": 68,
+  "looks": 7,
+  "desc": "Flame Licks: a full-body vinyl wrap.",
+  "req": {
+   "level": 7,
+   "tags": [
+    "paint"
+   ]
+  },
+  "kind": "flames",
+  "c1": "#ff7b00",
+  "c2": "#ffd000"
+ },
+ {
+  "id": "wr_hex",
+  "slot": "wrap",
+  "name": "Hex Mesh",
+  "brand": "Gloss Lab",
+  "tier": 3,
+  "price": 1600,
+  "weight": 0,
+  "quality": 68,
+  "looks": 7,
+  "desc": "Hex Mesh: a full-body vinyl wrap.",
+  "req": {
+   "level": 7,
+   "tags": [
+    "paint"
+   ]
+  },
+  "kind": "hex",
+  "c1": "#15171c",
+  "c2": "#2fe6ff"
+ },
+ {
+  "id": "wr_digi",
+  "slot": "wrap",
+  "name": "Digital Camo",
+  "brand": "Gloss Lab",
+  "tier": 3,
+  "price": 1700,
+  "weight": 0,
+  "quality": 68,
+  "looks": 6,
+  "desc": "Digital Camo: a full-body vinyl wrap.",
+  "req": {
+   "level": 7,
+   "tags": [
+    "paint"
+   ]
+  },
+  "kind": "digital",
+  "c1": "#8da1b9",
+  "c2": "#2b3a4f"
+ },
+ {
+  "id": "wr_carbon",
+  "slot": "wrap",
+  "name": "Carbon Weave",
+  "brand": "Gloss Lab",
+  "tier": 3,
+  "price": 2100,
+  "weight": 0,
+  "quality": 68,
+  "looks": 6,
+  "desc": "Carbon Weave: a full-body vinyl wrap.",
+  "req": {
+   "level": 7,
+   "tags": [
+    "paint",
+    "carbon"
+   ]
+  },
+  "kind": "carbon",
+  "c1": "#1b1d22",
+  "c2": "#2e3138"
+ },
+ {
+  "id": "wr_stealth",
+  "slot": "wrap",
+  "name": "Stealth Satin Black",
+  "brand": "Gloss Lab",
+  "tier": 4,
+  "price": 2400,
+  "weight": 0,
+  "quality": 84,
+  "looks": 6,
+  "desc": "Stealth Satin Black: a full-body vinyl wrap.",
+  "req": {
+   "level": 12,
+   "tags": [
+    "paint"
+   ]
+  },
+  "kind": "satin",
+  "c1": "#1a1b1f",
+  "c2": "#2a2c32"
+ },
+ {
+  "id": "wr_sun",
+  "slot": "wrap",
+  "name": "Neon Sunburst",
+  "brand": "Gloss Lab",
+  "tier": 4,
+  "price": 2800,
+  "weight": 0,
+  "quality": 84,
+  "looks": 8,
+  "desc": "Neon Sunburst: a full-body vinyl wrap.",
+  "req": {
+   "level": 12,
+   "tags": [
+    "paint"
+   ]
+  },
+  "kind": "sunburst",
+  "c1": "#ff2e93",
+  "c2": "#00e5ff"
+ },
+ {
+  "id": "tint_0",
+  "slot": "tint",
+  "name": "No Tint",
+  "brand": "Gloss Lab",
+  "tier": 1,
+  "price": 0,
+  "weight": 0,
+  "quality": 36,
+  "looks": 0,
+  "desc": "100% light transmission.",
+  "req": {
+   "level": 1,
+   "tags": []
+  },
+  "opacity": 0
+ },
+ {
+  "id": "tint_light",
+  "slot": "tint",
+  "name": "Light Tint",
+  "brand": "Gloss Lab",
+  "tier": 1,
+  "price": 120,
+  "weight": 0,
+  "quality": 36,
+  "looks": 1.7999999999999998,
+  "desc": "70% light transmission.",
+  "req": {
+   "level": 1,
+   "tags": [
+    "paint"
+   ]
+  },
+  "opacity": 0.3
+ },
+ {
+  "id": "tint_med",
+  "slot": "tint",
+  "name": "Medium Tint",
+  "brand": "Gloss Lab",
+  "tier": 1,
+  "price": 200,
+  "weight": 0,
+  "quality": 36,
+  "looks": 3.3000000000000003,
+  "desc": "45% light transmission.",
+  "req": {
+   "level": 1,
+   "tags": [
+    "paint"
+   ]
+  },
+  "opacity": 0.55
+ },
+ {
+  "id": "tint_dark",
+  "slot": "tint",
+  "name": "Limo Tint",
+  "brand": "Gloss Lab",
+  "tier": 2,
+  "price": 280,
+  "weight": 0,
+  "quality": 52,
+  "looks": 4.92,
+  "desc": "18% light transmission.",
+  "req": {
+   "level": 3,
+   "tags": [
+    "paint"
+   ]
+  },
+  "opacity": 0.82
+ },
+ {
+  "id": "tint_mirror",
+  "slot": "tint",
+  "name": "Mirror Tint",
+  "brand": "Gloss Lab",
+  "tier": 3,
+  "price": 520,
+  "weight": 0,
+  "quality": 68,
+  "looks": 5.4,
+  "desc": "10% light transmission.",
+  "req": {
+   "level": 7,
+   "tags": [
+    "paint"
+   ]
+  },
+  "opacity": 0.9
+ }
+]

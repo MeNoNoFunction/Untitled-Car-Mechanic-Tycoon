@@ -1,0 +1,221 @@
+[
+ {
+  "id": "oil",
+  "name": "Oil & Filter Change",
+  "tier": 0,
+  "work": 12,
+  "pay": [
+   52,
+   70
+  ],
+  "xp": 6,
+  "icon": "oil"
+ },
+ {
+  "id": "tires",
+  "name": "Tire Rotation & Balance",
+  "tier": 0,
+  "work": 16,
+  "pay": [
+   68,
+   92
+  ],
+  "xp": 7,
+  "icon": "tire"
+ },
+ {
+  "id": "battery",
+  "name": "Battery Replacement",
+  "tier": 0,
+  "work": 10,
+  "pay": [
+   48,
+   64
+  ],
+  "xp": 5,
+  "icon": "battery"
+ },
+ {
+  "id": "brakes",
+  "name": "Brake Pad Swap",
+  "tier": 0,
+  "work": 24,
+  "pay": [
+   110,
+   148
+  ],
+  "xp": 10,
+  "icon": "pads"
+ },
+ {
+  "id": "detail",
+  "name": "Full Interior Detail",
+  "tier": 1,
+  "work": 30,
+  "pay": [
+   160,
+   215
+  ],
+  "xp": 14,
+  "icon": "spray"
+ },
+ {
+  "id": "ac",
+  "name": "A/C Recharge",
+  "tier": 1,
+  "work": 26,
+  "pay": [
+   150,
+   200
+  ],
+  "xp": 12,
+  "icon": "fan"
+ },
+ {
+  "id": "diag",
+  "name": "Engine Diagnostics",
+  "tier": 1,
+  "work": 34,
+  "pay": [
+   200,
+   270
+  ],
+  "xp": 16,
+  "icon": "ecu"
+ },
+ {
+  "id": "exhaustfix",
+  "name": "Exhaust Repair",
+  "tier": 1,
+  "work": 38,
+  "pay": [
+   230,
+   300
+  ],
+  "xp": 18,
+  "icon": "exhaust"
+ },
+ {
+  "id": "susp",
+  "name": "Suspension Refresh",
+  "tier": 2,
+  "work": 70,
+  "pay": [
+   480,
+   640
+  ],
+  "xp": 30,
+  "icon": "coilover"
+ },
+ {
+  "id": "clutch",
+  "name": "Clutch Replacement",
+  "tier": 2,
+  "work": 85,
+  "pay": [
+   620,
+   800
+  ],
+  "xp": 36,
+  "icon": "clutch"
+ },
+ {
+  "id": "paintjob",
+  "name": "Respray Panel Job",
+  "tier": 2,
+  "work": 90,
+  "pay": [
+   660,
+   860
+  ],
+  "xp": 38,
+  "icon": "spray",
+  "equip": "paint"
+ },
+ {
+  "id": "tune",
+  "name": "Customer Dyno Tune",
+  "tier": 3,
+  "work": 140,
+  "pay": [
+   1250,
+   1650
+  ],
+  "xp": 60,
+  "icon": "gauge",
+  "equip": "ecu"
+ },
+ {
+  "id": "rebuild",
+  "name": "Engine Rebuild",
+  "tier": 3,
+  "work": 190,
+  "pay": [
+   1850,
+   2450
+  ],
+  "xp": 80,
+  "icon": "piston"
+ },
+ {
+  "id": "trans",
+  "name": "Transmission Rebuild",
+  "tier": 3,
+  "work": 170,
+  "pay": [
+   1700,
+   2250
+  ],
+  "xp": 74,
+  "icon": "gearbox"
+ },
+ {
+  "id": "swap",
+  "name": "Customer Engine Swap",
+  "tier": 4,
+  "work": 340,
+  "pay": [
+   4400,
+   5800
+  ],
+  "xp": 140,
+  "icon": "engine",
+  "equip": "hoist"
+ },
+ {
+  "id": "wide",
+  "name": "Show-Car Prep",
+  "tier": 4,
+  "work": 300,
+  "pay": [
+   3900,
+   5200
+  ],
+  "xp": 125,
+  "icon": "fender"
+ },
+ {
+  "id": "restore",
+  "name": "Classic Restoration",
+  "tier": 5,
+  "work": 650,
+  "pay": [
+   11000,
+   14500
+  ],
+  "xp": 260,
+  "icon": "classic"
+ },
+ {
+  "id": "hyper",
+  "name": "Hypercar Service",
+  "tier": 5,
+  "work": 800,
+  "pay": [
+   15500,
+   20000
+  ],
+  "xp": 340,
+  "icon": "super"
+ }
+]

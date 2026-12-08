@@ -1,0 +1,353 @@
+{
+ "groups": [
+  {
+   "id": "engine",
+   "label": "Engine",
+   "icon": "engine"
+  },
+  {
+   "id": "drivetrain",
+   "label": "Drivetrain",
+   "icon": "gearbox"
+  },
+  {
+   "id": "suspension",
+   "label": "Suspension",
+   "icon": "coilover"
+  },
+  {
+   "id": "exterior",
+   "label": "Exterior",
+   "icon": "spoiler"
+  },
+  {
+   "id": "wheels",
+   "label": "Wheels & Tires",
+   "icon": "wheel"
+  },
+  {
+   "id": "brakes",
+   "label": "Brakes",
+   "icon": "caliper"
+  },
+  {
+   "id": "interior",
+   "label": "Interior",
+   "icon": "seat"
+  }
+ ],
+ "slots": [
+  {
+   "id": "engine",
+   "group": "engine",
+   "label": "Engine Swap",
+   "icon": "engine",
+   "required": true,
+   "applied": false
+  },
+  {
+   "id": "induction",
+   "group": "engine",
+   "label": "Forced Induction",
+   "icon": "turbo",
+   "required": false,
+   "applied": false
+  },
+  {
+   "id": "intake",
+   "group": "engine",
+   "label": "Intake",
+   "icon": "intake",
+   "required": true,
+   "applied": false
+  },
+  {
+   "id": "exhaust",
+   "group": "engine",
+   "label": "Exhaust",
+   "icon": "exhaust",
+   "required": true,
+   "applied": false
+  },
+  {
+   "id": "cooling",
+   "group": "engine",
+   "label": "Cooling",
+   "icon": "radiator",
+   "required": true,
+   "applied": false
+  },
+  {
+   "id": "fuel",
+   "group": "engine",
+   "label": "Fuel System",
+   "icon": "fuel",
+   "required": true,
+   "applied": false
+  },
+  {
+   "id": "internals",
+   "group": "engine",
+   "label": "Internals",
+   "icon": "piston",
+   "required": true,
+   "applied": false
+  },
+  {
+   "id": "ecu",
+   "group": "engine",
+   "label": "ECU",
+   "icon": "ecu",
+   "required": true,
+   "applied": false
+  },
+  {
+   "id": "transmission",
+   "group": "drivetrain",
+   "label": "Transmission",
+   "icon": "gearbox",
+   "required": true,
+   "applied": false
+  },
+  {
+   "id": "clutch",
+   "group": "drivetrain",
+   "label": "Clutch",
+   "icon": "clutch",
+   "required": true,
+   "applied": false
+  },
+  {
+   "id": "differential",
+   "group": "drivetrain",
+   "label": "Differential",
+   "icon": "diff",
+   "required": true,
+   "applied": false
+  },
+  {
+   "id": "axles",
+   "group": "drivetrain",
+   "label": "Axles & Driveshaft",
+   "icon": "axle",
+   "required": true,
+   "applied": false
+  },
+  {
+   "id": "drivetrain",
+   "group": "drivetrain",
+   "label": "Drive Layout",
+   "icon": "layout",
+   "required": true,
+   "applied": false
+  },
+  {
+   "id": "suspension",
+   "group": "suspension",
+   "label": "Springs / Coilovers",
+   "icon": "coilover",
+   "required": true,
+   "applied": false
+  },
+  {
+   "id": "swaybars",
+   "group": "suspension",
+   "label": "Sway Bars",
+   "icon": "swaybar",
+   "required": true,
+   "applied": false
+  },
+  {
+   "id": "controlarms",
+   "group": "suspension",
+   "label": "Control Arms",
+   "icon": "arm",
+   "required": true,
+   "applied": false
+  },
+  {
+   "id": "bumper",
+   "group": "exterior",
+   "label": "Bumpers",
+   "icon": "bumper",
+   "required": true,
+   "applied": false
+  },
+  {
+   "id": "hood",
+   "group": "exterior",
+   "label": "Hood",
+   "icon": "hood",
+   "required": true,
+   "applied": false
+  },
+  {
+   "id": "spoiler",
+   "group": "exterior",
+   "label": "Spoiler",
+   "icon": "spoiler",
+   "required": false,
+   "applied": false
+  },
+  {
+   "id": "fenders",
+   "group": "exterior",
+   "label": "Fenders / Widebody",
+   "icon": "fender",
+   "required": true,
+   "applied": false
+  },
+  {
+   "id": "skirts",
+   "group": "exterior",
+   "label": "Side Skirts",
+   "icon": "skirt",
+   "required": false,
+   "applied": false
+  },
+  {
+   "id": "bodykit",
+   "group": "exterior",
+   "label": "Aero Body Kit",
+   "icon": "bodykit",
+   "required": false,
+   "applied": false
+  },
+  {
+   "id": "headlights",
+   "group": "exterior",
+   "label": "Headlights",
+   "icon": "headlight",
+   "required": true,
+   "applied": false
+  },
+  {
+   "id": "taillights",
+   "group": "exterior",
+   "label": "Taillights",
+   "icon": "taillight",
+   "required": true,
+   "applied": false
+  },
+  {
+   "id": "paint",
+   "group": "exterior",
+   "label": "Paint",
+   "icon": "paint",
+   "required": true,
+   "applied": true
+  },
+  {
+   "id": "wrap",
+   "group": "exterior",
+   "label": "Wraps",
+   "icon": "wrap",
+   "required": false,
+   "applied": true
+  },
+  {
+   "id": "tint",
+   "group": "exterior",
+   "label": "Window Tint",
+   "icon": "tint",
+   "required": true,
+   "applied": true
+  },
+  {
+   "id": "wheels",
+   "group": "wheels",
+   "label": "Wheels",
+   "icon": "wheel",
+   "required": true,
+   "applied": false
+  },
+  {
+   "id": "tires",
+   "group": "wheels",
+   "label": "Tires",
+   "icon": "tire",
+   "required": true,
+   "applied": false
+  },
+  {
+   "id": "rotors",
+   "group": "brakes",
+   "label": "Brake Rotors",
+   "icon": "rotor",
+   "required": true,
+   "applied": false
+  },
+  {
+   "id": "calipers",
+   "group": "brakes",
+   "label": "Calipers",
+   "icon": "caliper",
+   "required": true,
+   "applied": false
+  },
+  {
+   "id": "pads",
+   "group": "brakes",
+   "label": "Brake Pads",
+   "icon": "pads",
+   "required": true,
+   "applied": false
+  },
+  {
+   "id": "bbk",
+   "group": "brakes",
+   "label": "Big Brake Kit",
+   "icon": "bbk",
+   "required": false,
+   "applied": false
+  },
+  {
+   "id": "seats",
+   "group": "interior",
+   "label": "Seats",
+   "icon": "seat",
+   "required": true,
+   "applied": false
+  },
+  {
+   "id": "steering",
+   "group": "interior",
+   "label": "Steering Wheel",
+   "icon": "steering",
+   "required": true,
+   "applied": false
+  },
+  {
+   "id": "dash",
+   "group": "interior",
+   "label": "Dashboard",
+   "icon": "dash",
+   "required": true,
+   "applied": false
+  },
+  {
+   "id": "rollcage",
+   "group": "interior",
+   "label": "Roll Cage",
+   "icon": "cage",
+   "required": false,
+   "applied": false
+  },
+  {
+   "id": "gauges",
+   "group": "interior",
+   "label": "Gauges",
+   "icon": "gauge",
+   "required": true,
+   "applied": false
+  },
+  {
+   "id": "materials",
+   "group": "interior",
+   "label": "Interior Materials",
+   "icon": "material",
+   "required": true,
+   "applied": false
+  }
+ ]
+}

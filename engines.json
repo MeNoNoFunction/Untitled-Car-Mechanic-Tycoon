@@ -1,0 +1,930 @@
+[
+ {
+  "id": "eng_tr13",
+  "slot": "engine",
+  "name": "T13 1.3L Inline-4",
+  "brand": "Torrin",
+  "cfg": "I4",
+  "disp": 1.3,
+  "aspiration": "na",
+  "boost": 0,
+  "hp": 68,
+  "tq": 77,
+  "redline": 6200,
+  "weight": 82,
+  "strength": 1.45,
+  "bay": 1,
+  "price": 700,
+  "tier": 0,
+  "oem": true,
+  "req": {
+   "level": 1,
+   "tags": [
+    "hoist"
+   ]
+  },
+  "desc": "Thrifty, reliable and not remotely quick.",
+  "mpg": 1,
+  "looks": 0,
+  "quality": 35.666666666666664
+ },
+ {
+  "id": "eng_tr16",
+  "slot": "engine",
+  "name": "T16 1.6L Inline-4",
+  "brand": "Torrin",
+  "cfg": "I4",
+  "disp": 1.6,
+  "aspiration": "na",
+  "boost": 0,
+  "hp": 108,
+  "tq": 106,
+  "redline": 6500,
+  "weight": 92,
+  "strength": 1.45,
+  "bay": 1,
+  "price": 1000,
+  "tier": 0,
+  "oem": true,
+  "req": {
+   "level": 1,
+   "tags": [
+    "hoist"
+   ]
+  },
+  "desc": "Torrin's workhorse four.",
+  "mpg": 1,
+  "looks": 0,
+  "quality": 39
+ },
+ {
+  "id": "eng_hm18",
+  "slot": "engine",
+  "name": "K18 1.8L Inline-4",
+  "brand": "Hanamori",
+  "cfg": "I4",
+  "disp": 1.8,
+  "aspiration": "na",
+  "boost": 0,
+  "hp": 142,
+  "tq": 128,
+  "redline": 7200,
+  "weight": 98,
+  "strength": 1.5,
+  "bay": 1,
+  "price": 1800,
+  "tier": 0,
+  "oem": true,
+  "req": {
+   "level": 1,
+   "tags": [
+    "hoist"
+   ]
+  },
+  "desc": "A free-revving twin-cam favourite.",
+  "mpg": 1,
+  "looks": 0,
+  "quality": 41.833333333333336
+ },
+ {
+  "id": "eng_kt25t",
+  "slot": "engine",
+  "name": "K25T 2.5L Turbo I4",
+  "brand": "Kestrel",
+  "cfg": "I4",
+  "disp": 2.5,
+  "aspiration": "turbo",
+  "boost": 12,
+  "hp": 218,
+  "tq": 240,
+  "redline": 6500,
+  "weight": 128,
+  "strength": 1.45,
+  "bay": 1,
+  "price": 3400,
+  "tier": 0,
+  "oem": true,
+  "req": {
+   "level": 1,
+   "tags": [
+    "hoist"
+   ]
+  },
+  "desc": "Punchy mid-boost turbo four.",
+  "mpg": 1,
+  "looks": 0,
+  "quality": 48.16666666666667
+ },
+ {
+  "id": "eng_hm26t",
+  "slot": "engine",
+  "name": "R26 2.6L Twin-Turbo I6",
+  "brand": "Hanamori",
+  "cfg": "I6",
+  "disp": 2.6,
+  "aspiration": "turbo",
+  "boost": 14,
+  "hp": 280,
+  "tq": 290,
+  "redline": 7000,
+  "weight": 190,
+  "strength": 1.7,
+  "bay": 2,
+  "price": 6800,
+  "tier": 0,
+  "oem": true,
+  "req": {
+   "level": 1,
+   "tags": [
+    "hoist"
+   ]
+  },
+  "desc": "The legendary iron-block twin-turbo six. Famously overbuilt.",
+  "mpg": 0.85,
+  "looks": 0,
+  "quality": 53.33333333333333
+ },
+ {
+  "id": "eng_kt30tt",
+  "slot": "engine",
+  "name": "K30 3.0L Twin-Turbo I6",
+  "brand": "Kestrel",
+  "cfg": "I6",
+  "disp": 3,
+  "aspiration": "turbo",
+  "boost": 15,
+  "hp": 385,
+  "tq": 369,
+  "redline": 6800,
+  "weight": 175,
+  "strength": 1.55,
+  "bay": 2,
+  "price": 7400,
+  "tier": 0,
+  "oem": true,
+  "req": {
+   "level": 1,
+   "tags": [
+    "hoist"
+   ]
+  },
+  "desc": "Smooth, strong and ferociously fast.",
+  "mpg": 0.85,
+  "looks": 0,
+  "quality": 62.083333333333336
+ },
+ {
+  "id": "eng_br57",
+  "slot": "engine",
+  "name": "B57 5.7L V8",
+  "brand": "Brannock",
+  "cfg": "V8",
+  "disp": 5.7,
+  "aspiration": "na",
+  "boost": 0,
+  "hp": 330,
+  "tq": 365,
+  "redline": 6000,
+  "weight": 220,
+  "strength": 1.4,
+  "bay": 3,
+  "price": 3800,
+  "tier": 0,
+  "oem": true,
+  "req": {
+   "level": 1,
+   "tags": [
+    "hoist"
+   ]
+  },
+  "desc": "Pushrod rumble.",
+  "mpg": 0.72,
+  "looks": 0,
+  "quality": 57.5
+ },
+ {
+  "id": "eng_br62sc",
+  "slot": "engine",
+  "name": "B62 6.2L Supercharged V8",
+  "brand": "Brannock",
+  "cfg": "V8",
+  "disp": 6.2,
+  "aspiration": "sc",
+  "boost": 9,
+  "hp": 650,
+  "tq": 650,
+  "redline": 6500,
+  "weight": 245,
+  "strength": 1.55,
+  "bay": 3,
+  "price": 14500,
+  "tier": 0,
+  "oem": true,
+  "req": {
+   "level": 1,
+   "tags": [
+    "hoist"
+   ]
+  },
+  "desc": "Supercharged monster with a signature whine.",
+  "mpg": 0.72,
+  "looks": 0,
+  "quality": 84.16666666666666
+ },
+ {
+  "id": "eng_br39c",
+  "slot": "engine",
+  "name": "B39 5.0L Carbureted V8",
+  "brand": "Brannock",
+  "cfg": "V8",
+  "disp": 5,
+  "aspiration": "na",
+  "boost": 0,
+  "hp": 285,
+  "tq": 320,
+  "redline": 5200,
+  "weight": 235,
+  "strength": 1.25,
+  "bay": 3,
+  "price": 2600,
+  "tier": 0,
+  "oem": true,
+  "req": {
+   "level": 1,
+   "tags": [
+    "hoist"
+   ]
+  },
+  "desc": "Old-school carburetted V8; lumpy idle included.",
+  "mpg": 0.72,
+  "looks": 0,
+  "quality": 53.75
+ },
+ {
+  "id": "eng_vt35",
+  "slot": "engine",
+  "name": "V35 3.5L V6",
+  "brand": "Valtessa",
+  "cfg": "V6",
+  "disp": 3.5,
+  "aspiration": "na",
+  "boost": 0,
+  "hp": 300,
+  "tq": 280,
+  "redline": 6800,
+  "weight": 165,
+  "strength": 1.45,
+  "bay": 2,
+  "price": 3800,
+  "tier": 0,
+  "oem": true,
+  "req": {
+   "level": 1,
+   "tags": [
+    "hoist"
+   ]
+  },
+  "desc": "Silky and refined.",
+  "mpg": 0.88,
+  "looks": 0,
+  "quality": 55
+ },
+ {
+  "id": "eng_vt40tt",
+  "slot": "engine",
+  "name": "V40 4.0L Twin-Turbo V8",
+  "brand": "Valtessa",
+  "cfg": "V8",
+  "disp": 4,
+  "aspiration": "turbo",
+  "boost": 14,
+  "hp": 560,
+  "tq": 540,
+  "redline": 7000,
+  "weight": 200,
+  "strength": 1.5,
+  "bay": 3,
+  "price": 12500,
+  "tier": 0,
+  "oem": true,
+  "req": {
+   "level": 1,
+   "tags": [
+    "hoist"
+   ]
+  },
+  "desc": "Hot-vee twin-turbo V8.",
+  "mpg": 0.72,
+  "looks": 0,
+  "quality": 76.66666666666666
+ },
+ {
+  "id": "eng_dn35",
+  "slot": "engine",
+  "name": "D35 3.5L V6",
+  "brand": "Dunmore",
+  "cfg": "V6",
+  "disp": 3.5,
+  "aspiration": "na",
+  "boost": 0,
+  "hp": 280,
+  "tq": 300,
+  "redline": 6200,
+  "weight": 175,
+  "strength": 1.45,
+  "bay": 2,
+  "price": 3200,
+  "tier": 0,
+  "oem": true,
+  "req": {
+   "level": 1,
+   "tags": [
+    "hoist"
+   ]
+  },
+  "desc": "Torquey truck V6.",
+  "mpg": 0.88,
+  "looks": 0,
+  "quality": 53.33333333333333
+ },
+ {
+  "id": "eng_dn57",
+  "slot": "engine",
+  "name": "D57 5.7L V8",
+  "brand": "Dunmore",
+  "cfg": "V8",
+  "disp": 5.7,
+  "aspiration": "na",
+  "boost": 0,
+  "hp": 345,
+  "tq": 380,
+  "redline": 5800,
+  "weight": 225,
+  "strength": 1.4,
+  "bay": 3,
+  "price": 4200,
+  "tier": 0,
+  "oem": true,
+  "req": {
+   "level": 1,
+   "tags": [
+    "hoist"
+   ]
+  },
+  "desc": "Honest, heavy-duty V8.",
+  "mpg": 0.72,
+  "looks": 0,
+  "quality": 58.75
+ },
+ {
+  "id": "eng_zy52",
+  "slot": "engine",
+  "name": "Z52 5.2L V10",
+  "brand": "Zephyron",
+  "cfg": "V10",
+  "disp": 5.2,
+  "aspiration": "na",
+  "boost": 0,
+  "hp": 600,
+  "tq": 420,
+  "redline": 8500,
+  "weight": 215,
+  "strength": 1.6,
+  "bay": 4,
+  "price": 26000,
+  "tier": 0,
+  "oem": true,
+  "req": {
+   "level": 1,
+   "tags": [
+    "hoist"
+   ]
+  },
+  "desc": "Flat-plane V10 that shrieks to 8,500 rpm.",
+  "mpg": 0.58,
+  "looks": 0,
+  "quality": 80
+ },
+ {
+  "id": "eng_zy65",
+  "slot": "engine",
+  "name": "Z65 6.5L Twin-Turbo V12",
+  "brand": "Zephyron",
+  "cfg": "V12",
+  "disp": 6.5,
+  "aspiration": "turbo",
+  "boost": 11,
+  "hp": 805,
+  "tq": 600,
+  "redline": 8400,
+  "weight": 260,
+  "strength": 1.7,
+  "bay": 4,
+  "price": 70000,
+  "tier": 0,
+  "oem": true,
+  "req": {
+   "level": 1,
+   "tags": [
+    "hoist"
+   ]
+  },
+  "desc": "Hypercar-grade twin-turbo V12.",
+  "mpg": 0.5,
+  "looks": 0,
+  "quality": 97.08333333333333
+ },
+ {
+  "id": "eng_mf26",
+  "slot": "engine",
+  "name": "M26 2.6L Inline-6",
+  "brand": "Marlow & Finch",
+  "cfg": "I6",
+  "disp": 2.6,
+  "aspiration": "na",
+  "boost": 0,
+  "hp": 140,
+  "tq": 160,
+  "redline": 5600,
+  "weight": 175,
+  "strength": 1.3,
+  "bay": 2,
+  "price": 2100,
+  "tier": 0,
+  "oem": true,
+  "req": {
+   "level": 1,
+   "tags": [
+    "hoist"
+   ]
+  },
+  "desc": "A silky vintage six.",
+  "mpg": 0.85,
+  "looks": 0,
+  "quality": 41.666666666666664
+ },
+ {
+  "id": "eng_c14",
+  "slot": "engine",
+  "name": "Apex 1.4L Inline-4",
+  "brand": "Apex",
+  "cfg": "I4",
+  "disp": 1.4,
+  "aspiration": "na",
+  "boost": 0,
+  "hp": 92,
+  "tq": 88,
+  "redline": 6500,
+  "weight": 86,
+  "strength": 1.5,
+  "bay": 1,
+  "price": 1500,
+  "tier": 1,
+  "oem": false,
+  "req": {
+   "level": 1,
+   "tags": [
+    "hoist"
+   ]
+  },
+  "desc": "A modern replacement four-banger.",
+  "mpg": 1,
+  "looks": 0,
+  "quality": 37.666666666666664
+ },
+ {
+  "id": "eng_c20",
+  "slot": "engine",
+  "name": "Apex 2.0L Inline-4",
+  "brand": "Apex",
+  "cfg": "I4",
+  "disp": 2,
+  "aspiration": "na",
+  "boost": 0,
+  "hp": 165,
+  "tq": 150,
+  "redline": 7500,
+  "weight": 104,
+  "strength": 1.55,
+  "bay": 1,
+  "price": 3800,
+  "tier": 2,
+  "oem": false,
+  "req": {
+   "level": 3,
+   "tags": [
+    "hoist"
+   ]
+  },
+  "desc": "High-revving 2.0 litre naturally aspirated four.",
+  "mpg": 1,
+  "looks": 0,
+  "quality": 43.75
+ },
+ {
+  "id": "eng_c20t",
+  "slot": "engine",
+  "name": "Apex 2.0L Turbo Inline-4",
+  "brand": "Apex",
+  "cfg": "I4",
+  "disp": 2,
+  "aspiration": "turbo",
+  "boost": 15,
+  "hp": 260,
+  "tq": 258,
+  "redline": 7200,
+  "weight": 118,
+  "strength": 1.5,
+  "bay": 1,
+  "price": 7400,
+  "tier": 3,
+  "oem": false,
+  "req": {
+   "level": 6,
+   "tags": [
+    "hoist"
+   ]
+  },
+  "desc": "The default hot-hatch swap.",
+  "mpg": 1,
+  "looks": 0,
+  "quality": 51.66666666666667
+ },
+ {
+  "id": "eng_c25t",
+  "slot": "engine",
+  "name": "Apex 2.5L Twin-Scroll Turbo I4",
+  "brand": "Apex",
+  "cfg": "I4",
+  "disp": 2.5,
+  "aspiration": "turbo",
+  "boost": 18,
+  "hp": 330,
+  "tq": 340,
+  "redline": 7000,
+  "weight": 124,
+  "strength": 1.6,
+  "bay": 1,
+  "price": 12500,
+  "tier": 3,
+  "oem": false,
+  "req": {
+   "level": 10,
+   "tags": [
+    "hoist"
+   ]
+  },
+  "desc": "Twin-scroll turbo with a monster mid-range.",
+  "mpg": 1,
+  "looks": 0,
+  "quality": 57.5
+ },
+ {
+  "id": "eng_c30",
+  "slot": "engine",
+  "name": "Meridian 3.0L Inline-6",
+  "brand": "Meridian",
+  "cfg": "I6",
+  "disp": 3,
+  "aspiration": "na",
+  "boost": 0,
+  "hp": 255,
+  "tq": 220,
+  "redline": 7400,
+  "weight": 170,
+  "strength": 1.5,
+  "bay": 2,
+  "price": 8900,
+  "tier": 3,
+  "oem": false,
+  "req": {
+   "level": 6,
+   "tags": [
+    "hoist"
+   ]
+  },
+  "desc": "Perfectly balanced inline-six.",
+  "mpg": 0.85,
+  "looks": 0,
+  "quality": 51.25
+ },
+ {
+  "id": "eng_c30tt",
+  "slot": "engine",
+  "name": "Meridian 3.0L Twin-Turbo I6",
+  "brand": "Meridian",
+  "cfg": "I6",
+  "disp": 3,
+  "aspiration": "turbo",
+  "boost": 17,
+  "hp": 440,
+  "tq": 440,
+  "redline": 7200,
+  "weight": 175,
+  "strength": 1.65,
+  "bay": 2,
+  "price": 21000,
+  "tier": 4,
+  "oem": false,
+  "req": {
+   "level": 12,
+   "tags": [
+    "hoist"
+   ]
+  },
+  "desc": "A tuner favourite that makes big power reliably.",
+  "mpg": 0.85,
+  "looks": 0,
+  "quality": 66.66666666666666
+ },
+ {
+  "id": "eng_c35v6",
+  "slot": "engine",
+  "name": "Meridian 3.5L V6",
+  "brand": "Meridian",
+  "cfg": "V6",
+  "disp": 3.5,
+  "aspiration": "na",
+  "boost": 0,
+  "hp": 290,
+  "tq": 270,
+  "redline": 7000,
+  "weight": 160,
+  "strength": 1.5,
+  "bay": 2,
+  "price": 9800,
+  "tier": 3,
+  "oem": false,
+  "req": {
+   "level": 7,
+   "tags": [
+    "hoist"
+   ]
+  },
+  "desc": "Compact and light for a six.",
+  "mpg": 0.88,
+  "looks": 0,
+  "quality": 54.16666666666667
+ },
+ {
+  "id": "eng_c38v6sc",
+  "slot": "engine",
+  "name": "Cascade 3.8L Supercharged V6",
+  "brand": "Cascade",
+  "cfg": "V6",
+  "disp": 3.8,
+  "aspiration": "sc",
+  "boost": 10,
+  "hp": 430,
+  "tq": 410,
+  "redline": 6800,
+  "weight": 185,
+  "strength": 1.55,
+  "bay": 2,
+  "price": 19500,
+  "tier": 4,
+  "oem": false,
+  "req": {
+   "level": 10,
+   "tags": [
+    "hoist"
+   ]
+  },
+  "desc": "Roots-blown V6 with instant torque.",
+  "mpg": 0.88,
+  "looks": 0,
+  "quality": 65.83333333333334
+ },
+ {
+  "id": "eng_c46v8",
+  "slot": "engine",
+  "name": "Titan 4.6L V8",
+  "brand": "Titan",
+  "cfg": "V8",
+  "disp": 4.6,
+  "aspiration": "na",
+  "boost": 0,
+  "hp": 360,
+  "tq": 380,
+  "redline": 6800,
+  "weight": 215,
+  "strength": 1.5,
+  "bay": 3,
+  "price": 14000,
+  "tier": 4,
+  "oem": false,
+  "req": {
+   "level": 8,
+   "tags": [
+    "hoist"
+   ]
+  },
+  "desc": "A smooth overhead-cam V8.",
+  "mpg": 0.72,
+  "looks": 0,
+  "quality": 60
+ },
+ {
+  "id": "eng_c57v8",
+  "slot": "engine",
+  "name": "Titan 5.7L V8",
+  "brand": "Titan",
+  "cfg": "V8",
+  "disp": 5.7,
+  "aspiration": "na",
+  "boost": 0,
+  "hp": 420,
+  "tq": 450,
+  "redline": 6600,
+  "weight": 225,
+  "strength": 1.5,
+  "bay": 3,
+  "price": 18500,
+  "tier": 4,
+  "oem": false,
+  "req": {
+   "level": 9,
+   "tags": [
+    "hoist"
+   ]
+  },
+  "desc": "The classic big-block feel with modern efficiency.",
+  "mpg": 0.72,
+  "looks": 0,
+  "quality": 65
+ },
+ {
+  "id": "eng_c62v8sc",
+  "slot": "engine",
+  "name": "Titan 6.2L Supercharged V8",
+  "brand": "Titan",
+  "cfg": "V8",
+  "disp": 6.2,
+  "aspiration": "sc",
+  "boost": 12,
+  "hp": 700,
+  "tq": 690,
+  "redline": 6600,
+  "weight": 255,
+  "strength": 1.6,
+  "bay": 3,
+  "price": 42000,
+  "tier": 5,
+  "oem": false,
+  "req": {
+   "level": 15,
+   "tags": [
+    "hoist"
+   ]
+  },
+  "desc": "Supercharged V8 crate engine — instant tyre-shredding power.",
+  "mpg": 0.72,
+  "looks": 0,
+  "quality": 88.33333333333334
+ },
+ {
+  "id": "eng_c50v8tt",
+  "slot": "engine",
+  "name": "Titan 5.0L Twin-Turbo V8",
+  "brand": "Titan",
+  "cfg": "V8",
+  "disp": 5,
+  "aspiration": "turbo",
+  "boost": 16,
+  "hp": 740,
+  "tq": 700,
+  "redline": 7000,
+  "weight": 240,
+  "strength": 1.65,
+  "bay": 3,
+  "price": 52000,
+  "tier": 5,
+  "oem": false,
+  "req": {
+   "level": 17,
+   "tags": [
+    "hoist"
+   ]
+  },
+  "desc": "Twin-turbo V8 with race-bred internals.",
+  "mpg": 0.72,
+  "looks": 0,
+  "quality": 91.66666666666666
+ },
+ {
+  "id": "eng_c52v10",
+  "slot": "engine",
+  "name": "Colossus 5.2L V10",
+  "brand": "Colossus",
+  "cfg": "V10",
+  "disp": 5.2,
+  "aspiration": "na",
+  "boost": 0,
+  "hp": 610,
+  "tq": 440,
+  "redline": 8500,
+  "weight": 220,
+  "strength": 1.6,
+  "bay": 4,
+  "price": 78000,
+  "tier": 5,
+  "oem": false,
+  "req": {
+   "level": 20,
+   "tags": [
+    "hoist"
+   ]
+  },
+  "desc": "Exotic V10 with a spine-tingling howl.",
+  "mpg": 0.58,
+  "looks": 0,
+  "quality": 80.83333333333334
+ },
+ {
+  "id": "eng_c60v12",
+  "slot": "engine",
+  "name": "Leviathan 6.0L V12",
+  "brand": "Leviathan",
+  "cfg": "V12",
+  "disp": 6,
+  "aspiration": "na",
+  "boost": 0,
+  "hp": 700,
+  "tq": 550,
+  "redline": 8600,
+  "weight": 285,
+  "strength": 1.6,
+  "bay": 4,
+  "price": 135000,
+  "tier": 5,
+  "oem": false,
+  "req": {
+   "level": 22,
+   "tags": [
+    "hoist"
+   ]
+  },
+  "desc": "A naturally aspirated V12 symphony.",
+  "mpg": 0.5,
+  "looks": 0,
+  "quality": 88.33333333333334
+ },
+ {
+  "id": "eng_c58v10tt",
+  "slot": "engine",
+  "name": "Colossus 5.8L Twin-Turbo V10",
+  "brand": "Colossus",
+  "cfg": "V10",
+  "disp": 5.8,
+  "aspiration": "turbo",
+  "boost": 14,
+  "hp": 920,
+  "tq": 780,
+  "redline": 8200,
+  "weight": 280,
+  "strength": 1.75,
+  "bay": 4,
+  "price": 160000,
+  "tier": 5,
+  "oem": false,
+  "req": {
+   "level": 24,
+   "tags": [
+    "hoist"
+   ]
+  },
+  "desc": "Forged V10 with a pair of huge turbos.",
+  "mpg": 0.58,
+  "looks": 0,
+  "quality": 100
+ },
+ {
+  "id": "eng_c65v12tt",
+  "slot": "engine",
+  "name": "Leviathan 6.5L Twin-Turbo V12",
+  "brand": "Leviathan",
+  "cfg": "V12",
+  "disp": 6.5,
+  "aspiration": "turbo",
+  "boost": 17,
+  "hp": 1100,
+  "tq": 950,
+  "redline": 8200,
+  "weight": 310,
+  "strength": 1.8,
+  "bay": 4,
+  "price": 380000,
+  "tier": 5,
+  "oem": false,
+  "req": {
+   "level": 30,
+   "tags": [
+    "hoist"
+   ]
+  },
+  "desc": "The ultimate crate engine. Absolutely ridiculous.",
+  "mpg": 0.5,
+  "looks": 0,
+  "quality": 100
+ }
+]

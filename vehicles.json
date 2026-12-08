@@ -1,0 +1,736 @@
+[
+ {
+  "id": "torrin_pico",
+  "brand": "Torrin",
+  "name": "Pico",
+  "class": "compact",
+  "rarity": "common",
+  "unlockLevel": 1,
+  "price": 2400,
+  "style": "hatch",
+  "weight": 930,
+  "layout": "FWD",
+  "layouts": [
+   "FWD"
+  ],
+  "bay": 1,
+  "grade": 1,
+  "engine": "eng_tr13",
+  "transmission": "tr_m5f",
+  "wheel": 14,
+  "tire": 155,
+  "od": 560,
+  "maxWheel": 16,
+  "maxTire": 195,
+  "ride": 150,
+  "bias": 0.62,
+  "chassis": {
+   "handling": 34,
+   "braking": 36,
+   "reliability": 82,
+   "cd": 0.34,
+   "area": 1.95,
+   "mpg": 41
+  },
+  "mod": 0.8,
+  "desc": "A featherweight city runabout. Cheap to buy, cheap to break \u2014 the perfect first project.",
+  "colors": [
+   "paint_white",
+   "paint_yellow"
+  ],
+  "shape": {
+   "L": 3650,
+   "WB": 2400,
+   "H": 1500
+  }
+ },
+ {
+  "id": "torrin_vela",
+  "brand": "Torrin",
+  "name": "Vela",
+  "class": "compact",
+  "rarity": "common",
+  "unlockLevel": 2,
+  "price": 4300,
+  "style": "sedan",
+  "weight": 1130,
+  "layout": "FWD",
+  "layouts": [
+   "FWD"
+  ],
+  "bay": 2,
+  "grade": 1,
+  "engine": "eng_tr16",
+  "transmission": "tr_m5f",
+  "wheel": 15,
+  "tire": 185,
+  "od": 590,
+  "maxWheel": 17,
+  "maxTire": 225,
+  "ride": 150,
+  "bias": 0.6,
+  "chassis": {
+   "handling": 40,
+   "braking": 40,
+   "reliability": 80,
+   "cd": 0.32,
+   "area": 2.05,
+   "mpg": 36
+  },
+  "mod": 0.9,
+  "desc": "A sensible compact sedan with a roomy engine bay that begs for a swap.",
+  "colors": [
+   "paint_silver",
+   "paint_slate"
+  ],
+  "shape": {
+   "L": 4350,
+   "WB": 2600
+  }
+ },
+ {
+  "id": "hanamori_kaze",
+  "brand": "Hanamori",
+  "name": "Kaze S",
+  "class": "jdm",
+  "rarity": "uncommon",
+  "unlockLevel": 3,
+  "price": 9800,
+  "style": "coupe",
+  "weight": 1090,
+  "layout": "RWD",
+  "layouts": [
+   "RWD",
+   "AWD",
+   "FWD"
+  ],
+  "bay": 2,
+  "grade": 2,
+  "engine": "eng_hm18",
+  "transmission": "tr_m5r",
+  "wheel": 16,
+  "tire": 205,
+  "od": 610,
+  "maxWheel": 18,
+  "maxTire": 245,
+  "ride": 135,
+  "bias": 0.53,
+  "chassis": {
+   "handling": 60,
+   "braking": 52,
+   "reliability": 76,
+   "cd": 0.31,
+   "area": 1.85,
+   "mpg": 30
+  },
+  "mod": 1.15,
+  "desc": "A lightweight rear-drive coupe from the golden age of tuner culture. Balanced, honest and endlessly tweakable.",
+  "colors": [
+   "paint_red",
+   "paint_pearlwhite"
+  ],
+  "shape": {
+   "L": 4150,
+   "H": 1265,
+   "WB": 2500
+  }
+ },
+ {
+  "id": "kestrel_arrow",
+  "brand": "Kestrel",
+  "name": "Arrow",
+  "class": "sport_sedan",
+  "rarity": "uncommon",
+  "unlockLevel": 5,
+  "price": 17500,
+  "style": "sedan",
+  "weight": 1430,
+  "layout": "RWD",
+  "layouts": [
+   "RWD",
+   "AWD"
+  ],
+  "bay": 2,
+  "grade": 2,
+  "engine": "eng_kt25t",
+  "transmission": "tr_m6r",
+  "wheel": 17,
+  "tire": 225,
+  "od": 630,
+  "maxWheel": 19,
+  "maxTire": 265,
+  "ride": 130,
+  "bias": 0.52,
+  "chassis": {
+   "handling": 58,
+   "braking": 56,
+   "reliability": 74,
+   "cd": 0.29,
+   "area": 2.1,
+   "mpg": 26
+  },
+  "mod": 1.1,
+  "desc": "A turbocharged executive express with sharp manners and a strong aftermarket.",
+  "colors": [
+   "paint_blue",
+   "paint_gunmetal"
+  ],
+  "shape": {
+   "L": 4650
+  }
+ },
+ {
+  "id": "brannock_bruiser",
+  "brand": "Brannock",
+  "name": "Bruiser",
+  "class": "muscle",
+  "rarity": "uncommon",
+  "unlockLevel": 6,
+  "price": 22500,
+  "style": "muscle",
+  "weight": 1660,
+  "layout": "RWD",
+  "layouts": [
+   "RWD"
+  ],
+  "bay": 3,
+  "grade": 2,
+  "engine": "eng_br57",
+  "transmission": "tr_m6r",
+  "wheel": 17,
+  "tire": 245,
+  "od": 640,
+  "maxWheel": 20,
+  "maxTire": 295,
+  "ride": 140,
+  "bias": 0.55,
+  "chassis": {
+   "handling": 44,
+   "braking": 48,
+   "reliability": 72,
+   "cd": 0.36,
+   "area": 2.3,
+   "mpg": 21
+  },
+  "mod": 1.2,
+  "desc": "Big V8, big attitude, big tyres. Brannock's bread-and-butter muscle coupe.",
+  "colors": [
+   "paint_orange",
+   "paint_black"
+  ],
+  "shape": {
+   "L": 4950,
+   "H": 1330
+  }
+ },
+ {
+  "id": "dunmore_ridge",
+  "brand": "Dunmore",
+  "name": "Ridge",
+  "class": "truck",
+  "rarity": "common",
+  "unlockLevel": 7,
+  "price": 29000,
+  "style": "pickup",
+  "weight": 2100,
+  "layout": "RWD",
+  "layouts": [
+   "RWD",
+   "AWD"
+  ],
+  "bay": 3,
+  "grade": 1,
+  "engine": "eng_dn35",
+  "transmission": "tr_a6r",
+  "wheel": 17,
+  "tire": 245,
+  "od": 740,
+  "maxWheel": 22,
+  "maxTire": 295,
+  "ride": 230,
+  "bias": 0.55,
+  "chassis": {
+   "handling": 32,
+   "braking": 38,
+   "reliability": 85,
+   "cd": 0.45,
+   "area": 3.2,
+   "mpg": 20
+  },
+  "mod": 0.95,
+  "desc": "A rugged workhorse pickup. Heavy, tough and surprisingly fun when fed a V8.",
+  "colors": [
+   "paint_green",
+   "paint_slate"
+  ]
+ },
+ {
+  "id": "marlow_wren",
+  "brand": "Marlow & Finch",
+  "name": "Wren 62",
+  "class": "classic",
+  "rarity": "rare",
+  "unlockLevel": 8,
+  "price": 26500,
+  "style": "classic",
+  "weight": 1050,
+  "layout": "RWD",
+  "layouts": [
+   "RWD"
+  ],
+  "bay": 2,
+  "grade": 1,
+  "engine": "eng_mf26",
+  "transmission": "tr_m5r",
+  "wheel": 15,
+  "tire": 185,
+  "od": 640,
+  "maxWheel": 17,
+  "maxTire": 225,
+  "ride": 160,
+  "bias": 0.52,
+  "chassis": {
+   "handling": 46,
+   "braking": 34,
+   "reliability": 66,
+   "cd": 0.4,
+   "area": 1.9,
+   "mpg": 24
+  },
+  "mod": 1,
+  "desc": "A pretty 1960s sports coupe. Fragile but gorgeous; restored examples fetch serious money.",
+  "colors": [
+   "paint_green",
+   "paint_burgundy"
+  ],
+  "valueBoost": 1.1,
+  "shape": {
+   "L": 4000,
+   "WB": 2400,
+   "H": 1240,
+   "belt": 870,
+   "cowl": 870,
+   "nose": 790,
+   "xC": 0.31,
+   "xB": 0.5,
+   "rake": 0.6,
+   "fascia": 0.3
+  }
+ },
+ {
+  "id": "dunmore_bison",
+  "brand": "Dunmore",
+  "name": "Bison",
+  "class": "suv",
+  "rarity": "uncommon",
+  "unlockLevel": 9,
+  "price": 40500,
+  "style": "suv",
+  "weight": 2380,
+  "layout": "AWD",
+  "layouts": [
+   "AWD",
+   "RWD"
+  ],
+  "bay": 3,
+  "grade": 2,
+  "engine": "eng_dn57",
+  "transmission": "tr_a6r",
+  "wheel": 18,
+  "tire": 255,
+  "od": 740,
+  "maxWheel": 22,
+  "maxTire": 305,
+  "ride": 220,
+  "bias": 0.52,
+  "chassis": {
+   "handling": 34,
+   "braking": 42,
+   "reliability": 78,
+   "cd": 0.38,
+   "area": 3,
+   "mpg": 18
+  },
+  "mod": 1,
+  "desc": "Three rows, three tons and a thumping V8. Surprisingly tunable.",
+  "colors": [
+   "paint_black",
+   "paint_white"
+  ]
+ },
+ {
+  "id": "brannock_warhawk",
+  "brand": "Brannock",
+  "name": "Warhawk '69",
+  "class": "classic",
+  "rarity": "rare",
+  "unlockLevel": 10,
+  "price": 36000,
+  "style": "classic",
+  "weight": 1560,
+  "layout": "RWD",
+  "layouts": [
+   "RWD"
+  ],
+  "bay": 3,
+  "grade": 1,
+  "engine": "eng_br39c",
+  "transmission": "tr_m5r",
+  "wheel": 15,
+  "tire": 215,
+  "od": 660,
+  "maxWheel": 18,
+  "maxTire": 275,
+  "ride": 150,
+  "bias": 0.57,
+  "chassis": {
+   "handling": 38,
+   "braking": 32,
+   "reliability": 60,
+   "cd": 0.42,
+   "area": 2.2,
+   "mpg": 15
+  },
+  "mod": 1.1,
+  "desc": "Carburetted thunder from another era. Loud, thirsty and worth more every year.",
+  "colors": [
+   "paint_red",
+   "paint_blue"
+  ],
+  "valueBoost": 1.15,
+  "shape": {
+   "L": 4800,
+   "H": 1320,
+   "nose": 880,
+   "xB": 0.5,
+   "xC": 0.3
+  }
+ },
+ {
+  "id": "valtessa_nuvola",
+  "brand": "Valtessa",
+  "name": "Nuvola",
+  "class": "euro_lux",
+  "rarity": "rare",
+  "unlockLevel": 11,
+  "price": 46000,
+  "style": "sedan",
+  "weight": 1840,
+  "layout": "RWD",
+  "layouts": [
+   "RWD",
+   "AWD"
+  ],
+  "bay": 3,
+  "grade": 3,
+  "engine": "eng_vt35",
+  "transmission": "tr_a8r",
+  "wheel": 18,
+  "tire": 245,
+  "od": 660,
+  "maxWheel": 21,
+  "maxTire": 285,
+  "ride": 125,
+  "bias": 0.52,
+  "chassis": {
+   "handling": 52,
+   "braking": 58,
+   "reliability": 72,
+   "cd": 0.27,
+   "area": 2.2,
+   "mpg": 24
+  },
+  "mod": 1,
+  "desc": "Effortless luxury with a whisper-quiet V6. The ultimate sleeper canvas.",
+  "colors": [
+   "paint_midnight",
+   "paint_pearlwhite"
+  ],
+  "shape": {
+   "L": 4950,
+   "WB": 3000,
+   "H": 1430
+  }
+ },
+ {
+  "id": "hanamori_raijin",
+  "brand": "Hanamori",
+  "name": "Raijin GT-R",
+  "class": "jdm",
+  "rarity": "rare",
+  "unlockLevel": 12,
+  "price": 55000,
+  "style": "coupe",
+  "weight": 1510,
+  "layout": "AWD",
+  "layouts": [
+   "AWD",
+   "RWD"
+  ],
+  "bay": 2,
+  "grade": 3,
+  "engine": "eng_hm26t",
+  "transmission": "tr_m6r",
+  "wheel": 17,
+  "tire": 235,
+  "od": 650,
+  "maxWheel": 19,
+  "maxTire": 275,
+  "ride": 125,
+  "bias": 0.55,
+  "chassis": {
+   "handling": 70,
+   "braking": 66,
+   "reliability": 70,
+   "cd": 0.3,
+   "area": 1.95,
+   "mpg": 21
+  },
+  "mod": 1.2,
+  "desc": "A twin-turbo AWD legend. Hanamori's halo car and the benchmark every tuner chases.",
+  "colors": [
+   "paint_gunmetal",
+   "paint_blue"
+  ],
+  "valueBoost": 1.05,
+  "shape": {
+   "L": 4650,
+   "H": 1370,
+   "WB": 2650
+  }
+ },
+ {
+  "id": "kestrel_talon",
+  "brand": "Kestrel",
+  "name": "Talon RS",
+  "class": "sport_sedan",
+  "rarity": "rare",
+  "unlockLevel": 13,
+  "price": 64000,
+  "style": "sedan",
+  "weight": 1660,
+  "layout": "AWD",
+  "layouts": [
+   "AWD",
+   "RWD"
+  ],
+  "bay": 3,
+  "grade": 3,
+  "engine": "eng_kt30tt",
+  "transmission": "tr_a8r",
+  "wheel": 18,
+  "tire": 255,
+  "od": 660,
+  "maxWheel": 20,
+  "maxTire": 295,
+  "ride": 120,
+  "bias": 0.53,
+  "chassis": {
+   "handling": 68,
+   "braking": 68,
+   "reliability": 72,
+   "cd": 0.28,
+   "area": 2.1,
+   "mpg": 22
+  },
+  "mod": 1.15,
+  "desc": "Four doors, twin turbos, all-wheel drive. The sleeper that eats supercars.",
+  "colors": [
+   "paint_slate",
+   "paint_red"
+  ],
+  "shape": {
+   "L": 4720,
+   "H": 1400
+  }
+ },
+ {
+  "id": "brannock_vandal",
+  "brand": "Brannock",
+  "name": "Vandal SC",
+  "class": "muscle",
+  "rarity": "epic",
+  "unlockLevel": 15,
+  "price": 78000,
+  "style": "muscle",
+  "weight": 1780,
+  "layout": "RWD",
+  "layouts": [
+   "RWD",
+   "AWD"
+  ],
+  "bay": 3,
+  "grade": 3,
+  "engine": "eng_br62sc",
+  "transmission": "tr_m6r",
+  "wheel": 19,
+  "tire": 275,
+  "od": 670,
+  "maxWheel": 21,
+  "maxTire": 325,
+  "ride": 125,
+  "bias": 0.54,
+  "chassis": {
+   "handling": 54,
+   "braking": 60,
+   "reliability": 66,
+   "cd": 0.35,
+   "area": 2.3,
+   "mpg": 17
+  },
+  "mod": 1.2,
+  "desc": "Supercharged mayhem. The Vandal puts down more power than its tyres can reasonably handle.",
+  "colors": [
+   "paint_black",
+   "paint_yellow"
+  ],
+  "shape": {
+   "L": 4850,
+   "H": 1300,
+   "nose": 850
+  }
+ },
+ {
+  "id": "valtessa_corsa",
+  "brand": "Valtessa",
+  "name": "Corsa GT",
+  "class": "euro_lux",
+  "rarity": "epic",
+  "unlockLevel": 18,
+  "price": 128000,
+  "style": "coupe",
+  "weight": 1700,
+  "layout": "RWD",
+  "layouts": [
+   "RWD",
+   "AWD"
+  ],
+  "bay": 3,
+  "grade": 3,
+  "engine": "eng_vt40tt",
+  "transmission": "tr_dct7",
+  "wheel": 19,
+  "tire": 255,
+  "od": 670,
+  "maxWheel": 21,
+  "maxTire": 305,
+  "ride": 115,
+  "bias": 0.51,
+  "chassis": {
+   "handling": 74,
+   "braking": 74,
+   "reliability": 68,
+   "cd": 0.3,
+   "area": 2,
+   "mpg": 20
+  },
+  "mod": 1.15,
+  "desc": "A hand-built grand tourer that wafts across continents at 180 mph.",
+  "colors": [
+   "paint_burgundy",
+   "paint_midnight"
+  ],
+  "valueBoost": 1.1,
+  "shape": {
+   "L": 4750,
+   "H": 1300,
+   "WB": 2820,
+   "nose": 740,
+   "xC": 0.33
+  }
+ },
+ {
+  "id": "zephyron_strix",
+  "brand": "Zephyron",
+  "name": "Strix V10",
+  "class": "super",
+  "rarity": "epic",
+  "unlockLevel": 22,
+  "price": 215000,
+  "style": "supercar",
+  "weight": 1450,
+  "layout": "RWD",
+  "layouts": [
+   "RWD",
+   "AWD"
+  ],
+  "bay": 4,
+  "grade": 3,
+  "engine": "eng_zy52",
+  "transmission": "tr_dct7",
+  "wheel": 19,
+  "tire": 265,
+  "od": 680,
+  "maxWheel": 21,
+  "maxTire": 345,
+  "ride": 100,
+  "bias": 0.43,
+  "chassis": {
+   "handling": 84,
+   "braking": 84,
+   "reliability": 64,
+   "cd": 0.32,
+   "area": 1.9,
+   "mpg": 16
+  },
+  "mod": 1.1,
+  "desc": "An 8,500-rpm V10 screaming behind your head. Pure, uncompromising supercar.",
+  "colors": [
+   "paint_orange",
+   "paint_yellow"
+  ],
+  "valueBoost": 1.05,
+  "shape": {
+   "L": 4500,
+   "H": 1120
+  }
+ },
+ {
+  "id": "zephyron_aeon",
+  "brand": "Zephyron",
+  "name": "Aeon Hypercar",
+  "class": "super",
+  "rarity": "legendary",
+  "unlockLevel": 30,
+  "price": 760000,
+  "style": "supercar",
+  "weight": 1390,
+  "layout": "AWD",
+  "layouts": [
+   "AWD",
+   "RWD"
+  ],
+  "bay": 4,
+  "grade": 3,
+  "engine": "eng_zy65",
+  "transmission": "tr_seq7s",
+  "wheel": 20,
+  "tire": 285,
+  "od": 690,
+  "maxWheel": 22,
+  "maxTire": 355,
+  "ride": 90,
+  "bias": 0.44,
+  "chassis": {
+   "handling": 92,
+   "braking": 92,
+   "reliability": 60,
+   "cd": 0.3,
+   "area": 1.9,
+   "mpg": 13
+  },
+  "mod": 1.15,
+  "desc": "Only a handful will ever exist. A 800-hp twin-turbo V12 hypercar \u2014 the ultimate trophy.",
+  "colors": [
+   "paint_chrome",
+   "paint_black"
+  ],
+  "valueBoost": 1.2,
+  "shape": {
+   "L": 4700,
+   "H": 1090,
+   "WB": 2780,
+   "nose": 520
+  }
+ }
+]

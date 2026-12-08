@@ -1,0 +1,100 @@
+[
+ {
+  "id": "c_jobs",
+  "name": "Busy Day",
+  "desc": "Complete {n} jobs",
+  "stat": "jobs",
+  "base": 6,
+  "scale": 0.02,
+  "reward": {
+   "money": 600,
+   "xp": 60
+  }
+ },
+ {
+  "id": "c_sell",
+  "name": "Make a Sale",
+  "desc": "Sell {n} vehicle(s)",
+  "stat": "carsSold",
+  "base": 1,
+  "scale": 0.01,
+  "reward": {
+   "money": 1200,
+   "xp": 90
+  }
+ },
+ {
+  "id": "c_install",
+  "name": "Parts Day",
+  "desc": "Install {n} parts",
+  "stat": "partsInstalled",
+  "base": 5,
+  "scale": 0.03,
+  "reward": {
+   "money": 700,
+   "xp": 70
+  }
+ },
+ {
+  "id": "c_earn",
+  "name": "Cash Flow",
+  "desc": "Earn ${n}",
+  "stat": "earned",
+  "base": 2500,
+  "scale": 0.55,
+  "reward": {
+   "money": 1800,
+   "xp": 120
+  }
+ },
+ {
+  "id": "c_clicks",
+  "name": "Elbow Grease",
+  "desc": "Do {n} work clicks",
+  "stat": "clicks",
+  "base": 120,
+  "scale": 0.05,
+  "reward": {
+   "money": 500,
+   "xp": 50
+  }
+ },
+ {
+  "id": "c_orders",
+  "name": "Client Work",
+  "desc": "Complete {n} customer order(s)",
+  "stat": "orders",
+  "base": 1,
+  "scale": 0.01,
+  "reward": {
+   "money": 2000,
+   "xp": 150
+  }
+ },
+ {
+  "id": "c_dyno",
+  "name": "Dyno Day",
+  "desc": "Do {n} dyno run(s)",
+  "stat": "dynoRuns",
+  "base": 2,
+  "scale": 0,
+  "reward": {
+   "money": 600,
+   "xp": 60
+  },
+  "tag": "dyno"
+ },
+ {
+  "id": "c_race",
+  "name": "Strip Night",
+  "desc": "Win {n} drag race(s)",
+  "stat": "racesWon",
+  "base": 1,
+  "scale": 0.01,
+  "reward": {
+   "money": 2500,
+   "xp": 180
+  },
+  "tag": "racing"
+ }
+]

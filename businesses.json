@@ -1,0 +1,161 @@
+[
+ {
+  "id": "crew",
+  "name": "Mechanic Crew",
+  "icon": "crew",
+  "level": 1,
+  "cost": 300,
+  "growth": 1.16,
+  "income": 0,
+  "work": 0.55,
+  "desc": "Hire mechanics who automatically work your open jobs.",
+  "perk": null
+ },
+ {
+  "id": "parts_store",
+  "name": "Parts Store",
+  "icon": "store",
+  "level": 2,
+  "cost": 1800,
+  "growth": 1.15,
+  "income": 4.5,
+  "desc": "A counter selling filters, fluids and trinkets. Lowers part prices.",
+  "perk": {
+   "key": "partDiscount",
+   "per": 0.004,
+   "max": 0.2,
+   "label": "part prices"
+  }
+ },
+ {
+  "id": "paint_shop",
+  "name": "Paint Shop",
+  "icon": "spray",
+  "level": 5,
+  "cost": 9000,
+  "growth": 1.15,
+  "income": 16,
+  "desc": "Sells respray jobs to the neighbourhood. Boosts sale prices.",
+  "perk": {
+   "key": "sellBonus",
+   "per": 0.002,
+   "max": 0.1,
+   "label": "sale price"
+  }
+ },
+ {
+  "id": "engine_shop",
+  "name": "Engine Building Facility",
+  "icon": "engine",
+  "level": 7,
+  "cost": 28000,
+  "growth": 1.15,
+  "income": 48,
+  "desc": "Rebuilds engines for other shops. Improves tuning gains.",
+  "perk": {
+   "key": "tuneBonus",
+   "per": 0.003,
+   "max": 0.15,
+   "label": "tuning gains"
+  }
+ },
+ {
+  "id": "tuning_shop",
+  "name": "Performance Tuning Shop",
+  "icon": "ecu",
+  "level": 10,
+  "cost": 95000,
+  "growth": 1.15,
+  "income": 140,
+  "desc": "Dyno tunes for hire. Customers pay more for orders.",
+  "perk": {
+   "key": "orderPay",
+   "per": 0.008,
+   "max": 0.4,
+   "label": "order payouts"
+  }
+ },
+ {
+  "id": "used_dealer",
+  "name": "Used-Car Dealership",
+  "icon": "dealer",
+  "level": 12,
+  "cost": 280000,
+  "growth": 1.15,
+  "income": 380,
+  "desc": "A lot full of trade-ins. Better sale prices and more listings.",
+  "perk": {
+   "key": "sellBonus",
+   "per": 0.003,
+   "max": 0.15,
+   "label": "sale price"
+  }
+ },
+ {
+  "id": "racing_shop",
+  "name": "Racing Workshop",
+  "icon": "flag",
+  "level": 16,
+  "cost": 900000,
+  "growth": 1.15,
+  "income": 1000,
+  "desc": "Unlocks drag racing and boosts race winnings.",
+  "perk": {
+   "key": "raceBonus",
+   "per": 0.01,
+   "max": 0.5,
+   "label": "race winnings"
+  },
+  "unlock": [
+   "racing"
+  ]
+ },
+ {
+  "id": "wholesale",
+  "name": "Parts Wholesaler",
+  "icon": "store",
+  "level": 20,
+  "cost": 3200000,
+  "growth": 1.15,
+  "income": 2700,
+  "desc": "Supply parts to every shop in town.",
+  "perk": {
+   "key": "partDiscount",
+   "per": 0.003,
+   "max": 0.15,
+   "label": "part prices"
+  }
+ },
+ {
+  "id": "auction",
+  "name": "Auction House",
+  "icon": "dealer",
+  "level": 25,
+  "cost": 12000000,
+  "growth": 1.15,
+  "income": 8500,
+  "desc": "Take a cut of every collector sale. Boosts XP gain.",
+  "perk": {
+   "key": "xpMult",
+   "per": 0.008,
+   "max": 0.4,
+   "label": "XP"
+  }
+ },
+ {
+  "id": "import_export",
+  "name": "Import / Export Company",
+  "icon": "ship",
+  "level": 30,
+  "cost": 50000000,
+  "growth": 1.15,
+  "income": 28000,
+  "desc": "Global logistics for rare machinery.",
+  "perk": {
+   "key": "incomeMult",
+   "per": 0.004,
+   "max": 0.3,
+   "label": "passive income"
+  }
+ }
+]

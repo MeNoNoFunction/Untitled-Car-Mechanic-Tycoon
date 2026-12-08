@@ -1,0 +1,304 @@
+{
+ "title": "UNTITLED AUTO GAME",
+ "subtitle": "Build · Tune · Sell · Expand",
+ "version": "1.0.0",
+ "saveKey": "autotycoon.save.v1",
+ "saveVersion": 1,
+ "start": {
+  "money": 1500,
+  "vehicle": "torrin_pico",
+  "condition": 38,
+  "equipment": [
+   "basic_tools"
+  ]
+ },
+ "xp": {
+  "base": 85,
+  "power": 1.5
+ },
+ "levelCap": 60,
+ "offline": {
+  "baseCapHours": 6,
+  "efficiency": 0.5
+ },
+ "work": {
+  "baseClick": 1,
+  "critChance": 0.08,
+  "critMult": 3,
+  "comboMax": 2,
+  "comboDecay": 1.4,
+  "holdRate": 7
+ },
+ "repair": {
+  "perClick": 0.45,
+  "partsCostRate": 0.0022
+ },
+ "jobs": {
+  "boardSlots": 4,
+  "refillSeconds": 14,
+  "payLevelScale": 0.055,
+  "tierLevels": [
+   1,
+   3,
+   6,
+   10,
+   16,
+   24
+  ]
+ },
+ "market": {
+  "vehicleListings": 8,
+  "refreshSeconds": 150,
+  "refreshCost": 120,
+  "usedPartListings": 12,
+  "demandSeconds": 200
+ },
+ "sell": {
+  "quickRate": 0.86,
+  "listMin": 1,
+  "listMax": 1.16,
+  "listSecMin": 12,
+  "listSecMax": 40,
+  "partResale": 0.45,
+  "installedPartValue": 0.5
+ },
+ "orders": {
+  "slots": 3,
+  "refreshSeconds": 120,
+  "expireSeconds": 900
+ },
+ "rarities": {
+  "common": {
+   "name": "Common",
+   "color": "#9aa4b2",
+   "value": 1,
+   "weight": 60
+  },
+  "uncommon": {
+   "name": "Uncommon",
+   "color": "#4ade80",
+   "value": 1,
+   "weight": 25
+  },
+  "rare": {
+   "name": "Rare",
+   "color": "#38bdf8",
+   "value": 1,
+   "weight": 10
+  },
+  "epic": {
+   "name": "Epic",
+   "color": "#c084fc",
+   "value": 1,
+   "weight": 4
+  },
+  "legendary": {
+   "name": "Legendary",
+   "color": "#fbbf24",
+   "value": 1,
+   "weight": 1
+  }
+ },
+ "classes": {
+  "compact": {
+   "name": "Compact Economy",
+   "icon": "compact"
+  },
+  "sport_sedan": {
+   "name": "Sport Sedan",
+   "icon": "sedan"
+  },
+  "muscle": {
+   "name": "Muscle",
+   "icon": "muscle"
+  },
+  "jdm": {
+   "name": "Sport Coupe",
+   "icon": "coupe"
+  },
+  "euro_lux": {
+   "name": "Luxury",
+   "icon": "sedan"
+  },
+  "truck": {
+   "name": "Pickup",
+   "icon": "truck"
+  },
+  "suv": {
+   "name": "SUV",
+   "icon": "suv"
+  },
+  "super": {
+   "name": "Supercar",
+   "icon": "super"
+  },
+  "classic": {
+   "name": "Classic",
+   "icon": "classic"
+  }
+ },
+ "perfRanks": [
+  {
+   "min": 0,
+   "name": "E",
+   "color": "#8b93a1"
+  },
+  {
+   "min": 18,
+   "name": "D",
+   "color": "#4ade80"
+  },
+  {
+   "min": 32,
+   "name": "C",
+   "color": "#38bdf8"
+  },
+  {
+   "min": 46,
+   "name": "B",
+   "color": "#a78bfa"
+  },
+  {
+   "min": 60,
+   "name": "A",
+   "color": "#f472b6"
+  },
+  {
+   "min": 74,
+   "name": "S",
+   "color": "#fb923c"
+  },
+  {
+   "min": 88,
+   "name": "X",
+   "color": "#fbbf24"
+  }
+ ],
+ "reputation": [
+  {
+   "at": 0,
+   "name": "Backyard Tinkerer"
+  },
+  {
+   "at": 5000,
+   "name": "Local Mechanic"
+  },
+  {
+   "at": 30000,
+   "name": "Neighbourhood Name"
+  },
+  {
+   "at": 150000,
+   "name": "Respected Builder"
+  },
+  {
+   "at": 800000,
+   "name": "Regional Brand"
+  },
+  {
+   "at": 4000000,
+   "name": "Tuning Legend"
+  },
+  {
+   "at": 25000000,
+   "name": "Industry Icon"
+  },
+  {
+   "at": 150000000,
+   "name": "Automotive Empire"
+  }
+ ],
+ "collectionBonuses": [
+  {
+   "owned": 3,
+   "bonus": {
+    "sellBonus": 0.01
+   },
+   "label": "+1% sale prices"
+  },
+  {
+   "owned": 6,
+   "bonus": {
+    "incomeMult": 0.05
+   },
+   "label": "+5% passive income"
+  },
+  {
+   "owned": 9,
+   "bonus": {
+    "partDiscount": 0.02
+   },
+   "label": "-2% part prices"
+  },
+  {
+   "owned": 12,
+   "bonus": {
+    "sellBonus": 0.02
+   },
+   "label": "+2% sale prices"
+  },
+  {
+   "owned": 16,
+   "bonus": {
+    "incomeMult": 0.1
+   },
+   "label": "+10% passive income"
+  }
+ ],
+ "races": [
+  {
+   "id": "street",
+   "name": "Street Sprint",
+   "fee": 100,
+   "prize": 240,
+   "et": 15.6,
+   "level": 3,
+   "xp": 30
+  },
+  {
+   "id": "club",
+   "name": "Club Night",
+   "fee": 450,
+   "prize": 1100,
+   "et": 13.9,
+   "level": 6,
+   "xp": 70
+  },
+  {
+   "id": "regional",
+   "name": "Regional Cup",
+   "fee": 1800,
+   "prize": 4600,
+   "et": 12.2,
+   "level": 10,
+   "xp": 140
+  },
+  {
+   "id": "pro",
+   "name": "Pro Series",
+   "fee": 7500,
+   "prize": 20000,
+   "et": 10.9,
+   "level": 15,
+   "xp": 300
+  },
+  {
+   "id": "elite",
+   "name": "Elite Invitational",
+   "fee": 30000,
+   "prize": 86000,
+   "et": 9.9,
+   "level": 22,
+   "xp": 700
+  },
+  {
+   "id": "legend",
+   "name": "Legends Grand Prix",
+   "fee": 140000,
+   "prize": 420000,
+   "et": 9,
+   "level": 30,
+   "xp": 1600
+  }
+ ]
+}
