@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#0b0e14">
+  <title>Untitled Auto Game</title>
+  <link rel="icon" href="data:,">
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <div id="boot"><div class="boot-spin"></div><div class="boot-text">Loading…</div></div>
+  <div id="menu" class="hidden"></div>
+  <div id="app" class="hidden">
+    <header id="hud"></header>
+    <nav id="nav"></nav>
+    <main id="view"></main>
+  </div>
+  <div id="toasts"></div>
+  <div id="modal-root"></div>
+
+  <!-- Data: JSON files are fetched when served over http; the bundle is the file:// fallback. -->
+  <script src="data/data-bundle.js"></script>
+
+  <!-- Core -->
+  <script src="js/core/util.js"></script>
+  <script src="js/core/data.js"></script>
+  <script src="js/core/state.js"></script>
+  <!-- Systems (game logic; no DOM) -->
+  <script src="js/systems/stats.js"></script>
+  <script src="js/systems/economy.js"></script>
+  <script src="js/systems/cars.js"></script>
+  <script src="js/systems/work.js"></script>
+  <script src="js/systems/empire.js"></script>
+  <!-- Rendering & FX -->
+  <script src="js/render/icons.js"></script>
+  <script src="js/render/car.js"></script>
+  <script src="js/render/garage.js"></script>
+  <script src="js/fx/fx.js"></script>
+  <!-- UI -->
+  <script src="js/ui/shell.js"></script>
+  <script src="js/ui/garage.js"></script>
+  <script src="js/ui/builder.js"></script>
+  <script src="js/ui/shop.js"></script>
+  <script src="js/ui/market.js"></script>
+  <script src="js/ui/jobs.js"></script>
+  <script src="js/ui/business.js"></script>
+  <script src="js/ui/research.js"></script>
+  <script src="js/ui/collection.js"></script>
+  <script src="js/ui/statistics.js"></script>
+  <script src="js/ui/menu.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>
